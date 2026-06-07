@@ -15,10 +15,12 @@ books:
     reason: 先提供传播学的基本问题，让读者知道信息如何被生产、传递和接收。
     status: in_library
   - title: 理解媒介
-    author: 待补
+    author: 马歇尔·麦克卢汉
+    slug: li-jie-mei-jie
+    path: books/社会科学/马歇尔·麦克卢汉-理解媒介.md
     role: 媒介框架
     reason: 说明媒介形式本身会改变感知、表达和社会组织。
-    status: planned
+    status: in_library
   - title: 娱乐至死
     author: 尼尔·波兹曼
     slug: yu-le-zhi-si
@@ -39,10 +41,12 @@ books:
     reason: 作为历史性的群体心理文本，帮助读者辨认舆论中的感染、暗示和极化。
     status: in_library
   - title: 事实
-    author: 待补
+    author: 汉斯·罗斯林,欧拉·罗斯林,安娜·罗斯林·罗朗德
+    slug: shi-shi
+    path: books/思维方式/汉斯·罗斯林,欧拉·罗斯林,安娜·罗斯林·罗朗德-事实.md
     role: 事实校准
     reason: 提供数据与事实判断习惯，避免公共讨论只剩立场交换。
-    status: planned
+    status: in_library
   - title: 学会提问
     author: 尼尔·布朗,斯图尔特·基利
     slug: xue-hui-ti-wen

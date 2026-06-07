@@ -32,20 +32,26 @@ books:
     reason: 帮助识别伴侣之间反复出现的负向情绪循环。
     status: planned
   - title: 非暴力沟通
-    author: 待补
+    author: 马歇尔·卢森堡
+    slug: fei-bao-li-gou-tong
+    path: books/心理学/马歇尔·卢森堡-非暴力沟通.md
     role: 表达方法
     reason: 把指责和防御拆成观察、感受、需要与请求。
-    status: planned
+    status: in_library
   - title: 高难度谈话
-    author: 待补
+    author: 道格拉斯·斯通,布鲁斯·佩顿,希拉·汉
+    slug: gao-nan-du-tan-hua
+    path: books/心理学/道格拉斯·斯通,布鲁斯·佩顿,希拉·汉-高难度谈话.md
     role: 困难议题
     reason: 处理事实争议、感受冲突和身份威胁同时存在的谈话。
-    status: planned
+    status: in_library
   - title: 关键对话
-    author: 待补
+    author: 科里·帕特森
+    slug: guan-jian-dui-hua
+    path: books/心理学/科里·帕特森-关键对话.md
     role: 高风险对话
     reason: 在情绪高、分歧大、后果重的场景里建立更稳定的对话条件。
-    status: planned
+    status: in_library
 ---
 
 # 如何处理亲密关系中的冲突

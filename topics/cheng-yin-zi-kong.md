@@ -37,10 +37,12 @@ books:
     reason: 用提示、惯常行为和奖励理解重复行为如何形成。
     status: in_library
   - title: 活出生命的意义
-    author: 待补
+    author: 维克多·E·弗兰克尔
+    slug: huo-chu-sheng-ming-de-yi-yi
+    path: books/心理学/维克多·E·弗兰克尔-活出生命的意义.md
     role: 意义支撑
     reason: 把改变行为和意义、责任、生活方向连接起来。
-    status: planned
+    status: in_library
   - title: 反脆弱
     author: 纳西姆·塔勒布
     slug: fan-cui-ruo
@@ -49,10 +51,12 @@ books:
     reason: 帮助理解如何调整暴露面，让系统不被波动轻易击穿。
     status: in_library
   - title: 沉思录
-    author: 待补
+    author: 马可·奥勒留
+    slug: chen-si-lu
+    path: books/哲学/马可·奥勒留-沉思录.md
     role: 古典修身
     reason: 最后提供面对欲望、痛苦和责任的长期自我训练视角。
-    status: planned
+    status: in_library
 ---
 
 # 成瘾、自控与意义重建

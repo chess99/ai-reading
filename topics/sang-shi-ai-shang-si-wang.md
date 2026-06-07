@@ -18,10 +18,12 @@ books:
     reason: 让读者看见生命计划被疾病打断时，意义如何被重新组织。
     status: planned
   - title: 活出生命的意义
-    author: 待补
+    author: 维克多·E·弗兰克尔
+    slug: huo-chu-sheng-ming-de-yi-yi
+    path: books/心理学/维克多·E·弗兰克尔-活出生命的意义.md
     role: 意义支撑
     reason: 在不可控处境中理解意义、责任和承受力。
-    status: planned
+    status: in_library
   - title: 相约星期二
     author: 待补
     role: 告别对话
@@ -33,10 +35,12 @@ books:
     reason: 帮助读者更直接地面对死亡、哀伤和生命有限性。
     status: planned
   - title: 也许你该找个人聊聊
-    author: 待补
+    author: 洛莉·戈特利布
+    slug: ye-xu-ni-gai-zhao-ge-ren-liao-liao
+    path: books/心理学/洛莉·戈特利布-也许你该找个人聊聊.md
     role: 咨询支持
     reason: 最后从咨询现场看见丧失如何被讲述、承受和重新连接。
-    status: planned
+    status: in_library
 ---
 
 # 面对丧失、哀伤与死亡

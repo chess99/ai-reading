@@ -22,10 +22,12 @@ books:
     reason: 说明睡眠如何影响认知、情绪、代谢和恢复。
     status: in_library
   - title: 运动改造大脑
-    author: 待补
+    author: 约翰·瑞迪
+    slug: yun-dong-gai-zao-da-nao
+    path: books/健康运动/约翰·瑞迪-运动改造大脑.md
     role: 运动收益
     reason: 从大脑和情绪角度理解运动为什么是基础生活方式。
-    status: planned
+    status: in_library
   - title: 身体使用手册
     author: Kelly Starrett
     slug: shen-ti-shi-yong-shou-ce
@@ -41,10 +43,12 @@ books:
     reason: 用专业指南补足运动频率、强度和安全边界。
     status: in_library
   - title: 精力管理
-    author: 待补
+    author: 吉姆·洛尔,托尼·施瓦茨
+    slug: jing-li-guan-li
+    path: books/效率习惯/吉姆·洛尔,托尼·施瓦茨-精力管理.md
     role: 能量节奏
     reason: 把健康行为和精力、恢复、工作节奏连接起来。
-    status: planned
+    status: in_library
   - title: 超越百岁
     author: 彼得·阿提亚
     slug: chao-yue-bai-sui
