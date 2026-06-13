@@ -13,15 +13,19 @@ books:
     reason: 作为主框架建立营养学概念、证据和争议意识。
     status: planned
   - title: 我们为什么会生病
-    author: 待补
+    author: Randolph M. Nesse, George C. Williams
+    slug: wo-men-wei-shen-me-hui-sheng-bing
+    path: books/健康运动/Randolph M. Nesse,George C. Williams-我们为什么会生病.md
     role: 演化医学
     reason: 从演化视角理解现代疾病和身体环境错配。
-    status: planned
+    status: in_library
   - title: 肥胖代码
-    author: 待补
+    author: Jason Fung
+    slug: fei-pang-dai-ma
+    path: books/健康运动/Jason Fung-肥胖代码.md
     role: 争议视角
     reason: 作为代谢和肥胖解释的争议视角阅读，不能直接当处方。
-    status: planned
+    status: in_library
   - title: 深度营养
     author: 凯瑟琳·沙纳汉
     slug: shen-du-ying-yang
