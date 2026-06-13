@@ -15,10 +15,12 @@ books:
     reason: "先看媒介形式如何把公共讨论推向娱乐化。"
     status: in_library
   - title: 注意力商人
-    author: 待补
+    author: Tim Wu
+    slug: zhu-yi-li-shang-ren
+    path: books/社会科学/Tim Wu-注意力商人.md
     role: 注意力商业
     reason: "解释注意力如何被捕获、包装和出售。"
-    status: planned
+    status: in_library
   - title: 过滤泡
     author: 伊莱·帕里泽
     slug: guo-lv-pao
@@ -27,15 +29,19 @@ books:
     reason: "说明个性化推荐如何改变信息接触和公共事实。"
     status: in_library
   - title: 监视资本主义时代
-    author: 待补
+    author: Shoshana Zuboff
+    slug: jian-shi-zi-ben-zhu-yi-shi-dai
+    path: books/社会科学/Shoshana Zuboff-监视资本主义时代.md
     role: 数据监控
     reason: "把注意力机制连接到行为数据和预测商业。"
-    status: planned
+    status: in_library
   - title: 算法霸权
-    author: 待补
+    author: 凯西·奥尼尔
+    slug: suan-fa-ba-quan
+    path: books/社会科学/凯西·奥尼尔-算法霸权.md
     role: 算法伤害
     reason: "用算法决策案例呈现偏见、责任和制度风险。"
-    status: planned
+    status: in_library
   - title: 平台革命
     author: 杰奥夫雷G. 帕克,马歇尔W. 范·埃尔斯泰恩,桑基特·保罗·邱达利
     slug: ping-tai-ge-ming

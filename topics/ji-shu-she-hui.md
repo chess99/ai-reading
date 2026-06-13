@@ -15,15 +15,19 @@ books:
     reason: 先把技术看成会组合、演进和扩散的系统，而不是单个工具。
     status: in_library
   - title: 必然
-    author: 待补
+    author: 凯文·凯利
+    slug: bi-ran
+    path: books/社会科学/凯文·凯利-必然.md
     role: 网络趋势
     reason: 用网络化、流动化和协作化理解数字社会的长期倾向。
-    status: planned
+    status: in_library
   - title: 失控
-    author: 待补
+    author: 凯文·凯利
+    slug: shi-kong
+    path: books/社会科学/凯文·凯利-失控.md
     role: 复杂系统
     reason: 帮助读者看见技术系统中的涌现、自组织和不可完全控制。
-    status: planned
+    status: in_library
   - title: 理解媒介
     author: 马歇尔·麦克卢汉
     slug: li-jie-mei-jie
@@ -39,10 +43,12 @@ books:
     reason: 说明媒介形式如何把公共讨论推向轻快、碎片和表演。
     status: in_library
   - title: 监视资本主义时代
-    author: 待补
+    author: Shoshana Zuboff
+    slug: jian-shi-zi-ben-zhu-yi-shi-dai
+    path: books/社会科学/Shoshana Zuboff-监视资本主义时代.md
     role: 数据权力
     reason: 解释平台如何把行为数据、预测和商业利益连接起来。
-    status: planned
+    status: in_library
   - title: 平台革命
     author: 杰奥夫雷G. 帕克,马歇尔W. 范·埃尔斯泰恩,桑基特·保罗·邱达利
     slug: ping-tai-ge-ming
