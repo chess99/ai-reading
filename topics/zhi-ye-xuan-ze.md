@@ -8,15 +8,19 @@ group: 职业资本
 date: '2026-06-06'
 books:
   - title: 远见
-    author: 待补
+    author: 布赖恩·费瑟斯通豪
+    slug: yuan-jian
+    path: books/个人成长/布赖恩·费瑟斯通豪-远见.md
     role: 职业周期
     reason: 先把职业选择放进长期阶段，而不是只看眼前职位。
-    status: planned
+    status: in_library
   - title: 职业锚
-    author: 待补
+    author: 埃德加·施恩
+    slug: zhi-ye-mao
+    path: books/个人成长/埃德加·施恩-职业锚.md
     role: 动机锚点
     reason: 帮助识别一个人在职业中不愿长期牺牲的价值和约束。
-    status: planned
+    status: in_library
   - title: 你的降落伞是什么颜色
     author: 理查德·尼尔森·鲍利斯
     slug: ni-de-jiang-luo-san-shi-shen-me-yan-se
