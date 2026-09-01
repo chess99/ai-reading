@@ -1,4 +1,10 @@
 {
+  "1984": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/aba32c80813abad58g0189a1",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：《1984》/ [英]乔治·奥威尔，书名与作者精确匹配；排除同名年代题材网络小说及合集"
+  },
   "10-bei-bi-liang-bei-geng-rong-yi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/32732670813abb39ag011d6c",
@@ -16,11 +22,28 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
   },
+  "a-bright-shining-lie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/57332720811e23a13g0138d2",
+    "checkedAt": "2026-09-01",
+    "note": "A Bright Shining Lie / Neil Sheehan / score 130"
+  },
+  "a-day-in-the-life-of-abed-salama": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文书名与 Nathan Thrall、繁中书名《五岁米拉德的末班车》及作者译名内森·萨拉尔搜索，未发现可靠匹配；排除同名末班车网络小说"
+  },
   "a-problem-from-hell": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/e3c32370811e2967dg017994",
     "checkedAt": "2026-08-26",
     "note": "人工核验：A Problem from Hell / Samantha Power，书名与作者均精确匹配"
+  },
+  "a-short-history-of-life-on-earth": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a5d32090813ab7ca8g0126f9",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《地球生命小史》/ 亨利·吉，中文译名与 Henry Gee 原书 A (Very) Short History of Life on Earth 对应；排除其他作者的同类生命史书"
   },
   "ai-2041": {
     "status": "found",
@@ -34,11 +57,27 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
   },
+  "an-dou": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/244326a0813abb8f7g010574",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：《暗斗：一个书生的文化抗战》 / 吴真，副标题与作者完全匹配"
+  },
   "an-quan-bian-ji": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/bca32990811e90c66g0129df",
     "checkedAt": "2026-07-03",
     "note": "安全边际 / 塞思·卡拉曼 / score 130"
+  },
+  "an-shi-zhi-luan": {
+    "status": "not_found",
+    "checkedAt": "2026-08-28",
+    "note": "manual-audit: no reliable match for 张诗坪、胡可奇《安史之乱：历史、宣传与神话》; exact-title results were different books by 石云涛 and 王猛"
+  },
+  "arab-and-jew": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "manual-audit: searched Arab and Jew / David K. Shipler; returned results had unrelated titles or authors, with no reliable match"
   },
   "ba-bi-lun-zui-fu-you-de-ren": {
     "status": "found",
@@ -57,6 +96,11 @@
     "url": "https://weread.qq.com/web/bookDetail/b20321c05e0320b201f6a11",
     "checkedAt": "2026-07-03",
     "note": "巴菲特致股东的信（修订版） / 沃伦·巴菲特 查理·芒格 / score 130"
+  },
+  "bad-influence": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文书名、副标题 How the Internet Hijacked Our Health 与作者 Deborah Cohen 搜索，未发现原书或可靠中文版本；已排除同名异书和仅含 influence 词项的无关结果"
   },
   "bao-jin-wo": {
     "status": "found",
@@ -99,6 +143,12 @@
     "url": "https://weread.qq.com/web/bookDetail/b3a32a105ae271b3a408ea4",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
+  },
+  "black-flags": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8f232390811e1c99bg01124e",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：Black Flags / Joby Warrick，书名与作者完全匹配"
   },
   "bo-en-si-xin-qing-xu-liao-fa": {
     "status": "found",
@@ -171,6 +221,12 @@
     "checkedAt": "2026-07-03",
     "note": "超越感觉：批判性思考指南（第8版） / [美]文森特·鲁吉罗 / score 110"
   },
+  "chao-yue-wu-qiong-da": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f1f3277071543c41f1fe2fd",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《超越无穷大：一次跨越数学边界的冒险之旅》/ 尤金妮娅·程，中文主书名与作者精确匹配 Beyond Infinity"
+  },
   "chen-si-lu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/5ce32e707198e43e5ce7fe4",
@@ -211,12 +267,6 @@
     "status": "not_found",
     "checkedAt": "2026-08-19",
     "note": "manual-audit: no reliable match after English title, Edward Fishman, and Chinese title variant searches"
-  },
-  "ci-wei-yu-hu-li": {
-    "status": "found",
-    "url": "https://weread.qq.com/web/bookDetail/783322a0811e89267g017c37",
-    "checkedAt": "2026-08-26",
-    "note": "人工核验：《刺猬与狐狸》/ 以赛亚·伯林，书名与作者均精确匹配"
   },
   "chong-xin-ding-yi-gong-si": {
     "status": "found",
@@ -272,10 +322,21 @@
     "checkedAt": "2026-08-17",
     "note": "manual-audit: verified Chinese edition title and all three authors"
   },
+  "ci-wei-yu-hu-li": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/783322a0811e89267g017c37",
+    "checkedAt": "2026-08-26",
+    "note": "人工核验：《刺猬与狐狸》/ 以赛亚·伯林，书名与作者均精确匹配"
+  },
   "cobalt-red": {
     "status": "not_found",
     "checkedAt": "2026-08-19",
     "note": "manual-audit: no reliable match after English title, Siddharth Kara, and Chinese title variant searches"
+  },
+  "common-ground": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "manual-audit: no reliable match after exact title, full subtitle, author, and Chinese title variant searches"
   },
   "cong-ling-dao-yi": {
     "status": "found",
@@ -361,6 +422,11 @@
     "checkedAt": "2026-07-03",
     "note": "定价制胜：科学定价助力净利润倍增 / 赫尔曼·西蒙 / score 110"
   },
+  "ding-san-fen": {
+    "status": "not_found",
+    "checkedAt": "2026-08-28",
+    "note": "manual-audit: no reliable match; the only partial-title result was the unrelated novel 命定三分 by 鸽王路三"
+  },
   "ding-wei": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
@@ -371,6 +437,12 @@
     "url": "https://weread.qq.com/web/bookDetail/ff432bb0811e1ae01g0172b6",
     "checkedAt": "2026-08-18",
     "note": "人工核验：书名《东方学》，作者爱德华·W·萨义德，与目标原著一致"
+  },
+  "dong-wu-nong-chang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ce332d50813abab1fg014aaa",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：《动物农场》/ [英]乔治·奥威尔，书名与作者精确匹配；排除同名异书、套装及解读书"
   },
   "dong-xue-qi-an": {
     "status": "found",
@@ -417,6 +489,16 @@
     "status": "not_found",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
+  },
+  "ends-of-the-earth": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文书名、完整副标题、Neil Shubin、尼尔·舒彬及‘世界尽头/地球尽头’等可能译名搜索，未发现原书或可靠中文版本；已排除 Paul Theroux 的同名异书"
+  },
+  "everything-is-predictable": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文书名、Tom Chivers 及‘一切皆可预测/一切都可预测/贝叶斯’等可能译名搜索，未发现原书或可靠中文版本；已排除《可预测的非理性》等同题材异书"
   },
   "fa-guo-ge-ming-lun": {
     "status": "found",
@@ -488,6 +570,18 @@
     "checkedAt": "2026-07-03",
     "note": "福格行为模型 / B.J.福格 / score 130"
   },
+  "fu-lan-ke-lin-zi-zhuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d1c32df05d106ad1cef92c8",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：富兰克林自传（经典译林） / 本杰明·富兰克林，书名与 Benjamin Franklin 均匹配"
+  },
+  "fu-lei-de-li-ke-dao-ge-la-si-zi-zhuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e81324305df8e6e810e340b",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：美国奴隶弗雷德里克·道格拉斯的人生自述 / 弗雷德里克·道格拉斯，为同一部 1845 年自传的中文题名"
+  },
   "fu-neng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/9bc32a105e10cd9bc4418ef",
@@ -553,11 +647,23 @@
     "checkedAt": "2026-08-18",
     "note": "人工核验：书名《哥德尔、艾舍尔、巴赫：集异璧之大成（特精版）》，作者[美]侯世达，与目标原著一致"
   },
+  "ge-lan-te-jiang-jun-hui-yi-lu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f5a32f50811e506c0g0175f6",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：格兰特将军回忆录 / 格兰特，中文书名与作者译名均精确匹配"
+  },
   "gei-hai-zi-yi-sheng-de-an-quan-gan": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/68132520811e3287cg016e70",
     "checkedAt": "2026-07-03",
     "note": "给孩子一生的安全感 / 林紫 / score 130"
+  },
+  "ghost-wars": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/040327a0811e244a0g0118d4",
+    "checkedAt": "2026-08-29",
+    "note": "人工核验：Ghost Wars / Steve Coll，英文书名与作者均精确匹配"
   },
   "gong-jian-she-qu": {
     "status": "not_found",
@@ -581,6 +687,12 @@
     "url": "https://weread.qq.com/web/bookDetail/c9d327e0727abffcc9d74ab",
     "checkedAt": "2026-07-03",
     "note": "工作、消费主义和新穷人 / 齐格蒙特·鲍曼 / score 130"
+  },
+  "goodbye-to-all-that": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ab8328c0811e232fcg014e51",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：《Goodbye to All That》/ Robert Graves，书名与作者均精确匹配"
   },
   "gou-tong-de-ben-zhi": {
     "status": "found",
@@ -714,10 +826,31 @@
     "checkedAt": "2026-07-03",
     "note": "黑天鹅 / 纳西姆·尼古拉斯·塔勒布 / score 130"
   },
+  "hello-world": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文书名、Hannah Fry、汉娜·弗莱及算法时代相关译名搜索；作者结果仅有《爱情数学》和套装，未发现 Hello World 或可靠中文译本匹配"
+  },
+  "hidden-guests": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文书名、法文原名 Les cellules buissonnières 与作者 Lise Barnéoud 搜索，未发现原书或可靠中文版本；已排除唯一返回的无关技术书"
+  },
+  "hirohito-and-the-making-of-modern-japan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b3d32a40813ab6c6bg018076",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《真相：裕仁天皇与现代日本的形成》/ 赫伯特·比克斯，官方中文译名与 Herbert P. Bix 原书精确匹配；排除题名不同的《真相：裕仁天皇与侵华战争》"
+  },
   "house-of-huawei": {
     "status": "not_found",
     "checkedAt": "2026-08-19",
     "note": "manual-audit: no reliable match after English title, Eva Dou, and Chinese title variant searches"
+  },
+  "how-to-change-a-memory": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：以英文书名、Steve Ramirez、改变记忆、如何改变记忆分别搜索，未找到书名与作者可靠匹配的微信读书版本；排除 Steven Ramirez 的近似作者作品及记忆术、创伤疗法等异书"
   },
   "hua-shan-jiang-tou-sun-zi-bing-fa": {
     "status": "found",
@@ -730,6 +863,12 @@
     "url": "https://weread.qq.com/web/bookDetail/213325005c7b94213a03b97",
     "checkedAt": "2026-07-03",
     "note": "唤醒老虎：启动自我疗愈本能 / [美]彼得·莱文 [美]安·弗雷德里克 / score 110"
+  },
+  "huang-se-qiang-zhi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/34b32580813ab9c62g012ec8",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：黄色墙纸（轻经典） / [美]夏洛特·帕金斯·吉尔曼，书名与 Charlotte Perkins Gilman 均匹配"
   },
   "hun-dun": {
     "status": "found",
@@ -749,11 +888,23 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
   },
+  "imperial-reckoning": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/97632f60811e2c52dg01757a",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《Imperial Reckoning》/ Caroline Elkins，英文书名与作者均精确匹配"
+  },
   "invisible-child": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/032320f0813ab7c77g0140d1",
     "checkedAt": "2026-08-26",
     "note": "人工核验：《看不见的孩子》 / 安德里亚·埃利奥特，中文译名与作者匹配"
+  },
+  "ji-e-de-sheng-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/32c322d072aadd6432c59a9",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：《饥饿的盛世：乾隆时代的得与失》 / 张宏杰，书名与作者完全匹配"
   },
   "ji-jiang-dao-lai-de-lang-chao": {
     "status": "not_found",
@@ -765,6 +916,12 @@
     "url": "https://weread.qq.com/web/bookDetail/17c323f0813ab6fb3g0116dc",
     "checkedAt": "2026-07-03",
     "note": "寂静的春天（英文原版）Silent Spring / Rachel Carson / score 110"
+  },
+  "ji-kang-chuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2ae321c0813ab738ag0179e3",
+    "checkedAt": "2026-08-29",
+    "note": "人工核验：《嵇康传》 / 王晓毅，书名与作者均精确匹配"
   },
   "ji-shu-de-ben-zhi": {
     "status": "found",
@@ -778,6 +935,12 @@
     "checkedAt": "2026-07-03",
     "note": "技术交易系统新概念 / 威尔斯·威尔德 / score 130"
   },
+  "ji-ti-xing-dong-de-luo-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b7e326b071cd7c7cb7e4b03",
+    "checkedAt": "2026-08-18",
+    "note": "人工核验：《集体行动的逻辑：公共物品与集团理论》 / 曼瑟·奥尔森，书名主体、作者及副标题均与目标版本一致"
+  },
   "ji-xie-jiao-yi-xi-tong": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/279329f0811e1e7d9g011604",
@@ -789,6 +952,12 @@
     "url": "https://weread.qq.com/web/bookDetail/4993214059b411499dc1b44",
     "checkedAt": "2026-07-03",
     "note": "基业长青（珍藏版） / [美]吉姆·柯林斯 / score 130"
+  },
+  "ji-yin-chuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b7e323205e1270b7e5f9c0a",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《基因传》/ 悉达多·穆克吉，书名与作者精确匹配；排除精华版、解读书、套装及《基因传：众生之源》精装异版本"
   },
   "jia-zhi-tou-zi-cong-ge-lei-e-mu-dao-ba-fei-te": {
     "status": "found",
@@ -941,17 +1110,17 @@
     "checkedAt": "2026-07-03",
     "note": "开放社会及其敌人（全二卷） / 波普尔 / score 130"
   },
-  "ji-ti-xing-dong-de-luo-ji": {
-    "status": "found",
-    "url": "https://weread.qq.com/web/bookDetail/b7e326b071cd7c7cb7e4b03",
-    "checkedAt": "2026-08-18",
-    "note": "人工核验：《集体行动的逻辑：公共物品与集团理论》 / 曼瑟·奥尔森，书名主体、作者及副标题均与目标版本一致"
-  },
   "kan-bu-jian-de-nv-xing": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f1532210813ab7439g018060",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
+  },
+  "kan-bu-jian-de-zhong-dong": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ee032940811e81c81g016152",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：《看不见的中东》 / 姚璐，书名与作者完全匹配"
   },
   "kan-de-jian-de-zheng-yi": {
     "status": "found",
@@ -1006,17 +1175,17 @@
     "checkedAt": "2026-07-03",
     "note": "跨越鸿沟：颠覆性产品营销指南（原书第3版） / 杰弗里·摩尔 / score 110"
   },
+  "la-fa-ye-te": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2ba32660811e8d714g016b32",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：《拉法耶特》 / 冯翔，书名与作者完全匹配"
+  },
   "lang-du-shou-ce": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/773326f0813ab8774g01247d",
     "checkedAt": "2026-07-03",
     "note": "新朗读手册 / [美]吉姆•崔利斯 / score 110"
-  },
-  "lian-bang-dang-ren-wen-ji": {
-    "status": "found",
-    "url": "https://weread.qq.com/web/bookDetail/2c432fb071f8f0d52c44f19",
-    "checkedAt": "2026-08-17",
-    "note": "人工核验：书名《联邦党人文集》，作者亚历山大·汉密尔顿、詹姆斯·麦迪逊、约翰·杰伊，排除英文版、导读版与讲稿"
   },
   "li-jie-mei-jie": {
     "status": "found",
@@ -1029,6 +1198,18 @@
     "url": "https://weread.qq.com/web/bookDetail/b8a320d071f1909cb8a36bc",
     "checkedAt": "2026-08-27",
     "note": "人工核验：《历史深处的忧虑：近距离看美国之一》 / 林达，书名与作者均精确匹配"
+  },
+  "lian-bang-dang-ren-wen-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2c432fb071f8f0d52c44f19",
+    "checkedAt": "2026-08-17",
+    "note": "人工核验：书名《联邦党人文集》，作者亚历山大·汉密尔顿、詹姆斯·麦迪逊、约翰·杰伊，排除英文版、导读版与讲稿"
+  },
+  "liao-fan-si-xun": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/39c32bc05df50939cb38080",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：了凡四训 / [明]袁了凡，书名与作者精确匹配；选用无副标题的原著版本"
   },
   "lin-jia-de-bai-wan-fu-weng": {
     "status": "found",
@@ -1116,6 +1297,12 @@
     "checkedAt": "2026-07-03",
     "note": "美国大城市的死与生（60周年致敬版） / [加]简·雅各布斯 / score 130"
   },
+  "mei-li-xin-shi-jie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/eb232b50813abbb25g013c9c",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：《美丽新世界（英文原版）Brave New World》/ Aldous Huxley，中文书名、英文原名与作者均匹配；排除亦舒同名作品及《重返美丽新世界》"
+  },
   "mei-qi-deng-xiao-ying": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/1df32da0813ab9e38g0101bc",
@@ -1128,11 +1315,23 @@
     "checkedAt": "2026-07-03",
     "note": "每周工作4小时 / [美]费里斯 / score 130"
   },
+  "mi-xi-xi-bi-he-shang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c1632ce0813abb7c1g012926",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：Life on the Mississippi 密西西比河上（英文原版，插图版） / 马克·吐温，排除青少改写本后采用原著版本"
+  },
   "min-fa-dian-yu-ri-chang-sheng-huo": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/acd32cc0813ab6fa4g015172",
     "checkedAt": "2026-07-03",
     "note": "民法典与日常生活 / 彭诚信 主编 陈吉栋 副主编 / score 130"
+  },
+  "my-early-life": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2a332a50811e21a64g010082",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：My Early Life / Winston S. Churchill，书名与作者匹配"
   },
   "n-shi-pin-cha": {
     "status": "found",
@@ -1175,11 +1374,28 @@
     "checkedAt": "2026-07-03",
     "note": "尼各马可伦理学 I.1—III.5（希汉英对照） / [古希腊]亚里士多德 / score 110"
   },
+  "no-logo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/75332e705e1092753cc63a6",
+    "checkedAt": "2026-08-30",
+    "note": "人工扩展搜索：《NO LOGO：颠覆品牌全球统治》/ 娜奥米·克莱恩，与 No Logo / Naomi Klein 的题名、中文副标题和作者译名匹配"
+  },
+  "nuts-and-bolts": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文书名、完整副标题 Seven Small Inventions That Changed the World in a Big Way、Roma Agrawal、作者音译及‘七个/七种小发明’等可能译名搜索，未发现原书或可靠中文版本；已排除 Jon Elster 的同名异书"
+  },
   "nv-quan-bian-hu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/4443252072040db54440512",
     "checkedAt": "2026-08-26",
     "note": "人工核验：《为女权辩护：关于政治及道德问题的批判》/ 玛丽·沃斯通克拉夫特，与本次完整原著一致"
+  },
+  "nv-xing-de-ao-mi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ba232180811e80546g0176d4",
+    "checkedAt": "2026-08-31",
+    "note": "人工核验：《女性的奥秘》/ [美]贝蒂·弗里丹；书名精确匹配，作者为 Betty Friedan 的通行中文译名"
   },
   "pao-wai-mai": {
     "status": "found",
@@ -1210,6 +1426,12 @@
     "url": "https://weread.qq.com/web/bookDetail/e0a32050813abaf95g0113cc",
     "checkedAt": "2026-07-03",
     "note": "贫穷的本质：我们为什么摆脱不了贫穷（全新增订版） / [美]阿比吉特·班纳吉 [法]埃斯特·迪弗洛 / score 110"
+  },
+  "ping-mian-guo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/309326c0813ab8223g010a55",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：平面国 / [英]埃德温·A.艾勃特，中文译名与 Edwin A. Abbott 均匹配"
   },
   "ping-tai-ge-ming": {
     "status": "found",
@@ -1334,6 +1556,12 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
   },
+  "ren-jian-ci-hua": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/97f32cc05c6d4f97f65e89c",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：人间词话 / [清]王国维，书名与作者均精确匹配"
+  },
   "ren-lei-jian-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/d4a322a05d0f04d4a01f0d6",
@@ -1370,6 +1598,11 @@
     "checkedAt": "2026-07-03",
     "note": "日本蜡烛图技术：古老东方投资术的现代指南 / 史蒂夫·尼森 / score 110"
   },
+  "right-kind-of-wrong": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：依次按英文书名、常见译名“正确犯错”“正确的错”和作者 Amy Edmondson / 艾米·埃德蒙森搜索；仅找到作者的《无畏的组织》等异书，没有书名与作者同时匹配的版本"
+  },
   "ru-he-rang-ni-ai-de-ren-ai-shang-ni": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/df032310715aa36edf07717",
@@ -1394,10 +1627,28 @@
     "checkedAt": "2026-07-03",
     "note": "如何阅读一本小说 / 托马斯·福斯特 / score 130"
   },
+  "sai-er-bo-en-bo-wu-zhi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/856324a05e44d5856685761",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：塞尔伯恩博物志 / 吉尔伯特·怀特，书名与作者均精确匹配"
+  },
   "save-the-cat-xie-qing-shao-nian-xiao-shuo": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
+  },
+  "science-fictions": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c20320e0813abbeabg012cea",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《被败坏的学术：科研中的造假、偏见、疏忽与炒作》 / [英]斯图尔特·里奇；中文书名对应 Science Fictions，作者精确匹配，排除同名科幻类结果"
+  },
+  "shang-di-zhi-tou-zi-ma": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/bd5320f07186f617bd52222",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《上帝掷骰子吗？：量子物理史话（升级版）》 / 曹天元；书名、作者及本次 2019 升级版均精确匹配，排除王了了同名异书与后续精装修订版"
   },
   "shang-ye-mo-shi-xin-sheng-dai": {
     "status": "found",
@@ -1523,6 +1774,12 @@
     "checkedAt": "2026-07-03",
     "note": "生死课（译文纪实） / 袁凌 / score 130"
   },
+  "shi-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/40332ab071543c1f403a69f",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：史记（公版） / [西汉]司马迁；书名与作者精确匹配，选择公版原著而非白话、节选、改编或分册版本"
+  },
   "shi-jian-de-mei-gui": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/71032f5071543bcf710696c",
@@ -1569,6 +1826,12 @@
     "status": "not_found",
     "checkedAt": "2026-08-26",
     "note": "人工核验：同名候选作者为毛华鹤，并非 Daniel Yergin；按作者及英文原名继续搜索仍无可靠匹配"
+  },
+  "shi-yu-ji-xian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/aab32550813ab7368g013d4a",
+    "checkedAt": "2026-08-28",
+    "note": "始于极限：女性主义往复书简 / [日]上野千鹤子 [日]铃木凉美；书名主体和两位作者均匹配"
   },
   "shu-niu": {
     "status": "found",
@@ -1630,6 +1893,11 @@
     "checkedAt": "2026-07-03",
     "note": "随机漫步的傻瓜 / 纳西姆·尼古拉斯·塔勒布 / score 130"
   },
+  "supremacy": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按 Supremacy 与 Parmy Olson 搜索，未找到书名、作者相符的版本；最高候选为 John Piper 的 A Godward Life，属于误匹配"
+  },
   "tai-yang-de-yin-ying": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/d3632980811e8205dg0187d2",
@@ -1648,10 +1916,67 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
   },
+  "testament-of-youth": {
+    "status": "not_found",
+    "checkedAt": "2026-08-31",
+    "note": "manual-audit: searched Testament of Youth, Vera Brittain, 维拉·布里顿/布里坦, 青春誓言, 青春作证 and 青春的证明; results were unrelated books, including 森村诚一《青春的证明》"
+  },
+  "the-dead-hand": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/45b326d0811e2b8ffg011d6c",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：The Dead Hand / David Hoffman，与 David E. Hoffman 的书名和作者精确匹配"
+  },
+  "the-double-x-economy": {
+    "status": "not_found",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：英文书名无候选；继续搜索“双X经济”“双重X经济”和 Linda Scott，均无书名与作者可靠匹配"
+  },
+  "the-female-eunuch": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/13332ed0811e21fa4g01822a",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：The Female Eunuch / Germaine Greer，英文书名与作者均精确匹配"
+  },
+  "the-good-war": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/42f324c0811e243f6g016d2a",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：The Good War / Studs Terkel，英文书名与作者均精确匹配；排除研究该书的《斯特兹·特克尔和他的〈“好战争”〉》"
+  },
+  "the-great-tradition": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f2532460813ab9fb6g01605c",
+    "checkedAt": "2026-08-30",
+    "note": "人工扩展搜索：中文第三版《伟大的传统》/ [英]利维斯，与 The Great Tradition / F. R. Leavis 的书名译名和作者均匹配；排除 Annette T. Rubinstein 的同名异书"
+  },
+  "the-greywacke": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按 The Greywacke、Nick Davidson、灰瓦克、杂砂岩及副标题人物组合扩展搜索，未发现书名与作者可靠匹配的微信读书版本；已排除无关地质教材与科学史书"
+  },
+  "the-interesting-narrative-of-olaudah-equiano": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/76232700811e2429ag018fee",
+    "checkedAt": "2026-08-30",
+    "note": "人工扩展搜索：The Interesting Narrative of the Life of Olaudah Equiano / Olaudah Equiano，完整英文题名与作者均精确匹配"
+  },
+  "the-road-to-oxiana": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f7332200811e29240g013675",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：The Road to Oxiana / Robert Byron，书名与作者完全匹配"
+  },
   "the-thinking-machine": {
     "status": "not_found",
     "checkedAt": "2026-08-26",
     "note": "人工核验：英文书名无可靠匹配；《黄仁勋传》候选作者为刘与白，并非 Stephen Witt"
+  },
+  "the-years-of-extermination": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f1e32ce0811e26424g018fd7",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：The Years of Extermination / Saul Friedlander，与 Saul Friedländer 的书名和作者精确匹配"
   },
   "tiao-zhe-ti-ta-wu-qu-shang-ban": {
     "status": "found",
@@ -1700,11 +2025,22 @@
     "checkedAt": "2026-07-03",
     "note": "拖延心理学：越拖越慌？救急指南 / 简·博克 莱诺拉·袁 / score 110"
   },
+  "wa-er-deng-hu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/11832730813aba87eg0185a0",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：瓦尔登湖（英文原版） / Henry David Thoreau，书名与作者均精确匹配"
+  },
   "wan-li-shi-wu-nian": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/af732390813ab74f3g019ddd",
     "checkedAt": "2026-07-03",
     "note": "万历十五年（经典版） / [美]黄仁宇 / score 130"
+  },
+  "wan-wu-de-shi-jie": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：以中文书名含/不含引号、英文原名 An Immense World、Ed Yong、埃德·扬分别搜索，未找到书名与作者可靠匹配的微信读书版本；排除《眼生万物》及作者其他作品《我包罗万象》"
   },
   "wan-zheng-de-cheng-zhang": {
     "status": "found",
@@ -1789,6 +2125,12 @@
     "checkedAt": "2026-07-03",
     "note": "我们为什么要睡觉？ / 马修·沃克 / score 130"
   },
+  "wu-gu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/28f32a90813abafa1g01939f",
+    "checkedAt": "2026-08-29",
+    "note": "人工核验：《巫蛊：中国文化的历史暗流》 / 邓启耀，完整书名与作者均匹配；已排除同名网络小说"
+  },
   "wu-he-zhi-zhong": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/d1732010813ab983cg012120",
@@ -1842,6 +2184,18 @@
     "url": "https://weread.qq.com/web/bookDetail/55b32da0813ab864cg017b6c",
     "checkedAt": "2026-07-03",
     "note": "系统之美（全新升级版） / 德内拉·梅多斯 / score 130"
+  },
+  "xi-xian-wu-zhan-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/df332790721d0c23df352fd",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：《西线无战事》/ 埃里希·玛丽亚·雷马克，书名与作者精确匹配；排除同名网络小说及解读书"
+  },
+  "xian-gei-a-er-ji-nong-de-hua-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/03b326005d170703ba15f85",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：《献给阿尔吉侬的花束》/ 丹尼尔·凯斯，书名与作者精确匹配；排除学生版英文原版、《阿尔吉侬、查理与我》及作者标为‘等’的合集候选"
   },
   "xiang-jing-ji-xue-jia-yi-yang-si-kao": {
     "status": "found",
@@ -1944,6 +2298,12 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
   },
+  "xin-qi-ji-chuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f7632fa0813ab9ff0g0117dd",
+    "checkedAt": "2026-08-29",
+    "note": "人工核验：《辛弃疾传》 / 殷茹，书名与作者均精确匹配"
+  },
   "xing-bie-da-jie": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/34032c20813ab94b8g0106d5",
@@ -2016,6 +2376,12 @@
     "checkedAt": "2026-07-03",
     "note": "厌女（增订本） / [日]上野千鹤子 / score 130"
   },
+  "yao-you-guang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/38632c10811e8a9cfg018084",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：要有光 / 梁鸿，书名与作者精确匹配"
+  },
   "ye-xu-ni-gai-zhao-ge-ren-liao-liao": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/16832d80726d70b6168b11e",
@@ -2027,6 +2393,12 @@
     "url": "https://weread.qq.com/web/bookDetail/15332930813ab7572g018073",
     "checkedAt": "2026-07-03",
     "note": "一本书读懂财报 / 肖星 / score 130"
+  },
+  "yi-jian-zi-ji-de-fang-jian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/423320f0813ab8f58g01571e",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：一间自己的房间 / [英]弗吉尼亚·伍尔夫，书名与作者均精确匹配；排除解读书与套装"
   },
   "yi-jiao-yi-wei-sheng": {
     "status": "found",
@@ -2069,6 +2441,12 @@
     "url": "https://weread.qq.com/web/bookDetail/36a320b0813ab7713g016e4b",
     "checkedAt": "2026-07-03",
     "note": "因果推断与机器学习 / 郭若城 等 / score 110"
+  },
+  "ying-wei-da-zhi-dao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9d332070813ab9be3g017d10",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《英伟达之道》/ [美]金泰，中文书名精确匹配；金泰是 Tae Kim 的中文姓名写法，排除英伟达主题解读书"
   },
   "ying-wen-xie-zuo-zhi-nan": {
     "status": "found",
@@ -2130,6 +2508,11 @@
     "checkedAt": "2026-07-03",
     "note": "优秀到不能被忽视 / 卡尔·纽波特 / score 130"
   },
+  "your-face-belongs-to-us": {
+    "status": "not_found",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：按英文原书名与作者 Kashmir Hill 搜索，未发现原书或可靠中文版本；已排除仅属同类主题的人工智能与隐私书籍"
+  },
   "yu-ba-bu-neng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/121329505e2f9f121e243ec",
@@ -2172,11 +2555,23 @@
     "checkedAt": "2026-08-26",
     "note": "人工核验：《原子弹秘史：图文版》 / 理查德·罗兹，书名主体与作者译名匹配"
   },
+  "yue-han-sheng-chuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/41f32410813ab7d79g017ed1",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：《约翰生传：插图珍藏本（全三卷）》/ 詹姆斯·鲍斯威尔，书名主体与 James Boswell 的中文译名精确匹配；排除相关研究著作《灵魂的挣扎》"
+  },
   "yun-dong-gai-zao-da-nao": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/1f4326e0813ab7e0fg0167ca",
     "checkedAt": "2026-07-03",
     "note": "运动改造大脑：动起来能解决你99%的内耗 / [美]约翰·瑞迪 埃里克·哈格曼 / score 110"
+  },
+  "zai-huo-xing-mai-fang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/48c32a70813ab9b96g0192cb",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《在火星买房：太空移民计划的可行性分析报告》/ [美]凯利·韦纳史密斯 [美]查克·韦纳史密斯，书名主体和两位作者均与英文原版精确匹配"
   },
   "zao-sheng": {
     "status": "not_found",
@@ -2249,6 +2644,12 @@
     "checkedAt": "2026-08-18",
     "note": "manual-audit: exact title and author match（哲学家的最后一课 / 朱锐）"
   },
+  "zhen-han-shi-jie-de-shi-tian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/7ba32270811e33cfdg011db0",
+    "checkedAt": "2026-08-28",
+    "note": "人工核验：《震撼世界的十天》 / 约翰·里德，书名和作者姓名匹配；微信读书将作者国籍误标为英国"
+  },
   "zhen-shi-de-xing-fu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/27c328705ae2c427ca53ff0",
@@ -2291,6 +2692,12 @@
     "checkedAt": "2026-07-03",
     "note": "政治经济学及赋税原理 / 大卫·李嘉图 / score 130"
   },
+  "zhi-neng-jian-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/13732ba0811e82087g012826",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《智能简史》/ [美]麦克斯·班尼特，书名精确匹配，作者为 Max Bennett 的通行中文译名；排除多部《人工智能简史》及于非的同名异书"
+  },
   "zhi-ren-zhi-shang": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/a24329f0813ab950ag015395",
@@ -2314,6 +2721,12 @@
     "url": "https://weread.qq.com/web/bookDetail/faf32320597c65faf1d56e6",
     "checkedAt": "2026-07-03",
     "note": "只有偏执狂才能生存 / 安迪·格鲁夫 / score 130"
+  },
+  "zhong-guo-hui-hua": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/556324e0813ab6de1g018a8d",
+    "checkedAt": "2026-09-01",
+    "note": "人工核验：《中国绘画：远古至唐》 / [美]巫鸿；书名、副题与作者精确匹配，排除同系列《五代至南宋》及其他巫鸿著作"
   },
   "zhong-guo-jin-dai-shi": {
     "status": "found",
@@ -2411,6 +2824,24 @@
     "checkedAt": "2026-07-03",
     "note": "自律的交易者 / 马克·道格拉斯 / score 130"
   },
+  "zi-shen-shen-chu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2133298071c3a94e2131b61",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：自深深处 / [英]奥斯卡·王尔德，书名与 Oscar Wilde 均精确匹配"
+  },
+  "zi-si-de-ji-yin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/fb732f6071691b6efb7de4b",
+    "checkedAt": "2026-08-31",
+    "note": "人工核验：《自私的基因（40周年增订版）》/ 理查德·道金斯；书名主体与作者精确匹配，排除读书堂同名解读书。本次原文为 1989 第二版，微信读书链接指向同一原作的后续增订版"
+  },
+  "zi-you-yu-fan-rong-de-guo-du": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ad632180813ab7414g0158c6",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：自由与繁荣的国度 / 路德维希·冯·米瑟斯；书名精确匹配，作者为米塞斯的常见异译"
+  },
   "zi-zi-zhu-ji": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
@@ -2421,6 +2852,12 @@
     "url": "https://weread.qq.com/web/bookDetail/d04320f0811e1a954g0190c9",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
+  },
+  "zong-jiao-jing-yan-zhi-zhong-zhong": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/20832ba0813ab91a5g012d93",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：宗教经验之种种 / [美]威廉·詹姆斯，书名与作者均精确匹配"
   },
   "zou-chu-wei-ji": {
     "status": "not_found",
@@ -2443,6 +2880,12 @@
     "url": "https://weread.qq.com/web/bookDetail/6aa32c50813ab7e0eg011b5e",
     "checkedAt": "2026-07-03",
     "note": "最小阻力之路 / 罗伯特·弗里茨 / score 130"
+  },
+  "zuo-ri-de-shi-jie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/80a324f0716b1a6480af682",
+    "checkedAt": "2026-08-30",
+    "note": "人工核验：昨日的世界 / 茨威格，书名精确匹配，作者为 Stefan Zweig 的通行中文姓氏；排除《昨日之前的世界》及套装"
   },
   "zuo-zi-ji-zui-hao-mai": {
     "status": "not_found",
