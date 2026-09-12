@@ -45,6 +45,11 @@
     "checkedAt": "2026-09-01",
     "note": "人工核验：《地球生命小史》/ 亨利·吉，中文译名与 Henry Gee 原书 A (Very) Short History of Life on Earth 对应；排除其他作者的同类生命史书"
   },
+  "abundance": {
+    "status": "not_found",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：已按 Abundance / Ezra Klein / Derek Thompson 搜索；唯一标题近似结果作者为 Peter H. Diamandis、Steven Kotler，属于异书，未找到可靠匹配"
+  },
   "ai-2041": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/0bc32b20813ab6d9fg0114c1",
@@ -137,6 +142,12 @@
     "checkedAt": "2026-07-03",
     "note": "比尔·米勒投资之道 / [美]珍妮特·洛 / score 130"
   },
+  "bi-lu-wei-jian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c0532760811e8ccc9g014bfd",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：《筚路维艰》/ 萧冬连，书名与作者精确匹配"
+  },
   "bi-ran": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/02e323205c0fc602e135fde",
@@ -172,6 +183,11 @@
     "url": "https://weread.qq.com/web/bookDetail/aa4329c0811e563d2g016121",
     "checkedAt": "2026-07-03",
     "note": "伯恩斯新情绪疗法（最新修订版） / [美]伯恩斯 / score 130"
+  },
+  "breakneck": {
+    "status": "not_found",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：已按 Breakneck / Dan Wang 搜索；同名结果作者为 Erica Spindler，属于异书，未找到可靠匹配"
   },
   "bu-yuan-liang-ye-mei-guan-xi": {
     "status": "found",
@@ -432,6 +448,12 @@
     "checkedAt": "2026-07-03",
     "note": "道德经 / [春秋]老子 / score 130"
   },
+  "deng-xiao-ping-shi-dai": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/00f325d05a490000f72bda9",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：《邓小平时代》/ 傅高义（Ezra Vogel），书名精确匹配，作者为同一人的中英文名"
+  },
   "di-er-da-nao": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f3032e10813ab88b1g011a36",
@@ -528,6 +550,11 @@
     "status": "not_found",
     "checkedAt": "2026-09-01",
     "note": "人工核验：按英文书名、完整副标题、Neil Shubin、尼尔·舒彬及‘世界尽头/地球尽头’等可能译名搜索，未发现原书或可靠中文版本；已排除 Paul Theroux 的同名异书"
+  },
+  "exactly": {
+    "status": "not_found",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：已按 Exactly / Simon Winchester 及完整副标题搜索；同名结果作者为落逸尘，属于异书，未找到可靠匹配"
   },
   "everything-is-predictable": {
     "status": "not_found",
@@ -903,6 +930,11 @@
     "checkedAt": "2026-08-19",
     "note": "manual-audit: no reliable match after English title, Eva Dou, and Chinese title variant searches"
   },
+  "how-progress-ends": {
+    "status": "not_found",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：按 How Progress Ends / Carl Benedikt Frey 搜索，微信读书未返回候选，未找到可靠匹配"
+  },
   "how-to-change-a-memory": {
     "status": "not_found",
     "checkedAt": "2026-09-01",
@@ -966,6 +998,11 @@
     "url": "https://weread.qq.com/web/bookDetail/032320f0813ab7c77g0140d1",
     "checkedAt": "2026-08-26",
     "note": "人工核验：《看不见的孩子》 / 安德里亚·埃利奥特，中文译名与作者匹配"
+  },
+  "jellyfish-age-backwards": {
+    "status": "not_found",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：按 Jellyfish Age Backwards / Nicklas Brendborg 搜索，微信读书未返回候选，未找到可靠匹配"
   },
   "ji-e-de-sheng-shi": {
     "status": "found",
@@ -1290,6 +1327,18 @@
     "checkedAt": "2026-08-30",
     "note": "人工核验：了凡四训 / [明]袁了凡，书名与作者精确匹配；选用无副标题的原著版本"
   },
+  "lie-ning-de-fen-mu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b1732980811e1bf35g0126b1",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：《列宁的坟墓：一座共产帝国的崩溃》/ 大卫·雷姆尼克，中文书名与 David Remnick 的通行译名精确匹配；微信读书条目为全两册上卷入口"
+  },
+  "life-on-the-edge": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/297321b0811e1b286g018411",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：Life on the Edge: The Coming of Age of Quantum Biology / Jim Al-Khalili、Johnjoe McFadden，英文书名、副标题与两位作者均精确匹配"
+  },
   "life-s-greatest-secret": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/da6327f0813ab9153g018459",
@@ -1312,6 +1361,11 @@
     "status": "not_found",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
+  },
+  "liquid": {
+    "status": "not_found",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：按 Liquid / Mark Miodownik 搜索，未发现书名与作者可靠匹配的微信读书版本；候选均为无关材料、流体教材或技术规范"
   },
   "liu-qing-xi-fang-xian-dai-si-xiang-jiang-yi": {
     "status": "found",
@@ -1763,6 +1817,11 @@
     "checkedAt": "2026-09-01",
     "note": "人工核验：《被败坏的学术：科研中的造假、偏见、疏忽与炒作》 / [英]斯图尔特·里奇；中文书名对应 Science Fictions，作者精确匹配，排除同名科幻类结果"
   },
+  "seven-elements-that-have-changed-the-world": {
+    "status": "not_found",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：按 Seven Elements That Have Changed the World / John Browne 搜索，微信读书未返回任何候选"
+  },
   "shang-di-zhi-tou-zi-ma": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/bd5320f07186f617bd52222",
@@ -2012,6 +2071,11 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
   },
+  "six-impossible-things": {
+    "status": "not_found",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：按 Six Impossible Things / John Gribbin 搜索，未发现书名与作者可靠匹配的微信读书版本；排除《爱丽丝梦游仙境》、无关通识套装及仅在套装作者中提及 John Gribbin 的条目"
+  },
   "slavery-by-another-name": {
     "status": "not_found",
     "checkedAt": "2026-09-02",
@@ -2102,6 +2166,11 @@
     "checkedAt": "2026-09-01",
     "note": "人工核验：The Good War / Studs Terkel，英文书名与作者均精确匹配；排除研究该书的《斯特兹·特克尔和他的〈“好战争”〉》"
   },
+  "the-great-pretender": {
+    "status": "not_found",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：按 The Great Pretender / Susannah Cahalan 搜索，候选均为书名和作者无关的作品，未发现可靠微信读书版本"
+  },
   "the-great-tradition": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f2532460813ab9fb6g01605c",
@@ -2119,6 +2188,12 @@
     "checkedAt": "2026-08-30",
     "note": "人工扩展搜索：The Interesting Narrative of the Life of Olaudah Equiano / Olaudah Equiano，完整英文题名与作者均精确匹配"
   },
+  "the-perfect-theory": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/82632650811e230fdg0104a0",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：The Perfect Theory / Prof. Pedro G. Ferreira，英文书名与作者精确匹配，作者头衔不影响判断"
+  },
   "the-road-to-oxiana": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f7332200811e29240g013675",
@@ -2129,6 +2204,11 @@
     "status": "not_found",
     "checkedAt": "2026-09-03",
     "note": "人工核验：按英文书名、Paul J. Steinhardt、中文音译与准晶体关键词搜索，未找到可靠微信读书版本"
+  },
+  "the-sleeping-beauties": {
+    "status": "not_found",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：按 The Sleeping Beauties / Suzanne O'Sullivan 搜索；近似结果为川端康成小说 House of the Sleeping Beauties，属于异书，未找到可靠匹配"
   },
   "the-social-transformation-of-american-medicine": {
     "status": "not_found",
@@ -2432,6 +2512,12 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
   },
+  "xiang-yu-qi-xiang-ren": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/34132b0071a256903410e86",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：《象与骑象人》/ 乔纳森·海特，浙江人民出版社 2012 年版，ISBN 9787213050145；与本次原书版本一致，排除 2023 年《全新升级版》"
+  },
   "xiang-yue-xing-qi-er": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/083322407246320408351fc",
@@ -2527,6 +2613,12 @@
     "checkedAt": "2026-08-29",
     "note": "人工核验：《辛弃疾传》 / 殷茹，书名与作者均精确匹配"
   },
+  "xin-zhi-tan-qi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/79b32a00813ab7f2cg016306",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：《心智探奇：人类心智的起源与进化》/ [美]史蒂芬·平克，对应 How the Mind Works，中文书名与作者精确匹配；选用作者字段未混入译者的条目"
+  },
   "xing-bie-da-jie": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/34032c20813ab94b8g0106d5",
@@ -2616,6 +2708,11 @@
     "url": "https://weread.qq.com/web/bookDetail/15332930813ab7572g018073",
     "checkedAt": "2026-07-03",
     "note": "一本书读懂财报 / 肖星 / score 130"
+  },
+  "yi-dian-yuan-zhi-long": {
+    "status": "not_found",
+    "checkedAt": "2026-09-12",
+    "note": "人工核验：按《伊甸园之龙》/ Carl Sagan 搜索，候选均为同词网络小说、龙族作品或无关脑科学读物，未发现书名与作者可靠匹配的微信读书版本"
   },
   "yi-jian-zi-ji-de-fang-jian": {
     "status": "found",
@@ -2825,6 +2922,12 @@
     "url": "https://weread.qq.com/web/bookDetail/48c32a70813ab9b96g0192cb",
     "checkedAt": "2026-09-01",
     "note": "人工核验：《在火星买房：太空移民计划的可行性分析报告》/ [美]凯利·韦纳史密斯 [美]查克·韦纳史密斯，书名主体和两位作者均与英文原版精确匹配"
+  },
+  "zai-shi-jie-yu-wo-zhi-jian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b9b323f05dd665b9b7e67d3",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：《在世界与我之间》/ 塔那西斯·科茨（Ta-Nehisi Coates），书名精确匹配，作者为同一人的中英文名"
   },
   "zao-sheng": {
     "status": "not_found",
@@ -3052,6 +3155,12 @@
     "url": "https://weread.qq.com/web/bookDetail/0ea32a9071bf49470ea43a4",
     "checkedAt": "2026-07-03",
     "note": "注定一战：中美能避免修昔底德陷阱吗？ / 格雷厄姆·艾利森 / score 110"
+  },
+  "zhu-rong-ji-jiang-hua-shi-lu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f8732240813ab7383g014775",
+    "checkedAt": "2026-09-11",
+    "note": "人工核验：《朱镕基讲话实录》（全四卷）/《朱镕基讲话实录》编辑组编，书名、卷数和作者精确匹配"
   },
   "zhu-tui": {
     "status": "found",
