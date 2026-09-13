@@ -987,6 +987,12 @@
     "checkedAt": "2026-09-01",
     "note": "人工核验：《Imperial Reckoning》/ Caroline Elkins，英文书名与作者均精确匹配"
   },
+  "in-pursuit-of-memory": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/440325a0811e4d6e9g01439c",
+    "checkedAt": "2026-09-13",
+    "note": "人工扩展搜索：简体中文版《追寻记忆：与阿尔茨海默病抗争》/ [英]约瑟夫·杰贝利，与 In Pursuit of Memory 的书名译名、作者和主题精确匹配；排除无关文化研究条目"
+  },
   "infinite-powers": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/b0832f2072341655b087db3",
@@ -2081,6 +2087,11 @@
     "checkedAt": "2026-09-02",
     "note": "No high-confidence WeRead match from title search"
   },
+  "spike": {
+    "status": "not_found",
+    "checkedAt": "2026-09-13",
+    "note": "人工核验：按 Spike / Jeremy Farrar / Anjana Ahuja 搜索，未发现书名与作者可靠匹配的微信读书版本；排除乐高 SPIKE 教程、作者字段误含 Spike 的三国史及其他无关结果"
+  },
   "su-fei-de-shi-jie": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/9ef32b805abab59ef601a6c",
@@ -2193,6 +2204,11 @@
     "url": "https://weread.qq.com/web/bookDetail/82632650811e230fdg0104a0",
     "checkedAt": "2026-09-12",
     "note": "人工核验：The Perfect Theory / Prof. Pedro G. Ferreira，英文书名与作者精确匹配，作者头衔不影响判断"
+  },
+  "the-remarkable-life-of-the-skin": {
+    "status": "not_found",
+    "checkedAt": "2026-09-13",
+    "note": "人工核验：按 The Remarkable Life of the Skin / Monty Lyman 搜索，微信读书未返回任何候选，未找到可靠匹配"
   },
   "the-road-to-oxiana": {
     "status": "found",
