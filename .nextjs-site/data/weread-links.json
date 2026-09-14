@@ -366,6 +366,11 @@
     "checkedAt": "2026-08-26",
     "note": "人工核验：《刺猬与狐狸》/ 以赛亚·伯林，书名与作者均精确匹配"
   },
+  "clearing-the-air": {
+    "status": "not_found",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：按 Clearing the Air、完整副标题、Tim Smedley 及空气污染相关中文译名扩展搜索，未发现书名与作者可靠匹配的微信读书版本；排除无关城市空气治理教材"
+  },
   "cobalt-red": {
     "status": "not_found",
     "checkedAt": "2026-08-19",
@@ -399,6 +404,12 @@
     "url": "https://weread.qq.com/web/bookDetail/0ba32b205e3cbe0ba63a747",
     "checkedAt": "2026-07-03",
     "note": "“错误”的行为：行为经济学的形成 / 理查德·塞勒 / score 110"
+  },
+  "cure": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f7a32b70718032d9f7a4c60",
+    "checkedAt": "2026-09-14",
+    "note": "人工扩展搜索：中文版《自愈力的真相》/ 乔·马钱特，对应 Cure: A Journey into the Science of Mind Over Body；作者与心身医学、安慰剂主题精确匹配，排除 Timothy Brantley 的同名异书"
   },
   "da-dao": {
     "status": "found",
@@ -448,6 +459,12 @@
     "checkedAt": "2026-07-03",
     "note": "道德经 / [春秋]老子 / score 130"
   },
+  "deng-tian-de-gan-jue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/18a32510716987d718a524c",
+    "checkedAt": "2026-09-13",
+    "note": "人工核验：《登天的感觉：我在哈佛大学做心理咨询（2023版）》/ 岳晓东，书名主体、作者及哈佛心理咨询内容精确匹配；排除同作者的孩子成长、考试和咨询技术异书"
+  },
   "deng-xiao-ping-shi-dai": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/00f325d05a490000f72bda9",
@@ -465,6 +482,12 @@
     "url": "https://weread.qq.com/web/bookDetail/808323705e41e180800ee85",
     "checkedAt": "2026-07-03",
     "note": "第二性（合卷本） / [法]西蒙娜·德·波伏瓦 / score 130"
+  },
+  "di-liu-ci-da-mie-jue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/51932190811e1cf4ag015e3b",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：《第六次大灭绝》/ Elizabeth Kolbert（伊丽莎白·寇伯特），书名与作者精确匹配；排除同作者不同译名版本《大灭绝时代》和套装"
   },
   "di-wu-xiang-xiu-lian": {
     "status": "found",
@@ -546,6 +569,11 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
   },
+  "elderhood": {
+    "status": "not_found",
+    "checkedAt": "2026-09-13",
+    "note": "人工核验：按 Elderhood / Louise Aronson、作者译名及重新定义衰老等副标题关键词扩展搜索，未发现书名与作者可靠匹配的微信读书版本；排除其他老龄主题书及埃利奥特·阿伦森作品"
+  },
   "ends-of-the-earth": {
     "status": "not_found",
     "checkedAt": "2026-09-01",
@@ -555,6 +583,11 @@
     "status": "not_found",
     "checkedAt": "2026-09-11",
     "note": "人工核验：已按 Exactly / Simon Winchester 及完整副标题搜索；同名结果作者为落逸尘，属于异书，未找到可靠匹配"
+  },
+  "every-last-fish": {
+    "status": "not_found",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：按 Every Last Fish / Rose George、作者及可能中文译名扩展搜索，未发现书名与作者可靠匹配的微信读书版本；排除无关英文小说"
   },
   "everything-is-predictable": {
     "status": "not_found",
@@ -595,6 +628,12 @@
     "status": "not_found",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
+  },
+  "fire-weather": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f1e32ad0813abb265g013c68",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：中文版《火灾天气：来自更炎热世界的真实故事》/ [加]约翰·瓦利恩特，对应 Fire Weather / John Vaillant；书名译名、作者及麦克默里堡野火主题精确匹配"
   },
   "feng-chuan": {
     "status": "found",
@@ -925,6 +964,12 @@
     "checkedAt": "2026-09-02",
     "note": "No high-confidence WeRead match from title search"
   },
+  "hot-air": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5b1328e0813abb3dcg013cf0",
+    "checkedAt": "2026-09-14",
+    "note": "人工扩展搜索：中文版《谎言的温度》/ [英]彼得·斯托特，对应 Hot Air / Peter Stott；作者与气候归因、气候否认主题精确匹配，排除 David MacKay 的 Sustainable Energy 同名片段"
+  },
   "house-of-huawei": {
     "status": "not_found",
     "checkedAt": "2026-08-19",
@@ -969,6 +1014,12 @@
     "url": "https://weread.qq.com/web/bookDetail/f9b32d30813ab82d5g015c99",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
+  },
+  "hu-xi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/78432500813ab7b46g0144a1",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：中文版《呼吸革命》/ 詹姆斯·内斯特，对应 James Nestor 的 Breath；作者、呼吸演化与训练主题精确匹配，排除特德·姜小说及其他同名作品"
   },
   "i-heard-there-was-a-secret-chord": {
     "status": "not_found",
@@ -1207,6 +1258,12 @@
     "url": "https://weread.qq.com/web/bookDetail/c4132ef0813ab8209g019631",
     "checkedAt": "2026-07-03",
     "note": "决断力：如何在生活与工作中做出更好的选择 / 奇普·希思 丹·希思 / score 110"
+  },
+  "jun-luo-wan-xiang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/4a332a20811e81be2g0124d0",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：《菌络万象》/ [英]默林·谢尔德雷克，与 Merlin Sheldrake 原书的书名和作者精确匹配"
   },
   "ka-pian-bi-ji-xie-zuo-fa": {
     "status": "found",
@@ -2310,6 +2367,11 @@
     "checkedAt": "2026-07-03",
     "note": "拖延心理学：越拖越慌？救急指南 / 简·博克 莱诺拉·袁 / score 110"
   },
+  "vanished": {
+    "status": "not_found",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：按 Vanished、完整副标题、Sadiah Qureshi 及可能中文译名扩展搜索，未发现书名与作者可靠匹配的微信读书版本；排除多部标题含 Vanished 的英文小说"
+  },
   "wa-er-deng-hu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/11832730813aba87eg0185a0",
@@ -2759,6 +2821,12 @@
     "url": "https://weread.qq.com/web/bookDetail/af832260721a48a8af8d064",
     "checkedAt": "2026-07-03",
     "note": "一人企业：一个人也能赚钱的商业新模式 / 保罗·贾维斯 / score 110"
+  },
+  "yi-sheng-ni-zai-xiang-shen-me": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/42e32f30813ab8065g014886",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：《医生，你在想什么（译文科学）》/ 王兴，书名主体与作者均精确匹配"
   },
   "yi-shi-de-jie-shi": {
     "status": "found",
@@ -3219,6 +3287,12 @@
     "url": "https://weread.qq.com/web/bookDetail/59b32000811e1a83cg0174fe",
     "checkedAt": "2026-07-03",
     "note": "自律的交易者 / 马克·道格拉斯 / score 130"
+  },
+  "zi-qu-xing-cheng-zhang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/4083237071ddaa4940852a2",
+    "checkedAt": "2026-09-13",
+    "note": "人工核验：《自驱型成长：如何科学有效地培养孩子的自律》/ [美]威廉·斯蒂克斯鲁德、[美]奈德·约翰逊，书名主体及两位作者精确匹配；排除实践篇和其他作者的同名衍生书"
   },
   "zi-shen-shen-chu": {
     "status": "found",
