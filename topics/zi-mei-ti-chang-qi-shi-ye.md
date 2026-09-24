@@ -22,7 +22,9 @@ date: '2026-09-12'
 books:
   - title: 李诞工作手册
     author: 李诞
-    status: planned
+    slug: li-dan-gong-zuo-shou-ce
+    path: books/自我管理/表达输出/李诞-李诞工作手册.md
+    status: in_library
     reading: start
     role: 让创作持续发生
     reason: 借口播与表演工作经验理解练习、逐字稿和持续生产。
@@ -36,7 +38,9 @@ books:
     reason: 从选题、材料、初稿和修改建立可持续的内容生产。
   - title: 起号
     author: 池骋
-    status: planned
+    slug: qi-hao
+    path: books/商业产品/市场增长/池骋-起号.md
+    status: in_library
     reading: optional
     role: 中国平台起步
     reason: 按账号定位和起步问题参考经验，具体平台规则与流量判断需看当期信息。
@@ -50,7 +54,9 @@ books:
     reason: 让信息更具体、清楚和可复述，不把传播结构当真实性保证。
   - title: 运营之光
     author: 黄有璨
-    status: planned
+    slug: yun-ying-zhi-guang
+    path: books/商业产品/市场增长/黄有璨-运营之光.md
+    status: in_library
     reading: next
     role: 用户与运营
     reason: 理解内容、触达、留存和业务的关系，区分长期方法与平台时期经验。

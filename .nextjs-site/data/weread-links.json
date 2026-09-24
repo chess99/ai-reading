@@ -50,6 +50,16 @@
     "checkedAt": "2026-09-11",
     "note": "人工核验：已按 Abundance / Ezra Klein / Derek Thompson 搜索；唯一标题近似结果作者为 Peter H. Diamandis、Steven Kotler，属于异书，未找到可靠匹配"
   },
+  "adventures-in-the-anthropocene": {
+    "status": "not_found",
+    "checkedAt": "2026-09-15",
+    "note": "人工核验：按 Adventures in the Anthropocene / Gaia Vince、作者译名及人类世相关中文译名扩展搜索，未发现书名与作者可靠匹配的微信读书版本；排除无关人类史与气候书"
+  },
+  "age-proof": {
+    "status": "not_found",
+    "checkedAt": "2026-09-18",
+    "note": "人工核验：按英文书名、Rose Anne Kenny、副标题 The New Science of Living a Longer and Healthier Life 及作者中文音译组合搜索，未发现书名与作者可靠匹配的微信读书版本"
+  },
   "ai-2041": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/0bc32b20813ab6d9fg0114c1",
@@ -67,6 +77,11 @@
     "url": "https://weread.qq.com/web/bookDetail/b0e32b807292e185b0e7a13",
     "checkedAt": "2026-09-03",
     "note": "人工核验：《癌症传（新版）》/ 悉达多·穆克吉，主标题与作者匹配；排除解读书、合集及旧版候选"
+  },
+  "alex-through-the-looking-glass": {
+    "status": "not_found",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：按英文书名与 Alex Bellos 搜索未发现原书；排除刘易斯·卡罗尔同名文学作品，以及内容对应作者前作的《数学王国的冒险之旅》"
   },
   "amity-and-prosperity": {
     "status": "not_found",
@@ -89,6 +104,12 @@
     "status": "not_found",
     "checkedAt": "2026-08-28",
     "note": "manual-audit: no reliable match for 张诗坪、胡可奇《安史之乱：历史、宣传与神话》; exact-title results were different books by 石云涛 and 王猛"
+  },
+  "annals-of-the-former-world": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/29532e60811e23806g019d21",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：Annals of the Former World / John McPhee，英文书名与作者精确匹配"
   },
   "arab-and-jew": {
     "status": "not_found",
@@ -354,6 +375,12 @@
     "checkedAt": "2026-07-03",
     "note": "创业维艰：如何完成比难更难的事 / 本·霍洛维茨 / score 110"
   },
+  "chuang-yi-xing-wei": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5a332100813ab9d83g018139",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：《创意行为：存在即答案》 / [美]里克·鲁宾，书名主体与作者 Rick Rubin 精确匹配"
+  },
   "chuang-zuo-zai-yun-duan": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/73532f90813ab9e0ag01623c",
@@ -579,6 +606,11 @@
     "checkedAt": "2026-09-01",
     "note": "人工核验：按英文书名、完整副标题、Neil Shubin、尼尔·舒彬及‘世界尽头/地球尽头’等可能译名搜索，未发现原书或可靠中文版本；已排除 Paul Theroux 的同名异书"
   },
+  "eve": {
+    "status": "not_found",
+    "checkedAt": "2026-09-18",
+    "note": "人工核验：按 Eve、完整英文副标题、Cat Bohannon 及女性身体相关中文译名扩展搜索，未发现书名与作者可靠匹配的微信读书条目；已排除 EVE 游戏小说及其他同名异书"
+  },
   "exactly": {
     "status": "not_found",
     "checkedAt": "2026-09-11",
@@ -657,6 +689,11 @@
     "url": "https://weread.qq.com/web/bookDetail/82f32fb072051b7d82f7f57",
     "checkedAt": "2026-07-03",
     "note": "风险、不确定性与利润（汉译世界学术名著丛书） / 奈特 / score 130"
+  },
+  "feng-yu-she-hui": {
+    "status": "not_found",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：按《丰裕社会》、The Affluent Society 与 John Kenneth Galbraith 搜索，未发现原书或可靠中文版本；排除刘敏所著《丰裕社会的贫困及其治理》"
   },
   "fu-ba-ba-qiong-ba-ba": {
     "status": "found",
@@ -854,6 +891,12 @@
     "checkedAt": "2026-07-03",
     "note": "管理的实践 / 彼得·德鲁克 / score 130"
   },
+  "guang-dao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e1832420813abb25dg013a3d",
+    "checkedAt": "2026-09-15",
+    "note": "人工核验：《广岛》/ [美]约翰·赫西，书名与作者精确匹配；排除玛格丽特·杜拉斯同名作品及二手核爆报道"
+  },
   "gui-mo": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/11e32230715554c811e0e9f",
@@ -975,6 +1018,11 @@
     "checkedAt": "2026-08-19",
     "note": "manual-audit: no reliable match after English title, Eva Dou, and Chinese title variant searches"
   },
+  "household-education": {
+    "status": "not_found",
+    "checkedAt": "2026-09-19",
+    "note": "人工核验：按 Household Education、Harriet Martineau、书名作者组合及哈丽雅特·马蒂诺/哈丽特·马蒂诺中文译名搜索，未找到书名与作者可靠匹配的微信读书版本；排除同名家庭教育类异书"
+  },
   "how-progress-ends": {
     "status": "not_found",
     "checkedAt": "2026-09-11",
@@ -1049,6 +1097,12 @@
     "url": "https://weread.qq.com/web/bookDetail/b0832f2072341655b087db3",
     "checkedAt": "2026-09-02",
     "note": "人工核验：中文版《微积分的力量》/ 史蒂夫·斯托加茨；内容简介与 Infinite Powers 的微积分史、无穷原则及科技应用完全对应，排除同名异书"
+  },
+  "inventing-ourselves": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/acf321e0811e39e91g014de7",
+    "checkedAt": "2026-09-19",
+    "note": "人工核验：简体中文版《青少年大脑使用说明书》/ [英]萨拉-杰恩·布莱克莫尔，作者与原书一致，简介准确对应 Inventing Ourselves 的青少年大脑发育、行为与自我认同主题"
   },
   "invisible-child": {
     "status": "found",
@@ -1141,6 +1195,12 @@
     "url": "https://weread.qq.com/web/bookDetail/cc832ab0811e8113bg013f99",
     "checkedAt": "2026-08-18",
     "note": "见树又见林 / 艾伦·G·约翰逊 艾伦·G.约翰逊 / score 130"
+  },
+  "jiang-cheng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/0e8325d05e1d650e86e99c7",
+    "checkedAt": "2026-09-15",
+    "note": "人工核验：《江城》/ 彼得·海斯勒，与 Peter Hessler 原书的中文书名和作者译名精确匹配；排除作者名为‘江城’的同名无关作品"
   },
   "jiao-hun": {
     "status": "found",
@@ -1360,11 +1420,23 @@
     "checkedAt": "2026-08-28",
     "note": "人工核验：《拉法耶特》 / 冯翔，书名与作者完全匹配"
   },
+  "lang-chao-zhi-dian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d3c32d20811e1a308g0123fe",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：《浪潮之巅（第2版）》 / 吴军，书名与作者精确匹配；微信读书版本早于本次提炼所据第四版"
+  },
   "lang-du-shou-ce": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/773326f0813ab8774g01247d",
     "checkedAt": "2026-07-03",
     "note": "新朗读手册 / [美]吉姆•崔利斯 / score 110"
+  },
+  "li-dan-gong-zuo-shou-ce": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/17e324b07268888017e4c11",
+    "checkedAt": "2026-09-24",
+    "note": "人工核验：李诞工作手册（万字全新增订） / 李诞，书名版本标识与作者均精确匹配"
   },
   "li-jie-mei-jie": {
     "status": "found",
@@ -1488,6 +1560,12 @@
     "checkedAt": "2026-07-03",
     "note": "盲点 / [美]马扎林·贝纳基/[美]安东尼·格林沃 / score 130"
   },
+  "mao-ze-dong-xuan-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2bb32ff0813ab6ffcg014315",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验详情页题名《毛泽东选集（全四卷）》、简介明确为毛泽东著作，人民出版社1991年6月版，目录覆盖前四卷；同一著作的多卷本，排除精读与研究书。此链接仅提供通行前四卷，本站提炼另含第五卷，链接不覆盖第五卷。"
+  },
   "mba-yi-ri-tong": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
@@ -1528,6 +1606,12 @@
     "url": "https://weread.qq.com/web/bookDetail/6e332dc0811e1a5eag017be3",
     "checkedAt": "2026-07-03",
     "note": "每周工作4小时 / [美]费里斯 / score 130"
+  },
+  "mi-ren-de-cai-liao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/82332c50813ab83ceg016aa8",
+    "checkedAt": "2026-09-15",
+    "note": "人工核验：《迷人的材料》/ 马克·米奥多尼克，与 Mark Miodownik 原书的中文书名和作者译名均精确匹配；排除合辑版"
   },
   "mi-xi-xi-bi-he-shang": {
     "status": "found",
@@ -1669,6 +1753,12 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
   },
+  "qi-hao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/dc332870813ab8d1ag011a4d",
+    "checkedAt": "2026-09-24",
+    "note": "人工核验：用户提供微信读书分享页《起号：给自媒体人的60条实操干货》/池骋；分享参数 v=dc332870813ab8d1ag011a4d，书名与作者精确匹配"
+  },
   "qi-hou-jing-ji-yu-ren-lei-wei-lai": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/85132ca0813ab9ecdg0167f9",
@@ -1679,6 +1769,12 @@
     "status": "not_found",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
+  },
+  "qi-miao-de-sheng-ming": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/08332c50724ad3440838e70",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：《奇妙的生命》/ 斯蒂芬·杰·古尔德，书名与作者精确匹配；排除同名幼儿绘本"
   },
   "qi-shi-lu": {
     "status": "found",
@@ -2144,6 +2240,12 @@
     "checkedAt": "2026-09-02",
     "note": "No high-confidence WeRead match from title search"
   },
+  "smashing-physics": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/30d32d70811e1f865g018e11",
+    "checkedAt": "2026-09-15",
+    "note": "人工核验：英文版 Smashing Physics / Jon Butterworth，书名与作者精确匹配"
+  },
   "spike": {
     "status": "not_found",
     "checkedAt": "2026-09-13",
@@ -2206,6 +2308,17 @@
     "checkedAt": "2026-09-03",
     "note": "人工核验：按英文书名、Kit Chapman 与炼金术关键词搜索，未找到可靠微信读书版本"
   },
+  "the-ants": {
+    "status": "not_found",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：按 The Ants 与 Bert Hölldobler、Edward O. Wilson 搜索，未发现原书；排除同作者但内容与篇幅不同的 Journey to the Ants"
+  },
+  "the-beak-of-the-finch": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/20e32b40811e2268eg0114b6",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：The Beak of the Finch: A Story of Evolution in Our Time / Jonathan Weiner，书名主体、副标题及作者匹配"
+  },
   "the-dead-hand": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/45b326d0811e2b8ffg011d6c",
@@ -2250,17 +2363,34 @@
     "checkedAt": "2026-09-01",
     "note": "人工核验：按 The Greywacke、Nick Davidson、灰瓦克、杂砂岩及副标题人物组合扩展搜索，未发现书名与作者可靠匹配的微信读书版本；已排除无关地质教材与科学史书"
   },
+  "the-hunt-for-vulcan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ec8329b0811e242bfg01788e",
+    "checkedAt": "2026-09-15",
+    "note": "人工核验：英文完整版 The Hunt for Vulcan / Thomas Levenson，书名、作者及副标题均精确匹配"
+  },
   "the-interesting-narrative-of-olaudah-equiano": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/76232700811e2429ag018fee",
     "checkedAt": "2026-08-30",
     "note": "人工扩展搜索：The Interesting Narrative of the Life of Olaudah Equiano / Olaudah Equiano，完整英文题名与作者均精确匹配"
   },
+  "the-most-perfect-thing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f63328b0811e3dbfeg013fba",
+    "checkedAt": "2026-09-15",
+    "note": "人工扩展搜索：中文版《剥开鸟蛋的秘密（自然文库）》/ Tim Birkhead，对应 The Most Perfect Thing；作者及鸟卵形成、演化与研究主题精确匹配"
+  },
   "the-perfect-theory": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/82632650811e230fdg0104a0",
     "checkedAt": "2026-09-12",
     "note": "人工核验：The Perfect Theory / Prof. Pedro G. Ferreira，英文书名与作者精确匹配，作者头衔不影响判断"
+  },
+  "the-planet-remade": {
+    "status": "not_found",
+    "checkedAt": "2026-09-15",
+    "note": "人工核验：按 The Planet Remade / Oliver Morton、作者译名及气候工程相关中文译名扩展搜索，未发现书名与作者可靠匹配的微信读书版本；排除其他气候政策书"
   },
   "the-remarkable-life-of-the-skin": {
     "status": "not_found",
@@ -2308,6 +2438,12 @@
     "status": "not_found",
     "checkedAt": "2026-09-02",
     "note": "No high-confidence WeRead match from title search"
+  },
+  "tiao-chu-tou-nao-rong-ru-sheng-huo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/14332a10813ab7dbcg013723",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：《跳出头脑，融入生活》/ 史蒂文·C·海斯，书名精确匹配，作者为 Steven C. Hayes 的通行中文译名"
   },
   "tiao-zhe-ti-ta-wu-qu-shang-ban": {
     "status": "found",
@@ -2477,6 +2613,11 @@
     "checkedAt": "2026-08-26",
     "note": "人工核验：《我们赖以生存的隐喻》/ 乔治·莱考夫、马克·约翰逊，书名与两位作者均精确匹配"
   },
+  "wo-men-wei-he-hui-si": {
+    "status": "not_found",
+    "checkedAt": "2026-09-18",
+    "note": "人工核验：分别搜索《我们为何会死》、Why We Die、Venki Ramakrishnan 及作者常见中文译名，未发现书名与作者可靠匹配的微信读书条目"
+  },
   "wo-men-wei-shen-me-hui-sheng-bing": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/631328605e43fa631551a4e",
@@ -2529,6 +2670,12 @@
     "url": "https://weread.qq.com/web/bookDetail/28f32c10811e6c453g018882",
     "checkedAt": "2026-07-03",
     "note": "无畏的组织:构建心理安全空间以激发团队的创新、学习和成长 / 艾米·埃德蒙森 / score 110"
+  },
+  "wu-zhong-qi-yuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/773324507200f487773bcc2",
+    "checkedAt": "2026-09-19",
+    "note": "人工核验：《物种起源（英文版）》/ 查尔斯·达尔文，书名、作者及自然选择主题与 On the Origin of Species 匹配；排除少儿改写、图解和解读书"
   },
   "xi-da-duo": {
     "status": "found",
@@ -2941,6 +3088,11 @@
     "checkedAt": "2026-09-01",
     "note": "人工核验：按英文原书名与作者 Kashmir Hill 搜索，未发现原书或可靠中文版本；已排除仅属同类主题的人工智能与隐私书籍"
   },
+  "your-life-is-manufactured": {
+    "status": "not_found",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：按英文原书名与作者 Tim Minshall 搜索，微信读书未返回候选，未发现原书或可靠中文版本"
+  },
   "yu-ba-bu-neng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/121329505e2f9f121e243ec",
@@ -2958,6 +3110,12 @@
     "url": "https://weread.qq.com/web/bookDetail/aef326f05d0f19aef085d2b",
     "checkedAt": "2026-07-03",
     "note": "娱乐至死 / 尼尔·波兹曼 / score 130"
+  },
+  "yu-zhou-de-qin-xian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c00324b05e43eec00c448c3",
+    "checkedAt": "2026-09-16",
+    "note": "人工核验：《宇宙的琴弦（第一推动丛书·物理系列）》/ 布莱恩·R. 格林，书名与作者均匹配；排除量子探秘及弦理论之争套装"
   },
   "yuan-dai-ma": {
     "status": "found",
@@ -3000,6 +3158,12 @@
     "url": "https://weread.qq.com/web/bookDetail/1f4326e0813ab7e0fg0167ca",
     "checkedAt": "2026-07-03",
     "note": "运动改造大脑：动起来能解决你99%的内耗 / [美]约翰·瑞迪 埃里克·哈格曼 / score 110"
+  },
+  "yun-ying-zhi-guang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/10532370813ab6e95g011c6a",
+    "checkedAt": "2026-09-14",
+    "note": "人工核验：《运营之光：我的互联网运营方法论与自白3.0》/ 黄有璨，完整书名与本次 EPUB 的 3.0 版本一致；EPUB ISBN 9787121434822"
   },
   "zai-huo-xing-mai-fang": {
     "status": "found",
