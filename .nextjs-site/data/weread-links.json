@@ -3573,5 +3573,75 @@
     "url": "https://weread.qq.com/web/bookDetail/704322a0713e6ca8704cb24",
     "checkedAt": "2026-10-26",
     "note": "书名“诡秘之主（同名动画原著）”、作者爱潜水的乌贼、已完结状态及本部目录匹配；排除同人作品和单独番外。"
+  },
+  "chang-ri-jiang-jin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/36532ca071eba0903651b8a",
+    "checkedAt": "2026-10-28",
+    "note": "人工核验：《长日将尽（译文经典）》/ 石黑一雄，上海译文出版社2020年6月版；目录含六日旅程及译后记，匹配完整小说，排除双语版和作者访谈录。"
+  },
+  "san-guo-yan-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/73c32c5071c790f073c460a",
+    "checkedAt": "2026-10-28",
+    "note": "人工核验：《三国演义（人民文学版）》/ [明]罗贯中，目录120回至“降孙皓三分归一统”；匹配完整原著，排除白话改写及少儿版。"
+  },
+  "xi-you-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/64032210721070a5640294f",
+    "checkedAt": "2026-10-28",
+    "note": "人工核验：《西游记（人民文学版）》/ [明]吴承恩，人民文学出版社2019年版，目录至第100回；排除白话直解与少儿改写。"
+  },
+  "huo-zhe": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/33332bf05cbba0333b1efb4",
+    "checkedAt": "2026-10-28",
+    "note": "人工核验：《活着》/ 余华，北京十月文艺出版社2021年版，目录为完整小说及各语种版自序；排除同名战略书、其他作者作品与解读。"
+  },
+  "wu-ren-sheng-huan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d6332fd05b1dc2d63df8938",
+    "checkedAt": "2026-10-28",
+    "note": "人工核验：《无人生还（同名英剧原著）》/ 阿加莎·克里斯蒂，新星出版社2013年版，目录含尾声与拖网渔船船主寄给苏格兰场的手稿；匹配小说原著，排除其他作者的同名网文及影视解说。"
+  },
+  "wei-cheng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/54c32520715e229954c8b8a",
+    "note": "钱钟书（钱锺书），人民文学2017年版，九章及杨绛附录。",
+    "checkedAt": "2026-10-28"
+  },
+  "san-ti": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/16b327b052b9f516bffa427",
+    "note": "三体1，刘慈欣，重庆出版社2022年版；单独第一部，排除全集、同人和解读。",
+    "checkedAt": "2026-10-28"
+  },
+  "ji-du-shan-bo-jue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/96932f2071690470969a980",
+    "note": "大仲马，周克希译，江苏凤凰文艺2018年全三册同一部完整小说，117章至十月五日；PG源元数据另署合作作者Auguste Maquet，中文通行版只署大仲马。",
+    "checkedAt": "2026-10-28"
+  },
+  "san-ti-2-hei-an-sen-lin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/6a4328e052cce66a4ee868d",
+    "note": "三体2·黑暗森林，刘慈欣，重庆出版社2022年版。",
+    "checkedAt": "2026-10-29"
+  },
+  "tian-long-ba-bu": {
+    "status": "not_found",
+    "note": "实际搜索书名及书名加金庸，未找到金庸原著；排除同名作者、护法神图书、笔记本、研究与同人。原始结果保存于weread-search。",
+    "checkedAt": "2026-10-29"
+  },
+  "san-ti-3-si-shen-yong-sheng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/734325d052b9f4734d6a816",
+    "note": "三体3·死神永生，刘慈欣，重庆出版社2022年版，六部正文完整目录，排除图文版与同人。",
+    "checkedAt": "2026-10-29"
+  },
+  "xiao-ao-jiang-hu": {
+    "status": "not_found",
+    "note": "实际搜索书名及书名加金庸，未找到金庸原著；排除李志清漫画、同人及研究书。原始结果保存于weread-search。",
+    "checkedAt": "2026-10-29"
   }
 }
