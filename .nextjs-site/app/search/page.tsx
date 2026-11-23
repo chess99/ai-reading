@@ -22,7 +22,13 @@ export const metadata: Metadata = {
 };
 
 export default function SearchPage() {
-  const allBooks = getAllBookMetas();
+  const allBooks = getAllBookMetas().map(({ slug, title, author, category, tags }) => ({
+    slug,
+    title,
+    author,
+    category,
+    tags,
+  }));
   return (
     <Suspense fallback={<div className="page-container"><div className="page-content-4xl pt-8 text-stone-500">加载中...</div></div>}>
       <SearchPageClient allBooks={allBooks} />

@@ -1,7 +1,7 @@
 'use client';
 
 import PageHeading from '@/components/PageHeading';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { BookMeta } from '@/lib/books';
@@ -9,9 +9,14 @@ import { BookIcon, CloseIcon, SearchIcon } from '@/components/Icons';
 import { useFulltextSearch } from '@/hooks/use-fulltext-search';
 
 type SearchTab = 'books' | 'fulltext';
+type SearchBookMeta = Pick<BookMeta, 'slug' | 'title' | 'author' | 'category' | 'tags'>;
 
 interface SearchPageClientProps {
-  allBooks: BookMeta[];
+  allBooks: SearchBookMeta[];
+}
+
+function normalizeBookSearch(value: string): string {
+  return value.normalize('NFKC').toLowerCase().replace(/[《》]/g, '').replace(/\s+/g, ' ').trim();
 }
 
 export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
@@ -21,22 +26,67 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
     () => (searchParams.get('tab') === 'fulltext' ? 'fulltext' : 'books')
   );
   const [isComposing, setIsComposing] = useState(false);
-
-  // ── Books tab: instant title/author/category/tags search ──────────────
-  const bookResults = useMemo((): BookMeta[] => {
-    if (!keyword.trim()) return [];
-    const kw = keyword.trim().toLowerCase();
-    return allBooks
-      .filter(b =>
-        b.title.toLowerCase().includes(kw) ||
-        b.author.toLowerCase().includes(kw) ||
-        b.category.toLowerCase().includes(kw) ||
-        b.tags.some(t => t.toLowerCase().includes(kw))
-      )
-      .slice(0, 30);
-  }, [keyword, allBooks]);
+  const [showAllBooks, setShowAllBooks] = useState(false);
 
   const trimmedKeyword = useMemo(() => keyword.trim(), [keyword]);
+
+  useEffect(() => {
+    setShowAllBooks(false);
+  }, [trimmedKeyword]);
+
+  useEffect(() => {
+    if (isComposing) return;
+    const params = new URLSearchParams();
+    if (trimmedKeyword) params.set('q', trimmedKeyword);
+    if (activeTab === 'fulltext') params.set('tab', 'fulltext');
+    const nextQuery = params.toString();
+    const nextUrl = `${window.location.pathname}${nextQuery ? `?${nextQuery}` : ''}`;
+    const currentUrl = `${window.location.pathname}${window.location.search}`;
+    if (nextUrl !== currentUrl) {
+      window.history.replaceState(window.history.state, '', nextUrl);
+    }
+  }, [trimmedKeyword, activeTab, isComposing]);
+
+  const indexedBooks = useMemo(() => allBooks.map(book => {
+    const titleNorm = normalizeBookSearch(book.title);
+    const authorNorm = normalizeBookSearch(book.author);
+    const categoryNorm = normalizeBookSearch(book.category);
+    const tagsNorm = book.tags.map(normalizeBookSearch);
+    return {
+      book,
+      titleNorm,
+      authorNorm,
+      haystack: `${titleNorm} ${authorNorm} ${categoryNorm} ${tagsNorm.join(' ')}`,
+    };
+  }), [allBooks]);
+
+  // ── Books tab: instant multi-term + ranked title/author/category/tags search ──
+  const matchedBooks = useMemo((): SearchBookMeta[] => {
+    const normalizedQuery = normalizeBookSearch(keyword);
+    if (!normalizedQuery) return [];
+    const terms = normalizedQuery.split(' ').filter(Boolean);
+    if (!terms.length) return [];
+
+    const scored: Array<{ book: SearchBookMeta; score: number }> = [];
+    for (const item of indexedBooks) {
+      if (!terms.every(term => item.haystack.includes(term))) continue;
+      let score = 1;
+      if (item.titleNorm === normalizedQuery) score = 5;
+      else if (item.titleNorm.startsWith(normalizedQuery)) score = 4;
+      else if (item.titleNorm.includes(normalizedQuery)) score = 3;
+      else if (terms.every(term => item.titleNorm.includes(term))) score = 2.5;
+      else if (item.authorNorm.includes(normalizedQuery)) score = 2;
+      scored.push({ book: item.book, score });
+    }
+    scored.sort((a, b) => b.score - a.score);
+    return scored.map(entry => entry.book);
+  }, [keyword, indexedBooks]);
+
+  const bookResults = useMemo(
+    () => (showAllBooks ? matchedBooks : matchedBooks.slice(0, 30)),
+    [matchedBooks, showAllBooks]
+  );
+
   const fulltext = useFulltextSearch(trimmedKeyword, activeTab === 'fulltext' && !isComposing);
   const { isSearching, isIndexReady, errorMessage } = fulltext;
   const isCurrentResult = fulltext.query === trimmedKeyword;
@@ -56,7 +106,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
             onCompositionEnd={e => { setKeyword(e.currentTarget.value); setIsComposing(false); }}
             placeholder={activeTab === 'books' ? '搜索书名、作者、分类、标签' : '搜索正文中的人物、概念或句子'}
             aria-label={activeTab === 'books' ? '搜索书籍' : '搜索正文'}
-            className="input-brand"
+            className="input-brand pe-11"
             autoFocus
           />
           <span className="absolute left-[17px] top-1/2 -translate-y-1/2 flex items-center pointer-events-none text-stone-500">
@@ -65,7 +115,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
           {keyword && (
             <button
               onClick={() => setKeyword('')}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-700 p-1 rounded-md hover:bg-stone-100"
+              className="touch-icon absolute right-0 top-1/2 -translate-y-1/2 flex text-stone-400 hover:text-stone-700"
               aria-label="清除搜索"
             >
               <CloseIcon className="w-4 h-4" />
@@ -103,7 +153,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
               </div>
             ) : bookResults.length > 0 ? (
               <>
-                <p className="text-sm text-stone-500 mb-4">找到 {bookResults.length} 个结果</p>
+                <p className="text-sm text-stone-500 mb-4">找到 {matchedBooks.length} 个结果</p>
                 <div className="space-y-3">
                   {bookResults.map(book => (
                     <Link key={book.slug} href={`/books/${book.slug}`} prefetch={false} className="surface-card surface-card-hover block p-4">
@@ -125,6 +175,15 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                     </Link>
                   ))}
                 </div>
+                {!showAllBooks && matchedBooks.length > 30 && (
+                  <button
+                    type="button"
+                    onClick={() => setShowAllBooks(true)}
+                    className="btn-outline-brand mt-5 w-full"
+                  >
+                    显示全部 {matchedBooks.length} 个结果
+                  </button>
+                )}
               </>
             ) : (
               <div className="text-center py-16">
@@ -132,10 +191,19 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                   <SearchIcon className="w-7 h-7" />
                 </div>
                 <p className="px-4 text-stone-500 text-base md:text-lg">未找到匹配的书籍</p>
-                <p className="text-stone-400 text-sm mt-2 mb-5">试试其他关键词，或者提交一本想看的书。</p>
-                <Link href="/request-book" prefetch={false} className="btn-outline-brand inline-flex items-center justify-center">
-                  申请加入书库
-                </Link>
+                <p className="text-stone-400 text-sm mt-2 mb-5">试试其他关键词，在正文中查找，或提交一本想看的书。</p>
+                <div className="flex flex-wrap items-center justify-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setActiveTab('fulltext')}
+                    className="btn-outline-brand inline-flex items-center justify-center"
+                  >
+                    在正文中搜索「{trimmedKeyword}」
+                  </button>
+                  <Link href="/request-book" prefetch={false} className="inline-flex h-12 items-center justify-center rounded-lg border border-stone-200 px-5 font-semibold text-stone-700 transition-colors hover:border-brand/40 hover:text-brand">
+                    申请加入书库
+                  </Link>
+                </div>
               </div>
             )}
           </>
@@ -175,7 +243,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                         {!entry.phraseMatch && fulltext.phraseCount > 0 && (index === 0 || fulltext.entries[index - 1].phraseMatch) && (
                           <p className="mb-4 text-sm text-stone-500">其他相关结果</p>
                         )}
-                        {result ? <a href={result.url} className="surface-card surface-card-hover block p-6">
+                        {result ? <Link href={result.url} prefetch={false} className="surface-card surface-card-hover block p-6">
                           <div className="flex items-start gap-4">
                             <span className="icon-tile w-10 h-10 flex-shrink-0">
                               <BookIcon className="w-5 h-5" />
@@ -193,7 +261,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                               )}
                             </div>
                           </div>
-                        </a> : entry.status === 'loading' ? (
+                        </Link> : entry.status === 'loading' ? (
                           <div aria-hidden="true" className="surface-card min-h-44 animate-pulse space-y-3 p-6">
                             <div className="h-5 w-1/3 rounded bg-stone-200" />
                             <div className="h-3 w-2/3 rounded bg-stone-100" />

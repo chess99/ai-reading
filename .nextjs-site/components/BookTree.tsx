@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { BookTreeNode, BookMeta } from '@/lib/books';
@@ -8,16 +8,53 @@ import { BookIcon, ChevronRightIcon, CloseIcon, SearchIcon } from '@/components/
 
 interface BookTreeProps {
   bookTree: BookTreeNode[];
-  allBooks: BookMeta[];
+  allBooks?: BookMeta[];
   onBookClick?: () => void;
   showFilterInput?: boolean;
 }
 
-export default function BookTree({ bookTree, allBooks, onBookClick, showFilterInput = false }: BookTreeProps) {
+let rememberedExpandedCategories = new Set<string>();
+let rememberedFilterKeyword = '';
+
+function findCategoryPathsInTree(
+  nodes: BookTreeNode[],
+  targetPath: string,
+  ancestors: string[] = [],
+  parentPath = '',
+): string[] | null {
+  for (const node of nodes) {
+    if (node.type === 'book') {
+      if (node.path.replace(/\/$/, '') === targetPath) {
+        return ancestors;
+      }
+    } else {
+      const currentPath = parentPath ? `${parentPath}/${node.name}` : node.name;
+      const nextAncestors = [...ancestors, currentPath];
+      if (node.children) {
+        const found = findCategoryPathsInTree(node.children, targetPath, nextAncestors, currentPath);
+        if (found) return found;
+      }
+    }
+  }
+  return null;
+}
+
+export default function BookTree({ bookTree, allBooks = [], onBookClick, showFilterInput = false }: BookTreeProps) {
   const pathname = usePathname();
-  const [expandedCategories, setExpandedCategories] = useState<Set<string>>(new Set());
-  const [filterKeyword, setFilterKeyword] = useState('');
+  const [expandedCategories, setExpandedCategories] = useState<Set<string>>(() => new Set(rememberedExpandedCategories));
+  const [filterKeyword, setFilterKeyword] = useState(() => rememberedFilterKeyword);
+  const listRef = useRef<HTMLDivElement>(null);
   const metadataBySlug = useMemo(() => new Map(allBooks.map(book => [book.slug, book])), [allBooks]);
+
+  useEffect(() => {
+    rememberedFilterKeyword = filterKeyword;
+  }, [filterKeyword]);
+
+  useEffect(() => {
+    if (!filterKeyword.trim()) {
+      rememberedExpandedCategories = new Set(expandedCategories);
+    }
+  }, [expandedCategories, filterKeyword]);
 
   const filteredTree = useMemo(() => {
     if (!filterKeyword.trim()) return bookTree;
@@ -43,6 +80,26 @@ export default function BookTree({ bookTree, allBooks, onBookClick, showFilterIn
 
     return filterNodes(bookTree);
   }, [bookTree, filterKeyword, metadataBySlug]);
+
+  const bookCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    function countBooks(nodes: BookTreeNode[], prefix = ''): number {
+      let total = 0;
+      for (const node of nodes) {
+        if (node.type === 'book') {
+          total += 1;
+        } else {
+          const currentPath = prefix ? `${prefix}/${node.name}` : node.name;
+          const childTotal = countBooks(node.children ?? [], currentPath);
+          counts.set(currentPath, childTotal);
+          total += childTotal;
+        }
+      }
+      return total;
+    }
+    countBooks(filteredTree);
+    return counts;
+  }, [filteredTree]);
 
   useEffect(() => {
     if (!filterKeyword.trim()) return;
@@ -75,27 +132,42 @@ export default function BookTree({ bookTree, allBooks, onBookClick, showFilterIn
   const expandAll = () => setExpandedCategories(new Set(getAllCategoryPaths(bookTree)));
   const collapseAll = () => setExpandedCategories(new Set());
 
-  // Metadata can arrive after the tree mounts, without a route change.
+  // Reveal current book directly from the tree without waiting for secondary metadata.
   useEffect(() => {
     if (!pathname.startsWith('/books/') || filterKeyword.trim()) return;
-    const slug = pathname.replace('/books/', '').replace(/\/$/, '');
-    const book = allBooks.find(b => b.slug === slug);
-    if (!book) return;
-
-    const categoryPaths: string[] = [];
-    let pathSoFar = '';
-    for (const cat of book.categoryPath) {
-      pathSoFar = pathSoFar ? `${pathSoFar}/${cat}` : cat;
-      categoryPaths.push(pathSoFar);
+    const normalizedPath = pathname.replace(/\/$/, '');
+    const slug = normalizedPath.replace(/^\/books\//, '');
+    let categoryPaths = findCategoryPathsInTree(bookTree, normalizedPath);
+    if (!categoryPaths) {
+      const book = allBooks.find(b => b.slug === slug);
+      if (!book) return;
+      categoryPaths = [];
+      let pathSoFar = '';
+      for (const cat of book.categoryPath) {
+        pathSoFar = pathSoFar ? `${pathSoFar}/${cat}` : cat;
+        categoryPaths.push(pathSoFar);
+      }
     }
-    setExpandedCategories(new Set(categoryPaths));
+
+    setExpandedCategories(prev => {
+      if (categoryPaths!.every(p => prev.has(p))) return prev;
+      const next = new Set(prev);
+      for (const p of categoryPaths!) next.add(p);
+      return next;
+    });
     const scrollTimer = window.setTimeout(() => {
-      const activeLink = document.querySelector('.sidebar-link-active');
-      if (activeLink) activeLink.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const list = listRef.current;
+      const activeLink = list?.querySelector<HTMLElement>('.sidebar-link-active');
+      if (!list || !activeLink) return;
+      const listRect = list.getBoundingClientRect();
+      const linkRect = activeLink.getBoundingClientRect();
+      const targetTop = list.scrollTop + (linkRect.top - listRect.top) - (list.clientHeight - linkRect.height) / 2;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      list.scrollTo({ top: Math.max(0, targetTop), behavior: reduceMotion ? 'auto' : 'smooth' });
     }, 100);
 
     return () => window.clearTimeout(scrollTimer);
-  }, [pathname, allBooks, filterKeyword]);
+  }, [pathname, bookTree, allBooks, filterKeyword]);
 
   const toggleCategory = (categoryPath: string) => {
     const next = new Set(expandedCategories);
@@ -120,7 +192,7 @@ export default function BookTree({ bookTree, allBooks, onBookClick, showFilterIn
           >
             <ChevronRightIcon className={`w-3.5 h-3.5 text-stone-500 transition-transform ${isExpanded ? 'rotate-90' : ''}`} />
             <span className="font-semibold text-stone-900">{node.name}</span>
-            <span className="ml-auto text-xs text-stone-400 tabular-nums">{node.children?.length ?? 0}</span>
+            <span className="ml-auto text-xs text-stone-400 tabular-nums">{bookCounts.get(currentPath) ?? 0}</span>
           </button>
           {isExpanded && node.children && (
             <div className="space-y-0.5">
@@ -178,7 +250,7 @@ export default function BookTree({ bookTree, allBooks, onBookClick, showFilterIn
         <button onClick={collapseAll} className="min-h-11 px-1 text-xs font-medium text-stone-600 hover:text-brand">折叠全部</button>
       </div>
 
-      <div className="book-tree-list flex-1 overflow-auto p-2 space-y-1">
+      <div ref={listRef} className="book-tree-list flex-1 overflow-auto p-2 space-y-1">
         {filteredTree.length > 0
           ? filteredTree.map(node => renderNode(node, ''))
           : <p className="text-sm text-stone-400 text-center py-8">没有匹配的书籍</p>

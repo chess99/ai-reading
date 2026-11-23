@@ -39,6 +39,30 @@ body {
   color: var(--color-text);
 }
 
+a, button, input, select {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.reading-progress-bar {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--color-brand);
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+  will-change: transform;
+}
+
+[data-anchor-highlight="true"] {
+  border-radius: 0.5rem;
+  box-shadow: 0 0 0 2px rgba(154, 107, 47, 0.55), 0 8px 24px -12px rgba(154, 107, 47, 0.35);
+  background-color: rgba(154, 107, 47, 0.08);
+  transition: box-shadow var(--dur-medium) var(--ease-smooth), background-color var(--dur-medium) var(--ease-smooth);
+}
+
 .app-shell {
   padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
 }
@@ -159,6 +183,34 @@ body {
   border: 1px solid var(--color-border);
   border-radius: 0.75rem;
 }
+@keyframes dialogFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes dialogSlideLeft {
+  from { transform: translateX(-100%); opacity: 0.9; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes dialogSlideRight {
+  from { transform: translateX(100%); opacity: 0.9; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes dialogPopCenter {
+  from { transform: scale(0.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.app-dialog[open] {
+  animation: dialogSlideRight 200ms var(--ease-smooth);
+}
+.app-dialog[open]::backdrop {
+  animation: dialogFadeIn 180ms var(--ease-smooth);
+}
+.app-dialog[open][data-placement="left"] {
+  animation: dialogSlideLeft 200ms var(--ease-smooth);
+}
+.app-dialog[open][data-placement="center"] {
+  animation: dialogPopCenter 180ms var(--ease-smooth);
+}
 .dialog-shell { display: flex; height: 100%; min-height: 0; flex-direction: column; }
 .dialog-heading {
   display: flex;
@@ -268,9 +320,16 @@ body {
     transform var(--dur-fast) var(--ease-smooth);
 }
 
-.surface-card-hover:hover {
-  border-color: rgba(154, 107, 47, 0.34);
+@media (hover: hover) {
+  .surface-card-hover:hover {
+    border-color: rgba(154, 107, 47, 0.34);
+    background-color: var(--color-surface-muted);
+  }
+}
+
+.surface-card-hover:active {
   background-color: var(--color-surface-muted);
+  transform: scale(0.992);
 }
 
 .btn-outline-brand {
@@ -285,11 +344,19 @@ body {
     box-shadow var(--dur-fast) var(--ease-smooth);
 }
 
-.btn-outline-brand:hover {
+@media (hover: hover) {
+  .btn-outline-brand:hover {
+    background: #2b2a26;
+    color: #fffdf8;
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px -18px rgba(43, 42, 38, 0.8);
+  }
+}
+
+.btn-outline-brand:active {
   background: #2b2a26;
   color: #fffdf8;
-  transform: translateY(-1px);
-  box-shadow: 0 14px 28px -18px rgba(43, 42, 38, 0.8);
+  transform: scale(0.985);
 }
 
 .btn-outline-brand:focus-visible {
@@ -397,9 +464,16 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .surface-card-hover,
   .btn-outline-brand,
-  .animate-slide-up {
+  .animate-slide-up,
+  .app-dialog[open],
+  .app-dialog[open]::backdrop,
+  [data-anchor-highlight="true"] {
     animation: none;
     transition: none;
+  }
+  .surface-card-hover:active,
+  .btn-outline-brand:active {
+    transform: none;
   }
 }
 

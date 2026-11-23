@@ -39,9 +39,32 @@ interface SearchSession {
   inFlight: boolean;
   signal: AbortSignal;
 }
+interface FulltextSnapshot {
+  query: string;
+  state: SearchState;
+  results: PagefindResult[];
+  cursor: number;
+}
+
+let cachedFulltextSnapshot: FulltextSnapshot | null = null;
+
+function saveSnapshotIfSettled(session: SearchSession, state: SearchState) {
+  if (session.signal.aborted || state.query !== session.query) return;
+  if (state.entries.some(entry => entry.status === 'loading')) return;
+  cachedFulltextSnapshot = {
+    query: session.query,
+    state,
+    results: session.results,
+    cursor: session.cursor,
+  };
+}
 
 export function useFulltextSearch(query: string, enabled: boolean) {
-  const [state, setState] = useState<SearchState>({ query: '', entries: [], total: 0, phraseCount: 0 });
+  const [state, setState] = useState<SearchState>(() =>
+    enabled && query && cachedFulltextSnapshot?.query === query
+      ? cachedFulltextSnapshot.state
+      : { query: '', entries: [], total: 0, phraseCount: 0 }
+  );
   const [isSearching, setIsSearching] = useState(false);
   const [isLoadingMore, setIsLoadingMore] = useState(false);
   const [isIndexReady, setIsIndexReady] = useState(false);
@@ -54,8 +77,16 @@ export function useFulltextSearch(query: string, enabled: boolean) {
   useEffect(() => {
     let cancelled = false;
     setAutomaticLoading(typeof IntersectionObserver !== 'undefined');
-    getPagefind().then(() => { if (!cancelled) setIsIndexReady(true); }).catch(() => {});
-    return () => { cancelled = true; };
+    const warmup = () => {
+      if (cancelled) return;
+      getPagefind().then(() => { if (!cancelled) setIsIndexReady(true); }).catch(() => {});
+    };
+    if (typeof window !== 'undefined' && typeof window.requestIdleCallback === 'function') {
+      const idleId = window.requestIdleCallback(warmup, { timeout: 1000 });
+      return () => { cancelled = true; window.cancelIdleCallback(idleId); };
+    }
+    const timerId = globalThis.setTimeout(warmup, 120);
+    return () => { cancelled = true; globalThis.clearTimeout(timerId); };
   }, []);
 
   const loadMore = useCallback(async (retryFailed = false) => {
@@ -84,15 +115,28 @@ export function useFulltextSearch(query: string, enabled: boolean) {
             session.failedIds.add(entry.id);
             console.warn('Fulltext result failed', entry.id, entry.error);
           } else session.failedIds.delete(entry.id);
-          setState(current => ({ ...current, entries: current.entries.map(item => item.id === entry.id ? entry : item) }));
+          setState(current => {
+            const next = { ...current, entries: current.entries.map(item => item.id === entry.id ? entry : item) };
+            saveSnapshotIfSettled(session, next);
+            return next;
+          });
         },
       });
     } catch (error) {
       if (sessionRef.current === session && !session.signal.aborted) {
         selected.filter(result => !settledIds.has(result.id)).forEach(result => session.failedIds.add(result.id));
-        setState(current => ({ ...current, entries: current.entries.map(entry =>
-          selected.some(result => result.id === entry.id) && !settledIds.has(entry.id) && entry.status === 'loading'
-            ? { id: entry.id, phraseMatch: entry.phraseMatch, status: 'error', error } : entry) }));
+        setState(current => {
+          const next = {
+            ...current,
+            entries: current.entries.map(entry =>
+              selected.some(result => result.id === entry.id) && !settledIds.has(entry.id) && entry.status === 'loading'
+                ? { id: entry.id, phraseMatch: entry.phraseMatch, status: 'error' as const, error }
+                : entry
+            ),
+          };
+          saveSnapshotIfSettled(session, next);
+          return next;
+        });
       }
     } finally {
       if (sessionRef.current === session && !session.signal.aborted) {
@@ -107,6 +151,21 @@ export function useFulltextSearch(query: string, enabled: boolean) {
     setIsLoadingMore(false);
     setErrorMessage('');
     if (!enabled || !query) { setIsSearching(false); return; }
+    if (cachedFulltextSnapshot && cachedFulltextSnapshot.query === query) {
+      const controller = new AbortController();
+      const snapshot = cachedFulltextSnapshot;
+      sessionRef.current = {
+        query,
+        results: snapshot.results,
+        cursor: snapshot.cursor,
+        failedIds: new Set(snapshot.state.entries.filter(entry => entry.status === 'error').map(entry => entry.id)),
+        inFlight: false,
+        signal: controller.signal,
+      };
+      setState(snapshot.state);
+      setIsSearching(false);
+      return () => { controller.abort(); };
+    }
     const controller = new AbortController();
     setIsSearching(true);
     const timer = setTimeout(async () => {
@@ -116,10 +175,16 @@ export function useFulltextSearch(query: string, enabled: boolean) {
         setIsIndexReady(true);
         const results = await searchFulltext(pagefind, query);
         if (controller.signal.aborted) return;
-        sessionRef.current = { query, results, cursor: 0, failedIds: new Set(), inFlight: false, signal: controller.signal };
-        setState({ query, entries: [], total: results.length, phraseCount: results.filter(result => result.phraseMatch).length });
+        const session: SearchSession = { query, results, cursor: 0, failedIds: new Set(), inFlight: false, signal: controller.signal };
+        sessionRef.current = session;
+        const initialState = { query, entries: [], total: results.length, phraseCount: results.filter(result => result.phraseMatch).length };
+        setState(initialState);
         setIsSearching(false);
-        await loadMore();
+        if (results.length === 0) {
+          saveSnapshotIfSettled(session, initialState);
+        } else {
+          await loadMore();
+        }
         if (!controller.signal.aborted && results.length) ReadingEvents.trackSearch(query);
       } catch (error) {
         if (controller.signal.aborted) return;
@@ -152,6 +217,9 @@ export function useFulltextSearch(query: string, enabled: boolean) {
     hasMore, automaticLoading, sentinelRef,
     loadMore: () => loadMore(),
     retryFailed: () => loadMore(true),
-    retrySearch: () => setRetry(value => value + 1),
+    retrySearch: () => {
+      cachedFulltextSnapshot = null;
+      setRetry(value => value + 1);
+    },
   };
 }

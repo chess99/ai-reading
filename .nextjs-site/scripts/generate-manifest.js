@@ -83,9 +83,6 @@ function scanBooks(dir) {
 
           books[slug] = {
             hash,
-            title,
-            author,
-            path: path.relative(BOOKS_DIR, fullPath),
           };
           const relativeDir = path.relative(BOOKS_DIR, path.dirname(fullPath));
           const categoryPath = relativeDir && relativeDir !== '.'
@@ -178,9 +175,6 @@ function scanTopics(dir) {
 
       topics[slug] = {
         hash,
-        title,
-        author: '主题阅读',
-        path: path.relative(dir, fullPath),
       };
     } catch (error) {
       console.error(`Error processing ${fullPath}:`, error.message);
@@ -201,17 +195,13 @@ function generateManifest() {
   for (const [slug, info] of Object.entries(books)) {
     info.hash = bookPageHash(info.hash, bookTopics.get(slug) || []);
     content[`/books/${slug}/`] = {
-      ...info,
-      type: 'book',
-      url: `/books/${slug}/`,
+      hash: info.hash,
     };
   }
 
   for (const [slug, info] of Object.entries(topics)) {
     content[`/topics/${slug}/`] = {
-      ...info,
-      type: 'topic',
-      url: `/topics/${slug}/`,
+      hash: info.hash,
     };
   }
 
@@ -233,7 +223,7 @@ function generateManifest() {
     fs.mkdirSync(publicDir, { recursive: true });
   }
 
-  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(manifest, null, 2));
+  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(manifest));
   fs.writeFileSync(LIBRARY_TREE_FILE, JSON.stringify(buildBookTree(bookMetas)));
   fs.writeFileSync(LIBRARY_BOOKS_FILE, JSON.stringify(bookMetas));
 

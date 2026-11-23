@@ -22,6 +22,6 @@ export const metadata: Metadata = {
 
 export default function LibraryPage() {
   const bookTree = buildBookTree();
-  const allBooks = getAllBookMetas();
-  return <LibraryClient bookTree={bookTree} allBooks={allBooks} />;
+  const bookCount = getAllBookMetas().length;
+  return <LibraryClient bookTree={bookTree} bookCount={bookCount} />;
 }

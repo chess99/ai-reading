@@ -48,7 +48,6 @@ export default function ContinueReading() {
         {/* 主行 */}
         <Link
           href={`/books/${current.bookSlug}`}
-          prefetch={false}
           data-home-item-slug={current.bookSlug}
           data-home-position="1"
           className="flex items-center gap-3.5 p-4 md:p-5 group transition-colors duration-150 hover:bg-[#efe7d8]/55"

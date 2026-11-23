@@ -48,6 +48,8 @@ export interface TopicLegacyRoute {
 }
 const TOPICS_DIR = path.join(process.cwd(), '..', 'topics');
 let cachedTopicDetails: TopicDetail[] | null = null;
+let cachedTopicMetas: TopicMeta[] | null = null;
+let cachedTopicBySlug: Map<string, TopicDetail> | null = null;
 let cachedBookTopicIndex: Map<string, BookTopicLink[]> | null = null;
 function toTopicMeta({ content: _content, books: _books, filePath: _filePath, ...meta }: TopicDetail): TopicMeta {
   return meta;
@@ -69,8 +71,11 @@ function loadTopicDetails(): TopicDetail[] {
       slug: data.slug, title: data.title, description: data.description, tags: data.tags || [], date: data.date,
       domain: domains[0], domains, mode: data.mode, entry: data.entry, related: data.related || [],
       bookCount: books.length, availableCount: books.filter(book => book.book).length, books, content, filePath,
-      searchText: normalizeTopicSearch([data.title, data.description, data.entry, ...domains, ...(data.tags || []),
-        ...books.flatMap(book => [book.title, book.originalTitle, book.author, book.role, book.reason])].filter(Boolean).join(' ')),
+      searchText: normalizeTopicSearch([
+        ...domains,
+        ...(data.tags || []),
+        ...books.flatMap(book => [book.title, book.originalTitle, book.author, book.role]),
+      ].filter(Boolean).join(' ')),
     } as TopicDetail;
   });
   cachedTopicDetails = topics.sort((a, b) => {
@@ -79,7 +84,12 @@ function loadTopicDetails(): TopicDetail[] {
   });
   return cachedTopicDetails;
 }
-export function getAllTopicMetas(): TopicMeta[] { return loadTopicDetails().map(toTopicMeta); }
+export function getAllTopicMetas(): TopicMeta[] {
+  if (!cachedTopicMetas) {
+    cachedTopicMetas = loadTopicDetails().map(toTopicMeta);
+  }
+  return cachedTopicMetas;
+}
 export function getAllTopicDetails(): TopicDetail[] { return loadTopicDetails(); }
 export function getTopicsForBook(bookSlug: string): readonly BookTopicLink[] {
   if (!cachedBookTopicIndex) {
@@ -91,7 +101,10 @@ export function getTopicsForBook(bookSlug: string): readonly BookTopicLink[] {
   return cachedBookTopicIndex.get(bookSlug) || [];
 }
 export function getTopicDetailBySlug(slug: string): TopicDetail | null {
-  return loadTopicDetails().find(topic => topic.slug === slug) || null;
+  if (!cachedTopicBySlug) {
+    cachedTopicBySlug = new Map(loadTopicDetails().map(topic => [topic.slug, topic]));
+  }
+  return cachedTopicBySlug.get(slug) || null;
 }
 export function getRelatedTopics(topic: TopicDetail): TopicMeta[] {
   return topic.related.flatMap(slug => { const related = getTopicDetailBySlug(slug); return related ? [toTopicMeta(related)] : []; });

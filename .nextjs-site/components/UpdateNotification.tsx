@@ -14,12 +14,13 @@ export default function UpdateNotification() {
   const [error, setError] = useState('');
   const registrationRef = useRef<ServiceWorkerRegistration | null>(null);
   const dismissed = useRef(new Set<string>());
+  const lastCheckRef = useRef(0);
+  const latestManifestRef = useRef<UpdateManifest | null>(null);
 
   useEffect(() => {
     if (process.env.NODE_ENV !== 'production' || !('serviceWorker' in navigator)) return;
     let cancelled = false;
     let checking = false;
-    let lastCheck = 0;
     let installing: ServiceWorker | null = null;
     setAvailable(null);
     setError('');
@@ -38,11 +39,29 @@ export default function UpdateNotification() {
       installing?.addEventListener('statechange', onInstalled);
     };
     const meta = (name: string) => document.querySelector<HTMLMetaElement>(`meta[name="ai-reading-${name}"]`)?.content ?? '';
+    const evaluateManifest = (manifest: UpdateManifest): boolean => {
+      const kind = getUpdateKind(manifest, { app: meta('app'), library: meta('library'), content: meta('content') }, pathname);
+      if (!kind) return false;
+      const url = `${pathname.replace(/\/$/, '')}/`;
+      const version = kind === 'app' ? manifest.appVersion : kind === 'library'
+        ? manifest.contentVersion : manifest.content?.[url]?.hash ?? `removed-${meta('content')}`;
+      show({ version: version || manifest.version, kind });
+      return true;
+    };
     const check = async (force = false): Promise<UpdateCheckResult> => {
       if (!navigator.onLine) return 'offline';
-      if (cancelled || document.hidden || checking || (!force && Date.now() - lastCheck < 60_000)) return 'failed';
+      if (cancelled || document.hidden || checking) return 'failed';
+      if (!force && Date.now() - lastCheckRef.current < 60_000) {
+        let found = false;
+        if (latestManifestRef.current && evaluateManifest(latestManifestRef.current)) found = true;
+        if (registrationRef.current?.waiting) {
+          found = true;
+          show({ version: 'worker', kind: 'app' });
+        }
+        return found ? 'available' : 'current';
+      }
       checking = true;
-      lastCheck = Date.now();
+      lastCheckRef.current = Date.now();
       let found = Boolean(registrationRef.current?.waiting);
       const controller = new AbortController();
       const timeout = window.setTimeout(() => controller.abort(), 10_000);
@@ -50,14 +69,8 @@ export default function UpdateNotification() {
         const response = await fetch('/build-manifest.json', { cache: 'no-store', signal: controller.signal });
         if (!response.ok) throw new Error('Update check failed');
         const manifest: UpdateManifest = await response.json();
-        const kind = getUpdateKind(manifest, { app: meta('app'), library: meta('library'), content: meta('content') }, pathname);
-        if (kind) {
-          found = true;
-          const url = `${pathname.replace(/\/$/, '')}/`;
-          const version = kind === 'app' ? manifest.appVersion : kind === 'library'
-            ? manifest.contentVersion : manifest.content?.[url]?.hash ?? `removed-${meta('content')}`;
-          show({ version: version || manifest.version, kind });
-        }
+        latestManifestRef.current = manifest;
+        if (evaluateManifest(manifest)) found = true;
         await registrationRef.current?.update();
         if (registrationRef.current?.waiting) {
           found = true;
@@ -75,13 +88,20 @@ export default function UpdateNotification() {
       }
       void check(true).then((event as CustomEvent<(result: UpdateCheckResult) => void>).detail);
     };
-    navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' }).then(registration => {
+    const attachRegistration = (registration: ServiceWorkerRegistration) => {
       if (cancelled) return;
       registrationRef.current = registration;
       registration.addEventListener('updatefound', onUpdateFound);
       if (registration.waiting) show({ version: 'worker', kind: 'app' });
       if (registration.installing) onUpdateFound();
-    }).catch(() => {});
+    };
+    if (registrationRef.current) {
+      attachRegistration(registrationRef.current);
+    } else {
+      navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' })
+        .then(attachRegistration)
+        .catch(() => {});
+    }
 
     // 在页面显示后检查；由页面定时器承担周期任务，避免依赖随时会被回收的 worker。
     const initialTimer = window.setTimeout(checkWhenVisible, 3000);

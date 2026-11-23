@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ComponentProps } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ReactMarkdown from 'react-markdown';
@@ -8,8 +9,6 @@ import rehypeRaw from 'rehype-raw';
 import rehypeSanitize from 'rehype-sanitize';
 import rehypeHighlight from 'rehype-highlight';
 import rehypeKatex from 'rehype-katex';
-import 'highlight.js/styles/atom-one-dark.css';
-import 'katex/dist/katex.min.css';
 import ShareButton from '@/components/ShareButton';
 import TopicBookCard from '@/components/TopicBookCard';
 import TopicCard from '@/components/TopicCard';
@@ -57,6 +56,18 @@ export default async function TopicPage({ params }: TopicPageProps) {
   if (!topic) notFound();
   const related = getRelatedTopics(topic);
   const content = topic.content.replace(/^\s*#\s+[^\n\r]+(?:\r?\n)+/, '');
+  const hasMath = content.includes('$');
+  const hasCodeBlock = content.includes('```') || content.includes('~~~');
+  const remarkPlugins: ComponentProps<typeof ReactMarkdown>['remarkPlugins'] = hasMath
+    ? [remarkGfm, remarkMath, [remarkTopicBookLinks, topic.books]]
+    : [remarkGfm, [remarkTopicBookLinks, topic.books]];
+  const rehypePlugins: ComponentProps<typeof ReactMarkdown>['rehypePlugins'] = [
+    rehypeRaw,
+    rehypeSanitize,
+    rehypeSearchAnchors,
+    ...(hasMath ? [rehypeKatex] : []),
+    ...(hasCodeBlock ? [rehypeHighlight] : []),
+  ];
   const starters = topic.books.map((book, index) => ({ book, index })).filter(item => item.book.reading === 'start');
   const url = `${BASE_URL}/topics/${topic.slug}/`;
   const jsonLd = {
@@ -99,9 +110,9 @@ export default async function TopicPage({ params }: TopicPageProps) {
               <a href="#reading-list" className="mt-4 inline-block text-sm font-semibold text-brand hover:underline">查看完整书单与读法 ↓</a>
             </section>
             <div data-search-content className="markdown-content">
-              <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath, [remarkTopicBookLinks, topic.books]]}
-                rehypePlugins={[rehypeRaw, rehypeSanitize, rehypeSearchAnchors, rehypeKatex, rehypeHighlight]}
-                components={{ a: ({ href, children }) => href?.startsWith('/books/') ? <Link href={href} prefetch={false}>{children}</Link> : <a href={href}>{children}</a>,
+              <ReactMarkdown remarkPlugins={remarkPlugins}
+                rehypePlugins={rehypePlugins}
+                components={{ a: ({ href, title, children }) => href?.startsWith('/books/') || href?.startsWith('/topics/') ? <Link href={href} prefetch={false} title={title}>{children}</Link> : <a href={href} title={title}>{children}</a>,
                   table: ({ children, ...props }) => <div className="markdown-table-wrapper"><table {...props}>{children}</table></div> }}>
                 {content}
               </ReactMarkdown>

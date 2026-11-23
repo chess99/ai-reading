@@ -35,13 +35,24 @@ export default function TableOfContents({ isOpen, onClose, contentKey }: TableOf
     setToc(items);
     const scrollContainer = getScrollContainer();
     const update = () => {
-      const top = isWindow(scrollContainer) ? 0 : scrollContainer.getBoundingClientRect().top;
-      let current = headings[0]?.id ?? '';
-      for (const heading of headings) {
-        if (heading.getBoundingClientRect().top > top + 32) break;
-        current = heading.id;
+      if (!headings.length) {
+        setActiveId('');
+        return;
       }
-      setActiveId(current);
+      const threshold = (isWindow(scrollContainer) ? 0 : scrollContainer.getBoundingClientRect().top) + 32;
+      let low = 0;
+      let high = headings.length - 1;
+      let matchIndex = 0;
+      while (low <= high) {
+        const mid = (low + high) >> 1;
+        if (headings[mid].getBoundingClientRect().top <= threshold) {
+          matchIndex = mid;
+          low = mid + 1;
+        } else {
+          high = mid - 1;
+        }
+      }
+      setActiveId(headings[matchIndex].id);
     };
     let frame = 0;
     const onScroll = () => { cancelAnimationFrame(frame); frame = requestAnimationFrame(update); };
@@ -62,8 +73,9 @@ export default function TableOfContents({ isOpen, onClose, contentKey }: TableOf
       if (!button) continue;
       const bounds = container.getBoundingClientRect();
       const item = button.getBoundingClientRect();
-      if (item.top < bounds.top) container.scrollTop += item.top - bounds.top - 8;
-      else if (item.bottom > bounds.bottom) container.scrollTop += item.bottom - bounds.bottom + 8;
+      if (item.top < bounds.top + 24 || item.bottom > bounds.bottom - 24) {
+        container.scrollTop += (item.top + item.height / 2) - (bounds.top + bounds.height / 2);
+      }
     }
   }, [activeId, isOpen, toc]);
 

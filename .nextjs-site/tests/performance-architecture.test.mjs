@@ -9,6 +9,10 @@ const settingsContentSource = readFileSync(new URL('../components/SettingsConten
 const sidebarSource = readFileSync(new URL('../components/Sidebar.tsx', import.meta.url), 'utf8');
 const bookPageClientSource = readFileSync(new URL('../app/books/[slug]/page-client.tsx', import.meta.url), 'utf8');
 const bookPageSource = readFileSync(new URL('../app/books/[slug]/page.tsx', import.meta.url), 'utf8');
+const homePageSource = readFileSync(new URL('../app/page.tsx', import.meta.url), 'utf8');
+const libraryPageSource = readFileSync(new URL('../app/library/page.tsx', import.meta.url), 'utf8');
+const booksLibSource = readFileSync(new URL('../lib/books.ts', import.meta.url), 'utf8');
+const manifestScriptSource = readFileSync(new URL('../scripts/generate-manifest.js', import.meta.url), 'utf8');
 
 test('root app shell does not serialize the whole library into every page', () => {
   assert.doesNotMatch(layoutSource, /buildBookTree|getAllBookMetas|getAllTopicMetas/);
@@ -47,4 +51,26 @@ test('book page keeps markdown rendering out of the client bundle', () => {
   assert.match(bookPageClientSource, /children:\s*React\.ReactNode/);
   assert.match(bookPageSource, /ReactMarkdown/);
   assert.match(bookPageSource, /<BookPageClient[\s\S]*<ReactMarkdown/);
+});
+
+test('home page trims client payloads for NewBooks and SearchBar', () => {
+  assert.match(homePageSource, /selectRecentBookCandidates\(/);
+  assert.match(homePageSource, /<NewBooks\s+books=\{recentBooks\}/);
+  assert.match(homePageSource, /allBooks\.map\(\(\{\s*slug\s*\}\)\s*=>\s*\(\{\s*slug\s*\}\)\)/);
+  assert.match(homePageSource, /<SearchBar\s+books=\{randomBooks\}/);
+});
+
+test('library page does not duplicate full book metadata alongside the tree', () => {
+  assert.doesNotMatch(libraryPageSource, /<LibraryClient[^>]*allBooks=/);
+  assert.match(libraryPageSource, /<LibraryClient\s+bookTree=\{bookTree\}\s+bookCount=\{/);
+  const buildTreeMatch = booksLibSource.match(/export function buildBookTree\(\)[\s\S]*?\n\}/);
+  assert.ok(buildTreeMatch, 'buildBookTree should exist in lib/books.ts');
+  assert.doesNotMatch(buildTreeMatch[0], /^\s*book,?\s*$/m);
+});
+
+test('build-manifest generator writes compact hash-only manifest entries', () => {
+  assert.match(manifestScriptSource, /books\[slug\]\s*=\s*\{\s*hash,?\s*\}/);
+  assert.match(manifestScriptSource, /topics\[slug\]\s*=\s*\{\s*hash,?\s*\}/);
+  assert.match(manifestScriptSource, /content\[`\/books\/\$\{slug\}\/`\]\s*=\s*\{\s*hash:\s*info\.hash,?\s*\}/);
+  assert.match(manifestScriptSource, /writeFileSync\(OUTPUT_FILE,\s*JSON\.stringify\(manifest\)\)/);
 });

@@ -7,6 +7,13 @@ export function normalizeTopicSearch(value: string): string {
 }
 export function filterTopics(topics: TopicMeta[], query: string, domain = '全部'): TopicMeta[] {
   const terms = normalizeTopicSearch(query).split(' ').filter(Boolean);
-  return topics.filter(topic => (domain === '全部' || topic.domains.includes(domain)) &&
-    terms.every(term => normalizeTopicSearch(`${topic.title} ${topic.description} ${topic.entry} ${topic.searchText}`).includes(term)));
+  const matchesDomain = (topic: TopicMeta) => domain === '全部' || topic.domains.includes(domain);
+  if (terms.length === 0) {
+    return topics.filter(matchesDomain);
+  }
+  return topics.filter(topic => {
+    if (!matchesDomain(topic)) return false;
+    const haystack = normalizeTopicSearch(`${topic.title} ${topic.description} ${topic.entry} ${topic.searchText}`);
+    return terms.every(term => haystack.includes(term));
+  });
 }
