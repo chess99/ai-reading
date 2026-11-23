@@ -1,16 +1,18 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { BookMeta } from "@/lib/books";
 import { SearchIcon, ShuffleIcon } from "@/components/Icons";
 import { trackHomeModuleClick, useHomeModuleImpression } from "@/components/HomeModuleAnalytics";
 
 interface SearchBarProps {
-  books: BookMeta[];
+  books: Array<Pick<BookMeta, "slug">>;
   onRandomBook?: () => void;
 }
 
 export default function SearchBar({ books, onRandomBook }: SearchBarProps) {
+  const router = useRouter();
   const randomButtonRef = useHomeModuleImpression<HTMLButtonElement>('random');
 
   const handleRandomBook = () => {
@@ -22,14 +24,13 @@ export default function SearchBar({ books, onRandomBook }: SearchBarProps) {
     if (books.length === 0) return;
     const randomBook = books[Math.floor(Math.random() * books.length)];
     trackHomeModuleClick('random', { itemSlug: randomBook.slug });
-    window.location.href = `/books/${randomBook.slug}`;
+    router.push(`/books/${randomBook.slug}`);
   };
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2">
       <Link
         href="/search"
-        prefetch={false}
         className="flex min-h-11 min-w-0 items-center gap-2.5 rounded-lg border border-[rgba(79,58,35,0.14)] bg-(--color-field) px-3.5 text-left text-stone-600 transition-colors hover:border-brand/35 hover:bg-[#efe8dc]"
         aria-label="打开搜索"
       >

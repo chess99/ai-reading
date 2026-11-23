@@ -37,6 +37,9 @@ export interface BookTreeNode {
 
 const BOOKS_DIR = path.join(process.cwd(), '..', 'books');
 let cachedBookDetails: BookDetail[] | null = null;
+let cachedBookMetas: BookMeta[] | null = null;
+let cachedBookBySlug: Map<string, BookDetail> | null = null;
+let cachedTitleToSlug: Map<string, string> | null = null;
 
 function parseFilename(filename: string): { author: string; title: string } {
   const nameWithoutExt = filename.replace(/\.md$/, '');
@@ -123,7 +126,10 @@ function loadBookDetails(): BookDetail[] {
 }
 
 export function getAllBookMetas(): BookMeta[] {
-  return loadBookDetails().map(toBookMeta);
+  if (!cachedBookMetas) {
+    cachedBookMetas = loadBookDetails().map(toBookMeta);
+  }
+  return cachedBookMetas;
 }
 
 export function getAllBookDetails(): BookDetail[] {
@@ -131,8 +137,17 @@ export function getAllBookDetails(): BookDetail[] {
 }
 
 export function getBookDetailBySlug(slug: string): BookDetail | null {
-  const books = loadBookDetails();
-  return books.find(book => book.slug === slug) || null;
+  if (!cachedBookBySlug) {
+    cachedBookBySlug = new Map(loadBookDetails().map(book => [book.slug, book]));
+  }
+  return cachedBookBySlug.get(slug) || null;
+}
+
+export function getBookTitleToSlugMap(): ReadonlyMap<string, string> {
+  if (!cachedTitleToSlug) {
+    cachedTitleToSlug = new Map(getAllBookMetas().map(book => [book.title, book.slug]));
+  }
+  return cachedTitleToSlug;
 }
 
 export function getAllCategories(): string[] {
@@ -169,7 +184,6 @@ export function buildBookTree(): BookTreeNode[] {
       name: `${book.author} - ${book.title}`,
       type: 'book',
       path: `/books/${book.slug}`,
-      book,
     });
   }
 

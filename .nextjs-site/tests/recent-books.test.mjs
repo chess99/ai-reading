@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { getNextBeijingMidnight, selectRecentBooks } from '../lib/recent-books.mjs';
+import { getNextBeijingMidnight, selectRecentBookCandidates, selectRecentBooks } from '../lib/recent-books.mjs';
 
 const now = Date.parse('2026-10-29T04:00:00Z');
 const book = (slug, date) => ({ slug, addedAt: Date.parse(date), title: slug });
@@ -59,4 +59,27 @@ test('selection preserves input order and sorts equal dates consistently', () =>
   const original = [...input];
   assert.deepEqual(selectRecentBooks(input, now).map(item => item.slug), ['latest', 'a', 'z']);
   assert.deepEqual(input, original);
+});
+
+test('selectRecentBookCandidates matches full-library selectRecentBooks for any future time', () => {
+  const library = [
+    ...Array.from({ length: 12 }, (_, index) => book(`recent-${index}`, `2026-10-${18 + index}`)),
+    ...Array.from({ length: 15 }, (_, index) => book(`older-${index}`, `2026-09-${10 + index}`)),
+    book('future-draft', '2026-10-30'),
+    book('invalid-date', 'invalid'),
+  ];
+  const renderedAt = Date.parse('2026-10-29T04:00:00Z');
+  const candidates = selectRecentBookCandidates(library, renderedAt);
+  assert.equal(candidates.length, 12);
+  assert.equal(candidates.some(item => item.slug === 'future-draft' || item.slug === 'invalid-date'), false);
+
+  const nonFutureBooks = library.filter(item => item.slug !== 'future-draft');
+  for (const offsetDays of [0, 10, 20, 29, 30, 45, 90]) {
+    const futureNow = renderedAt + offsetDays * 24 * 60 * 60 * 1000;
+    assert.deepEqual(
+      selectRecentBooks(candidates, futureNow),
+      selectRecentBooks(nonFutureBooks, futureNow),
+      `Mismatch at +${offsetDays} days`,
+    );
+  }
 });

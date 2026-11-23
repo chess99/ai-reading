@@ -1,5 +1,6 @@
 'use client';
 
+import type { RefObject } from 'react';
 import Link from 'next/link';
 import { navigationCurrent } from '@/lib/navigation-section';
 import { usePathname, useRouter } from 'next/navigation';
@@ -16,9 +17,10 @@ interface HeaderProps {
   onSettingsClick?: () => void;
   sidebarExpanded?: boolean;
   sidebarControls?: string;
+  progressRef?: RefObject<HTMLDivElement | null>;
 }
 
-export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuClick, onSettingsClick, sidebarExpanded, sidebarControls }: HeaderProps) {
+export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuClick, onSettingsClick, sidebarExpanded, sidebarControls, progressRef }: HeaderProps) {
   const router = useRouter();
   const pathname = usePathname();
   const desktopNav = [
@@ -55,7 +57,7 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuCl
             >
               <MenuIcon className="w-5 h-5" />
             </button>
-            <Link href="/" prefetch={false} className="inline-flex min-h-11 items-center whitespace-nowrap text-xl lg:text-2xl font-black hover:opacity-80 transition-opacity heading-gradient">
+            <Link href="/" className="inline-flex min-h-11 items-center whitespace-nowrap text-xl lg:text-2xl font-black hover:opacity-80 transition-opacity heading-gradient">
               {BRAND_NAME}
             </Link>
           </div>
@@ -88,7 +90,7 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuCl
                 {bookTitle}
               </span>
             ) : (
-              <Link href="/" prefetch={false} className="md:hidden text-xl md:text-2xl font-black hover:opacity-80 transition-opacity heading-gradient">
+              <Link href="/" className="md:hidden text-xl md:text-2xl font-black hover:opacity-80 transition-opacity heading-gradient">
                 {BRAND_NAME}
               </Link>
             )}
@@ -101,7 +103,6 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuCl
                   <Link
                     key={item.href}
                     href={item.href}
-                    prefetch={false}
                     aria-current={active}
                     className={`flex h-11 items-center gap-2 rounded-md px-3 text-sm font-semibold transition-colors ${
                       active ? 'bg-brand/10 text-brand' : 'text-stone-600 hover:bg-stone-100 hover:text-stone-950'
@@ -136,6 +137,9 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuCl
 
         </div>
       </div>
+      {mode === 'book' && (
+        <div ref={progressRef} aria-hidden="true" className="reading-progress-bar" />
+      )}
     </header>
   );
 }

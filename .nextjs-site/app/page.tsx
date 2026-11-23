@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getAllBookMetas } from '@/lib/books';
+import { selectRecentBookCandidates } from '@/lib/recent-books.mjs';
 import SearchBar from '@/components/SearchBar';
 import ContinueReading from '@/components/ContinueReading';
 import NewBooks from '@/components/NewBooks';
@@ -91,6 +92,8 @@ const websiteJsonLd = {
 export default function HomePage() {
   const allBooks = getAllBookMetas();
   const renderedAt = Date.now();
+  const recentBooks = selectRecentBookCandidates(allBooks, renderedAt);
+  const randomBooks = allBooks.map(({ slug }) => ({ slug }));
 
   return (
     <div className="page-container">
@@ -110,13 +113,13 @@ export default function HomePage() {
         {/* Search Bar */}
         <HomeModuleAnalytics module="search">
           <div className="mb-8 md:mb-10">
-            <SearchBar books={allBooks} />
+            <SearchBar books={randomBooks} />
           </div>
         </HomeModuleAnalytics>
 
         {/* Recent Updates */}
         <HomeModuleAnalytics module="latest">
-          <NewBooks books={allBooks} renderedAt={renderedAt} />
+          <NewBooks books={recentBooks} renderedAt={renderedAt} />
         </HomeModuleAnalytics>
       </div>
     </div>

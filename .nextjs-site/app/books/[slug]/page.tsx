@@ -1,3 +1,5 @@
+import type { ComponentProps } from 'react';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -6,7 +8,7 @@ import rehypeRaw from 'rehype-raw';
 import rehypeSanitize from 'rehype-sanitize';
 import rehypeHighlight from 'rehype-highlight';
 import rehypeKatex from 'rehype-katex';
-import { getAllBookMetas, getBookDetailBySlug, type BookDetail } from '@/lib/books';
+import { getAllBookMetas, getBookDetailBySlug, getBookTitleToSlugMap, type BookDetail } from '@/lib/books';
 import 'highlight.js/styles/atom-one-dark.css';
 import 'katex/dist/katex.min.css';
 import BookPageClient from './page-client';
@@ -19,16 +21,11 @@ import { rehypeSearchAnchors } from '@/lib/search-anchors.mjs';
 import { getContentVersion } from '@/lib/build-info';
 
 function injectBookLinks(content: string, currentSlug: string): string {
-  const books = getAllBookMetas();
-  const titleToSlug = new Map(
-    books
-      .filter(b => b.slug !== currentSlug)
-      .map(b => [b.title, b.slug])
-  );
+  const titleToSlug = getBookTitleToSlugMap();
 
   return content.replace(/《([^》]+)》/g, (match, title) => {
     const slug = titleToSlug.get(title);
-    return slug ? `[${match}](/books/${slug})` : match;
+    return slug && slug !== currentSlug ? `[${match}](/books/${slug}/)` : match;
   });
 }
 
@@ -114,6 +111,18 @@ export default async function BookPage({ params }: BookPageProps) {
   const wereadUrl = getWereadUrlForBook(book.slug);
   const relatedTopics = getTopicsForBook(book.slug);
   const displayContent = injectBookLinks(book.content, book.slug).replace(/^\s*#\s+[^\n\r]+(?:\r?\n)+/, '');
+  const hasMath = displayContent.includes('$');
+  const hasCodeBlock = displayContent.includes('```') || displayContent.includes('~~~');
+  const remarkPlugins: ComponentProps<typeof ReactMarkdown>['remarkPlugins'] = hasMath
+    ? [remarkGfm, remarkMath]
+    : [remarkGfm];
+  const rehypePlugins: ComponentProps<typeof ReactMarkdown>['rehypePlugins'] = [
+    rehypeRaw,
+    rehypeSanitize,
+    rehypeSearchAnchors,
+    ...(hasMath ? [rehypeKatex] : []),
+    ...(hasCodeBlock ? [rehypeHighlight] : []),
+  ];
   const bookJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -185,9 +194,13 @@ export default async function BookPage({ params }: BookPageProps) {
           relatedTopics={<BookRelatedTopics topics={relatedTopics} />}
         >
           <ReactMarkdown
-            remarkPlugins={[remarkGfm, remarkMath]}
-            rehypePlugins={[rehypeRaw, rehypeSanitize, rehypeSearchAnchors, rehypeKatex, rehypeHighlight]}
+            remarkPlugins={remarkPlugins}
+            rehypePlugins={rehypePlugins}
             components={{
+              a: ({ href, title, children }) =>
+                href?.startsWith('/books/') || href?.startsWith('/topics/')
+                  ? <Link href={href} prefetch={false} title={title}>{children}</Link>
+                  : <a href={href} title={title}>{children}</a>,
               table: ({ children, ...props }) => (
                 <div className="markdown-table-wrapper">
                   <table {...props}>{children}</table>

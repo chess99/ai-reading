@@ -1,14 +1,23 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import TopicCard from '@/components/TopicCard';
-import { SearchIcon } from '@/components/Icons';
+import { CloseIcon, SearchIcon } from '@/components/Icons';
 import type { TopicMeta } from '@/lib/topics';
 import { DOMAIN_ORDER, filterTopics } from '@/lib/topic-discovery';
 
+let rememberedKeyword = '';
+let rememberedDomain = '全部';
+
 export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
-  const [keyword, setKeyword] = useState('');
-  const [selectedDomain, setSelectedDomain] = useState('全部');
+  const [keyword, setKeyword] = useState(() => rememberedKeyword);
+  const [selectedDomain, setSelectedDomain] = useState(() => rememberedDomain);
+
+  useEffect(() => {
+    rememberedKeyword = keyword;
+    rememberedDomain = selectedDomain;
+  }, [keyword, selectedDomain]);
+
   const domains = useMemo(() => {
     const present = new Set(topics.flatMap(topic => topic.domains));
     return ['全部', ...DOMAIN_ORDER.filter(domain => present.has(domain)), ...[...present].filter(domain => !DOMAIN_ORDER.includes(domain))];
@@ -22,7 +31,17 @@ export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
           <span className="sr-only">搜索主题</span>
           <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-stone-500" />
           <input type="search" value={keyword} onChange={event => setKeyword(event.target.value)}
-            placeholder="搜索问题、主题或书名" className="input-brand" />
+            placeholder="搜索问题、主题或书名" className="input-brand pe-11 [&::-webkit-search-cancel-button]:hidden" />
+          {keyword && (
+            <button
+              type="button"
+              onClick={() => setKeyword('')}
+              className="touch-icon absolute right-0 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-600"
+              aria-label="清除主题搜索"
+            >
+              <CloseIcon className="w-3.5 h-3.5" />
+            </button>
+          )}
         </label>
         <select aria-label="主题领域" value={selectedDomain} onChange={event => setSelectedDomain(event.target.value)}
           className="min-h-11 shrink-0 rounded-lg border border-[rgba(79,58,35,0.14)] bg-(--color-field) px-3 text-sm font-medium text-stone-700 outline-none transition-colors hover:border-brand/35 focus:border-brand/70 focus:ring-4 focus:ring-brand/15">
