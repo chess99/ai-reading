@@ -1,6 +1,6 @@
 # 主题书单待入库作品
 
-当前有 73 部作品待补解读，涉及 56 个主题。
+当前有 69 部作品待补解读，涉及 54 个主题。
 
 本表从主题书单汇总，以作品与作者区分同名书；起读用途和出现次数用于安排入库，不代表作品质量排名。版本、译名和购买信息需在入库时核对，不能把同名馆藏直接替换进来。
 
@@ -24,7 +24,6 @@
 | 转行 | 埃米尼亚·伊瓦拉 | Working Identity | 1 | [职业选择与转型](../topics/zhi-ye-xuan-ze.md) |
 | Friendship | 莉迪娅·丹沃思 | Friendship | 1 | [友情、孤独与社会连接](../topics/you-yi-yu-gu-du.md) |
 | 光环效应 | 菲尔·罗森维 | The Halo Effect | 0 | [组织中的权力与变革](../topics/quan-li-bian-ge.md)、[商业竞争与战略选择](../topics/shang-ye-jing-zheng-zhan-lve.md)、[看懂商业模式与公司经营](../topics/shang-ye-mo-shi-jing-ying.md) |
-| 变形记 | 弗兰茨·卡夫卡 | The Metamorphosis | 0 | [身体、身份与他人的目光](../topics/shen-ti-shen-fen-wen-xue.md)、[怎样读一篇小说](../topics/wen-xue-ren-wen.md) |
 | 伯克毕生发展心理学 | 劳拉·伯克 | Development Through the Lifespan | 0 | [儿童发展与安全关系](../topics/er-tong-an-quan-gan-fa-zhan.md)、[陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
 | 为什么学生不喜欢上学？ | 丹尼尔·威林厄姆 | Why Don't Students Like School? | 0 | [怎样学得会、记得住、用得上](../topics/chang-qi-xue-xi.md)、[营造家庭学习与阅读环境](../topics/jia-ting-xue-xi-jiao-yu-huan-jing.md) |
 | 政治秩序与政治衰败 | 弗朗西斯·福山 | Political Order and Political Decay | 0 | [国家与文明兴衰的不同解释](../topics/wen-ming-xing-shuai.md)、[制度、公共权力与纠错](../topics/zhi-du-quan-li.md) |
@@ -45,12 +44,10 @@
 | 技术的社会形成 | 唐纳德·麦肯齐,朱迪·瓦吉曼 | The Social Shaping of Technology | 0 | [技术怎样进入社会](../topics/ji-shu-she-hui.md) |
 | 加速 | 妮科尔·福斯格伦,耶斯·亨布尔,吉恩·金 | Accelerate | 0 | [产品团队与可靠交付](../topics/chan-pin-zu-zhi-jiao-fu.md) |
 | 焦虑症与恐惧症手册 | 艾德蒙·伯恩 | The Anxiety and Phobia Workbook | 0 | [理解焦虑与抑郁](../topics/jiao-lv-yi-yu.md) |
-| 可持续能源：事实与真相 | 戴维·麦凯 | Sustainable Energy — Without the Hot Air | 0 | [气候、能源与环境选择](../topics/huan-jing-qi-hou-ke-chi-xu.md) |
 | 冷启动 | 安德鲁·陈 | The Cold Start Problem | 0 | [平台、网络效应与冷启动](../topics/ping-tai-wang-luo-xiao-ying.md) |
 | 力量训练基础 | 马克·瑞比托 | Starting Strength | 0 | [按目标理解运动与体能](../topics/yun-dong-ti-neng.md) |
 | 量化交易 | 欧内斯特·陈 | Quantitative Trading | 0 | [理解交易系统、检验与纪律](../topics/jiao-yi-xi-tong-ji-lv.md) |
 | 聆听音乐 | 克雷格·莱特 | Listening to Music | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
-| 呐喊 | 鲁迅 | — | 0 | [怎样读一篇小说](../topics/wen-xue-ren-wen.md) |
 | 青春期大脑风暴 | 丹尼尔·西格尔 | Brainstorm | 0 | [陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
 | 情绪 | 莉莎·费德曼·巴瑞特 | How Emotions Are Made | 0 | [理解日常情绪](../topics/qing-xu.md) |
 | 情绪勒索 | 苏珊·福沃德,唐娜·弗雷泽 | Emotional Blackmail | 0 | [关系中的控制、边界与安全](../topics/guan-xi-an-quan-bian-jie.md) |
@@ -64,7 +61,6 @@
 | 他为什么打我 | 伦迪·班克罗夫特 | Why Does He Do That? | 0 | [关系中的控制、边界与安全](../topics/guan-xi-an-quan-bian-jie.md) |
 | 唐诗三百首 | 蘅塘退士 | — | 0 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
 | 统计的艺术 | 戴维·施皮格尔霍尔特 | The Art of Statistics | 0 | [如何判断论证、数据与证据](../topics/zheng-ju-pan-duan.md) |
-| 我们 | 叶夫根尼·扎米亚京 | We | 0 | [在小说中读权力与日常生活](../topics/quan-li-yu-ri-chang-wen-xue.md) |
 | 西西弗神话 | 阿尔贝·加缪 | Le Mythe de Sisyphe | 0 | [面对痛苦、限制与意义](../topics/tong-ku-zi-you-yi-yi.md) |
 | 信息规则 | 卡尔·夏皮罗,哈尔·瓦里安 | Information Rules | 0 | [平台、网络效应与冷启动](../topics/ping-tai-wang-luo-xiao-ying.md) |
 | 音乐的故事 | 霍华德·古多尔 | The Story of Music | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |

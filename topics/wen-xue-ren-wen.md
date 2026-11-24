@@ -45,14 +45,18 @@ books:
     reason: 靠密集犀利的比喻和冷眼旁观的叙述调侃，拆穿知识分子在婚姻、学界与战时流亡里的自欺。
   - title: 呐喊
     author: 鲁迅
-    status: planned
+    slug: na-han
+    path: books/人文艺术/文学阅读/鲁迅-呐喊.md
+    status: in_library
     reading: compare
     role: 现代短篇声音
     reason: 通过狂人、孔乙己与阿Q等互不相同的叙事口吻，体会现代汉语短篇如何压缩人物命运与看客目光。
   - title: 变形记
     author: 弗兰茨·卡夫卡
     originalTitle: The Metamorphosis
-    status: planned
+    slug: bian-xing-ji
+    path: books/人文艺术/文学阅读/弗兰茨·卡夫卡-变形记.md
+    status: in_library
     reading: optional
     role: 荒诞中的日常语气
     reason: 格里高尔变成甲虫后，叙述者关心的却是赶火车和家庭开支，这种冷静反差最能检验语调的力量。
