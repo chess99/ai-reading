@@ -77,7 +77,9 @@ books:
   - title: 光环效应
     author: 菲尔·罗森维
     originalTitle: The Halo Effect
-    status: planned
+    slug: guang-huan-xiao-ying
+    path: books/商业产品/商业战略/菲尔·罗森维-光环效应.md
+    status: in_library
     reading: compare
     role: 拆穿事后归因偏误
     reason: 专门检验商业案例研究里的因果倒置，帮读者把业绩飙升后附着上去的光环与真原因剥离。

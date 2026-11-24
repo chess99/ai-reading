@@ -1,6 +1,6 @@
 # 主题书单待入库作品
 
-当前有 69 部作品待补解读，涉及 54 个主题。
+当前有 66 部作品待补解读，涉及 50 个主题。
 
 本表从主题书单汇总，以作品与作者区分同名书；起读用途和出现次数用于安排入库，不代表作品质量排名。版本、译名和购买信息需在入库时核对，不能把同名馆藏直接替换进来。
 
@@ -8,7 +8,6 @@
 
 | 作品 | 作者 | 原作标题 | 起读用途 | 所在主题 |
 |---|---|---|---:|---|
-| 高效能团队模式 | 马修·斯凯尔顿,曼纽尔·派斯 | Team Topologies | 1 | [产品团队与可靠交付](../topics/chan-pin-zu-zhi-jiao-fu.md)、[建设能协作的团队](../topics/tuan-dui-xie-zuo.md) |
 | 目标 | 艾利·高德拉特,杰夫·科克斯 | The Goal | 1 | [看懂商业模式与公司经营](../topics/shang-ye-mo-shi-jing-ying.md)、[组织流程与持续改进](../topics/zu-zhi-yun-zhuan.md) |
 | 持续发现 | 特蕾莎·托雷斯 | Continuous Discovery Habits | 1 | [持续发现值得做的产品](../topics/chan-pin-fa-xian.md) |
 | 风险认知 | 格尔德·吉仁泽 | Risk Savvy | 1 | [怎样理解概率、风险与预测](../topics/gai-lv-feng-xian-yu-ce.md) |
@@ -16,14 +15,12 @@
 | 给孩子的诗 | 北岛 | — | 1 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
 | 没关系，是悲伤啊！ | 梅根·德凡 | It's OK That You're Not OK | 1 | [面对丧失与哀伤](../topics/sang-shi-ai-shang-si-wang.md) |
 | 魔鬼数学 | 乔丹·艾伦伯格 | How Not to Be Wrong | 1 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
-| 七堂极简物理课 | 卡洛·罗韦利 | Seven Brief Lessons on Physics | 1 | [物理学怎样描述世界](../topics/wu-li-shi-jie.md) |
 | 气候变迁：亟待解决的人类共同问题 | 马克·马斯林 | Climate Change: A Very Short Introduction | 1 | [气候、能源与环境选择](../topics/huan-jing-qi-hou-ke-chi-xu.md) |
 | 人的宗教 | 休斯顿·史密斯 | The World's Religions | 1 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
 | 如何听懂音乐 | 艾伦·科普兰 | What to Listen for in Music | 1 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
 | 为什么要相信达尔文 | 杰里·科因 | Why Evolution Is True | 1 | [生命、演化与相互依存](../topics/sheng-ming-yan-hua.md) |
 | 转行 | 埃米尼亚·伊瓦拉 | Working Identity | 1 | [职业选择与转型](../topics/zhi-ye-xuan-ze.md) |
 | Friendship | 莉迪娅·丹沃思 | Friendship | 1 | [友情、孤独与社会连接](../topics/you-yi-yu-gu-du.md) |
-| 光环效应 | 菲尔·罗森维 | The Halo Effect | 0 | [组织中的权力与变革](../topics/quan-li-bian-ge.md)、[商业竞争与战略选择](../topics/shang-ye-jing-zheng-zhan-lve.md)、[看懂商业模式与公司经营](../topics/shang-ye-mo-shi-jing-ying.md) |
 | 伯克毕生发展心理学 | 劳拉·伯克 | Development Through the Lifespan | 0 | [儿童发展与安全关系](../topics/er-tong-an-quan-gan-fa-zhan.md)、[陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
 | 为什么学生不喜欢上学？ | 丹尼尔·威林厄姆 | Why Don't Students Like School? | 0 | [怎样学得会、记得住、用得上](../topics/chang-qi-xue-xi.md)、[营造家庭学习与阅读环境](../topics/jia-ting-xue-xi-jiao-yu-huan-jing.md) |
 | 政治秩序与政治衰败 | 弗朗西斯·福山 | Political Order and Political Decay | 0 | [国家与文明兴衰的不同解释](../topics/wen-ming-xing-shuai.md)、[制度、公共权力与纠错](../topics/zhi-du-quan-li.md) |
