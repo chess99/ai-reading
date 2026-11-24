@@ -21,7 +21,9 @@ books:
   - title: 七堂极简物理课
     author: 卡洛·罗韦利
     originalTitle: Seven Brief Lessons on Physics
-    status: planned
+    slug: qi-tang-ji-jian-wu-li-ke
+    path: books/思维科学/证据科学/卡洛·罗韦利-七堂极简物理课.md
+    status: in_library
     reading: start
     role: 零公式极简鸟瞰
     reason: 用七篇凝练短章串联广义相对论、量子力学、宇宙结构、基本粒子、圈量子引力与时间本质，让零公式读者一晚摸清现代物理版图。

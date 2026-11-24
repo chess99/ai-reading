@@ -62,7 +62,9 @@ books:
   - title: 高效能团队模式
     author: 马修·斯凯尔顿,曼纽尔·派斯
     originalTitle: Team Topologies
-    status: planned
+    slug: gao-xiao-neng-tuan-dui-mo-shi
+    path: books/职业组织/组织领导/马修·斯凯尔顿,曼纽尔·派斯-高效能团队模式.md
+    status: in_library
     reading: optional
     role: 划清接口与负荷
     reason: 以团队认知负荷为上限重新划分业务流、平台与使能角色，减少跨组等待和接口摩擦。
