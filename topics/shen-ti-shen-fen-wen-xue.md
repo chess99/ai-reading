@@ -54,7 +54,9 @@ books:
   - title: 变形记
     author: 弗兰茨·卡夫卡
     originalTitle: The Metamorphosis
-    status: planned
+    slug: bian-xing-ji
+    path: books/人文艺术/文学阅读/弗兰茨·卡夫卡-变形记.md
+    status: in_library
     reading: optional
     role: 丧失劳动能力后的家庭地位
     reason: 顶梁柱一夜变成无法工作的甲虫后，亲情如何随着经济价值消失而迅速降温成嫌恶与清理负担。

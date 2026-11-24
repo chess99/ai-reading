@@ -39,7 +39,9 @@ books:
   - title: 可持续能源：事实与真相
     author: 戴维·麦凯
     originalTitle: Sustainable Energy — Without the Hot Air
-    status: planned
+    slug: ke-chi-xu-neng-yuan
+    path: books/社会公共/城市环境/戴维·麦凯-可持续能源.md
+    status: in_library
     reading: next
     role: 能源功率与物理尺度
     reason: 把汽车通勤、供暖与风电、光伏、核能全部折算成“每人每天千瓦时”，拿算术和土地面积约束检验能源路线是否够数。

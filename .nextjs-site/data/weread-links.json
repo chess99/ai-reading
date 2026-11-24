@@ -173,6 +173,12 @@
     "checkedAt": "2026-07-03",
     "note": "变革之心（珍藏版） / [美]约翰·科特丹·科恩 / score 130"
   },
+  "bian-xing-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f0d32d10726a6742f0da6c5",
+    "checkedAt": "2026-11-24",
+    "note": "人工核验：《变形记：卡夫卡中短篇小说全集（译文40）》／[奥]卡夫卡（张荣昌译，上海译文出版社），收录《变形记》经典译本"
+  },
   "bie-dou-le-fei-man-xian-sheng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/cd732d70718db043cd73bb3",
@@ -308,6 +314,11 @@
     "url": "https://weread.qq.com/web/bookDetail/7dc32220813ab885dg013f54",
     "checkedAt": "2026-11-21",
     "note": "复核：《赤裸裸的统计学：除去大数据的枯燥外衣，呈现真实的数字之美》／[美]查尔斯·惠伦，与站内《赤裸裸的统计学》对应同一作品"
+  },
+  "chong-su-di-qiu": {
+    "status": "not_found",
+    "note": "复核：搜索「重塑地球」、「The Planet Remade」、「奥利弗·莫顿」，未找到可靠的同书条目",
+    "checkedAt": "2026-11-21"
   },
   "chong-xin-ding-yi-gong-si": {
     "status": "found",
@@ -1384,6 +1395,12 @@
     "checkedAt": "2026-07-03",
     "note": "看得见的正义(第二版) / 陈瑞华 / score 130"
   },
+  "ke-chi-xu-neng-yuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/54532c80811e3e074g0177ea",
+    "checkedAt": "2026-11-24",
+    "note": "人工核验：《可持续能源：事实与真相》／[英]戴维·麦凯（科学出版社），与站内《可持续能源：事实与真相》对应同一作品"
+  },
   "ke-fu-zhi-de-ling-dao-li": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f3f324905e0df7f3f08de57",
@@ -1682,6 +1699,12 @@
     "url": "https://weread.qq.com/web/bookDetail/997328307239e753997d337",
     "checkedAt": "2026-11-21",
     "note": "复核：《女士品茶（新版）》／[美]戴维·萨尔斯伯格，与站内《女士品茶》对应同一作品"
+  },
+  "na-han": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a7a32ed0726a21efa7a6a3b",
+    "checkedAt": "2026-11-24",
+    "note": "人工核验：《呐喊（人民文学社版）》／鲁迅（人民文学出版社单行本），与站内《呐喊》对应同一作品"
   },
   "na-wa-er-bao-dian": {
     "status": "found",
@@ -2644,6 +2667,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《我的早年生活》／[英]W.L.丘吉尔，与站内《我的早年生活》对应同一作品"
   },
+  "wo-men": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/4c8329a0813ab7b60g017761",
+    "checkedAt": "2026-11-24",
+    "note": "人工核验：《我们（扎米亚京作品集）》／扎米亚京（白桦熊译，上海译文出版社），收录完整长篇《我们》"
+  },
   "wo-men-lai-yi-sheng-cun-de-yin-yu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/cad32570811e1a397g014198",
@@ -3542,11 +3571,6 @@
     "url": "https://weread.qq.com/web/bookDetail/34332e70715c05743436f38",
     "checkedAt": "2026-07-03",
     "note": "终身幼儿园 / 米切尔·雷斯尼克 / score 130"
-  },
-  "chong-su-di-qiu": {
-    "status": "not_found",
-    "note": "复核：搜索「重塑地球」、「The Planet Remade」、「奥利弗·莫顿」，未找到可靠的同书条目",
-    "checkedAt": "2026-11-21"
   },
   "zhou-qi": {
     "status": "found",
