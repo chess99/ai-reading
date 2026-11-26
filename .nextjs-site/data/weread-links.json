@@ -3759,5 +3759,373 @@
     "status": "not_found",
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「做自己，最好卖？」、「艾蜜莉·洪德」，未找到可靠的同书条目"
+  },
+  "ashes-to-ashes": {
+    "status": "not_found",
+    "checkedAt": "2026-10-16",
+    "note": "人工核验：按 Ashes to Ashes、Richard Kluger、理查德·克鲁格、美国烟草业与“灰烬归于灰烬”等译名组合搜索，未找到书名与作者可靠匹配的微信读书版本；排除同名小说和其他烟草史作品"
+  },
+  "bu-ke-neng-de-xi-ju": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8af320e0813abb030g01413c",
+    "checkedAt": "2026-11-04",
+    "note": "人工核验：《不可能的戏剧：洛尔迦先锋戏剧三种》/ [西]费德里科·加西亚·洛尔迦，书名主体、作者与本次入库版本精确匹配"
+  },
+  "chuan-qiang-tou-bi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e3a32190813aba27eg015a8a",
+    "checkedAt": "2026-10-27",
+    "note": "人工核验：《穿墙透壁：剖视中国经典古建筑（增订版）》/ 李乾朗，书名主体、作者、增订版及中国古建筑主题均精确匹配"
+  },
+  "chuang-zao-zi-ran": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5a0325205df8b95a0e99bd0",
+    "checkedAt": "2026-10-31",
+    "note": "人工核验：《创造自然：亚历山大·冯·洪堡的科学发现之旅》/ 安德烈娅·武尔夫；完整副标题、洪堡内容及作者 Andrea Wulf 的中文译名均精确匹配"
+  },
+  "de-le-zi-lun-dian-ying": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/33a32ed0811e81fc1g01808c",
+    "checkedAt": "2026-11-01",
+    "note": "人工核验：《德勒兹论电影》/ [美]罗纳德·博格，书名精确匹配，作者为 Ronald Bogue 的通行中文译名"
+  },
+  "dispatches": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f3832a30811e7edcag0154b9",
+    "checkedAt": "2026-11-01",
+    "note": "人工核验：中文版《战地快讯》/ 迈克尔·赫尔；作者与 Michael Herr 精确对应，页面简介所列达多、顺化、溪山等越战经历与 Dispatches 内容一致，ISBN 9787543234833"
+  },
+  "dong-mu-chang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d1d32fa053b924d1d0ac0a5",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《冬牧场》/ 李娟，书名主体与作者精确匹配；排除《冬日牧场》及同作者异书"
+  },
+  "dreams-from-my-father": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/401328b0811e1d07ag013cde",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：Dreams From My Father / Obama Barack，英文书名精确匹配，作者为 Barack Obama 的姓名倒置形式"
+  },
+  "fan-dui-chan-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a8c32c5071e55abda8cfe68",
+    "checkedAt": "2026-10-26",
+    "note": "人工核验：《反对阐释（译文随笔）》/ 苏珊·桑塔格，书名、作者及本次原书的译文随笔版本匹配；排除孙燕同名异书与套装"
+  },
+  "fu-qin-de-jie-fang-ri-zhi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/325320f0813ab9c87g0162ef",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《父亲的解放日志》/ [韩]郑智我，书名主体及作者精确匹配；排除无关结果"
+  },
+  "hua-zuo-de-dan-sheng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/1ed32750811e81dfag013056",
+    "checkedAt": "2026-11-06",
+    "note": "人工核验：《画作的诞生》/ 维克多·斯托伊奇塔，书名精确匹配，作者为 Victor Stoichita 的中文译名"
+  },
+  "huan-xiang-di-jin-tou": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/de832d60811e81f2fg011b50",
+    "checkedAt": "2026-11-06",
+    "note": "人工核验：《幻想底尽头：穆旦传》/ 易彬，书名主体、副标题和作者均精确匹配"
+  },
+  "is-there-no-place-on-earth-for-me": {
+    "status": "not_found",
+    "checkedAt": "2026-10-16",
+    "note": "人工核验：按 Is There No Place on Earth for Me?、Susan Sheehan、苏珊·希恩、精神分裂症以及“世界/地球上没有我的容身之处”等译名组合搜索，未找到书名与作者可靠匹配的微信读书版本"
+  },
+  "ji-bei-sen-lin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d1e323d0811e81ec9g01698e",
+    "checkedAt": "2026-10-18",
+    "note": "人工核验：《极北森林》/ [英]本·罗伦斯，书名精确匹配，作者为 Ben Rawlence 的通行中文译名；排除无关同名候选"
+  },
+  "jiao-xing-qiu-sheng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9db32f50811e81fcdg01596a",
+    "checkedAt": "2026-10-27",
+    "note": "人工核验：《侥幸求生：阿尔·帕西诺自传》/ [美]阿尔·帕西诺，书名主体、副题、作者及自传内容均精确匹配"
+  },
+  "jue-xing": {
+    "status": "not_found",
+    "checkedAt": "2026-10-15",
+    "note": "人工核验：按《觉醒》/ Awakenings、Oliver Sacks、奥利弗·萨克斯、《苏醒》、左旋多巴与嗜睡性脑炎组合搜索，未找到书名与作者可靠匹配的微信读书版本；排除凯特·肖邦及其他同名作品"
+  },
+  "kan-bu-jian-de-cheng-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/946321a0717cc23d946b482",
+    "checkedAt": "2026-11-01",
+    "note": "人工核验：《看不见的城市》/ 伊塔洛·卡尔维诺，书名与 Italo Calvino 中文译名精确匹配；选择普通单本，排除百年诞辰纪念版、埃米利·罗萨莱斯同名异书及套装"
+  },
+  "li-li-ya-na-bu-ke-zhan-sheng-de-xia-tian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/96632e30813aba15eg019c97",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《莉莉亚娜不可战胜的夏天》/ [墨]克里斯蒂娜·里韦拉·加尔萨；中文书名精确匹配，作者为 Cristina Rivera Garza 的通行中文译名"
+  },
+  "li-si-ben-wei-cheng-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/735321d0813abb5e3g012132",
+    "checkedAt": "2026-11-01",
+    "note": "人工核验：《里斯本围城记》/ [葡]若泽·萨拉马戈，书名精确匹配，作者为 José Saramago 的通行中文译名"
+  },
+  "liang-ge-pu-tong-nv-ren-de-shi-nian-tong-xin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/0dd32640811e820a5g014768",
+    "checkedAt": "2026-11-26",
+    "note": "人工核验：《两个普通女人的十年通信》／仙人球爱水、污士奇，与原书书名及作者一致"
+  },
+  "ling-hun-de-feng-jing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/42a328d0813abb726g016124",
+    "checkedAt": "2026-10-27",
+    "note": "人工核验：《灵魂的风景：赫尔佐格回忆录》/ [德]沃纳·赫尔佐格，书名主体、副题、作者及回忆录内容均精确匹配；排除《席勒灵魂的风景》等同名异书"
+  },
+  "lun-yi-shang-de-meng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8ff32ff0811e1bbf2g017fb4",
+    "checkedAt": "2026-11-04",
+    "note": "人工核验：《轮椅上的梦》/ 张海迪，书名和作者精确匹配；排除张海迪传记、研究书及同名无关结果"
+  },
+  "mei-hao-shi-dai-de-bei-hou": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/0b732e10813ab6ff0g010380",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《美好时代的背后》/ 凯瑟琳·布，书名与 Katherine Boo 的中文译名精确匹配；排除无关调查报道"
+  },
+  "mu-yu-zhi-wai-de-lv-xing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cd232850811e8c640g010577",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《母语之外的旅行》/ [日]多和田叶子，书名和作者均精确匹配；排除无关书目与合集"
+  },
+  "ni-wei-shen-me-bu-li-kai-wo-de-sheng-huo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f8232b40811e81edbg018d82",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《你为什么不离开我的生活？》/ [美]薇薇安·戈尔尼克；中文书名精确匹配，作者为 Vivian Gornick 的通行中文译名"
+  },
+  "qi-xiang-zhi-nian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9e9322c0813ab74b8g01060c",
+    "checkedAt": "2026-10-29",
+    "note": "人工核验：《奇想之年》/ [美]琼·狄迪恩，书名及 Joan Didion 的中文译名精确匹配；排除同名近似小说"
+  },
+  "qing-chun-shou-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/64e32ec0813abaccfg0159ba",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《青春手记》/ [法]西蒙娜·德·波伏瓦，书名主体及 Simone de Beauvoir 作者译名匹配；排除同名其他作者作品"
+  },
+  "qing-zhe-yang-dui-dai-hai-zi-de-da-nao": {
+    "status": "not_found",
+    "checkedAt": "2026-10-17",
+    "note": "人工核验：按《请这样对待孩子的大脑》、Understanding Your Child's Brain 及阿尔瓦罗·毕尔巴鄂搜索；唯一同名候选明确标注为“节选版”，不能作为完整原书链接，因此未找到可靠匹配"
+  },
+  "qiu-yuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cb732ce071e95cf3cb76260",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《秋园》/ 杨本芬，书名主体与作者精确匹配；排除三部曲合集、解读书及同名异书"
+  },
+  "rang-mei-xun-zhao-mei": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/57132e70813abaffdg01426f",
+    "checkedAt": "2026-10-26",
+    "note": "人工核验：《让美寻找美：凯迪克金奖绘本细读》/ 王帅乃，书名主体、副题、作者及凯迪克绘本主题均精确匹配"
+  },
+  "ru-he-yue-du-yi-ke-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/fbd32390811e81f3dg01988e",
+    "checkedAt": "2026-10-18",
+    "note": "人工核验：《如何阅读一棵树》/ [英]特里斯坦·古利，中文书名与 Tristan Gooley 作者译名均精确匹配"
+  },
+  "sha-si-yi-zhi-zhi-geng-niao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/57e324b05d047c57ebe463e",
+    "checkedAt": "2026-11-01",
+    "note": "人工核验：《杀死一只知更鸟（同名电影原著）》/ 哈珀·李，书名主体与 Harper Lee 中文译名精确匹配；选择原著版本，排除弗雷德·福德姆改编绘画版、解读书及两册套装"
+  },
+  "sheng-huo-de-zhe-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b09328e0813ab8d91g019676",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《生活的哲学》/ [美]李小龙，书名与作者精确匹配；排除同名近似哲学作品及套装"
+  },
+  "shi-chuan-de-qing-ting-yi-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9fb325b0811e8257bg016cd1",
+    "checkedAt": "2026-10-16",
+    "note": "人工核验：《失传的倾听艺术》/ [美]迈克尔·P.尼科尔斯、玛莎·B.斯特劳斯，书名与主要作者精确匹配；微信读书版本列出后续版本的共同作者"
+  },
+  "shu-de-mi-mi-sheng-ming": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/79c32b30811e3848eg014b87",
+    "checkedAt": "2026-10-17",
+    "note": "人工核验：《树的秘密生命》/ [德]彼得·渥雷本，中文书名与 Peter Wohlleben 作者译名均精确匹配"
+  },
+  "shu-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/923325b0813abc07bg017921",
+    "checkedAt": "2026-11-01",
+    "note": "人工核验：《鼠疫》/ [法]阿尔贝·加缪，书名与 Albert Camus 中文译名精确匹配；选择单本无副标题版本，排除法文版、英文版、合集及带导读营销副标题的版本"
+  },
+  "shu-zen-me-du-dou-you-qu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c96321f0811e81f97g0175b4",
+    "checkedAt": "2026-10-27",
+    "note": "人工核验：《书怎么读都有趣》/ [日]青山南，书名与作者精确匹配"
+  },
+  "the-beautiful-cure": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/bad32df0811e7ac6eg01442c",
+    "checkedAt": "2026-10-31",
+    "note": "人工扩展搜索：中文版《完美治愈——激发自身免疫力》/ [英]丹尼尔·戴维斯；作者及种痘、牛痘疫苗、自我/非我、自身免疫与癌症治疗等内容与 The Beautiful Cure 精确对应，排除同作者异书《免疫力的真相》"
+  },
+  "the-cancer-chronicles": {
+    "status": "not_found",
+    "checkedAt": "2026-10-14",
+    "note": "人工核验：按 The Cancer Chronicles、George Johnson、乔治·约翰逊与癌症编年史/癌症纪事等中文译名组合搜索，未找到书名与作者可靠匹配的微信读书版本；排除《癌症传》及其他癌症科普书"
+  },
+  "the-last-of-its-kind": {
+    "status": "not_found",
+    "checkedAt": "2026-10-17",
+    "note": "人工核验：按 The Last of Its Kind、Gísli Pálsson / Gisli Palsson、Great Auk、大海雀与“最后一只大海雀”等组合搜索，未找到书名与作者可靠匹配的微信读书版本"
+  },
+  "the-man-who-couldnt-stop": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8a132cc05dfaaa8a1d91252",
+    "checkedAt": "2026-10-14",
+    "note": "人工核验：简体中文版《停不下来的人：强迫症自救指南》/ 大卫•亚当，作者、二十余年强迫症经历以及科学、病例与治疗主题均与 The Man Who Couldn't Stop 精确对应"
+  },
+  "the-menopause-manifesto": {
+    "status": "not_found",
+    "checkedAt": "2026-10-31",
+    "note": "人工核验：按 The Menopause Manifesto、Jen Gunter、珍·冈特/珍妮弗·冈特与‘更年期宣言’扩展搜索，未找到可靠对应版本；《更年期，不是忍忍就好》作者为珍西·唐恩，属于另一部书，《身体的谎言》对应 The Vagina Bible，均已排除"
+  },
+  "the-nude": {
+    "status": "not_found",
+    "checkedAt": "2026-11-05",
+    "note": "人工核验：按 The Nude / Kenneth Clark 搜索仅命中异书 Lighting the Nude；继续按‘裸体 理想形式’和‘肯尼斯·克拉克 裸体’扩展搜索，只返回其他艺术史著作，未找到可靠对应版本"
+  },
+  "the-right-stuff": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e4d32420811e23318g01208a",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：The Right Stuff / Wolfe，英文书名精确匹配，作者姓氏与 Tom Wolfe 一致；排除无关太空题材书"
+  },
+  "the-unexpected-truth-about-animals": {
+    "status": "not_found",
+    "checkedAt": "2026-10-17",
+    "note": "人工核验：按 The Unexpected Truth About Animals、Lucy Cooke、露西·库克、“意想不到的动物真相”与动物认知偏差等组合搜索，未找到书名与作者可靠匹配的微信读书版本；排除同作者其他动物题材作品"
+  },
+  "tian-qi-de-mi-mi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/05d32760813ab81a7g01951b",
+    "checkedAt": "2026-10-26",
+    "note": "人工核验：《天气的秘密（天际线丛书）》/ 特里斯坦·古利，书名主体精确匹配，作者为 Tristan Gooley 的通行中文译名；排除气象科普同名近似书"
+  },
+  "tian-zhi-zi-li-shi-min": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/96132140811e7a32ag014d8e",
+    "checkedAt": "2026-11-06",
+    "note": "人工核验：《甲骨文丛书·天之子李世民：唐王朝的奠基者》/ [英]费子智，书名主体与作者精确匹配；排除汉学集刊及其他李世民题材书。"
+  },
+  "toms-river": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/84232530811e22d97g011947",
+    "checkedAt": "2026-10-16",
+    "note": "人工核验：Toms River / Dan Fagin，英文书名与作者均精确匹配；排除其他环境污染科普和企业责任作品"
+  },
+  "wo-bo-zhong-huang-jin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/62632ca0813abbfefg0156ef",
+    "checkedAt": "2026-11-05",
+    "note": "人工核验：《我播种黄金》/ 唐诺，书名与作者精确匹配；排除杂志及其他无关结果"
+  },
+  "wo-bu-neng-zai-niao-shou-shen-pang-zhi-shi-bei-shang": {
+    "status": "not_found",
+    "checkedAt": "2026-10-26",
+    "note": "人工核验：按完整书名与作者花蚀搜索，仅返回《读者（2025年第20期）》等无关候选，未找到书名与作者可靠匹配的微信读书版本"
+  },
+  "wo-men-sa": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/fb232f205d1a02fb2f5ae3b",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《我们仨》/ 杨绛，书名与作者精确匹配；排除霍阳同名异书、艾什诺兹作品与解读书"
+  },
+  "wo-yu-di-tan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/43f327705a48fc43feb9160",
+    "checkedAt": "2026-10-29",
+    "note": "人工核验：《我与地坛》/ 史铁生，书名与作者精确匹配；排除解读书、套装及《想念地坛》，未将链接标作特定印次"
+  },
+  "xi-te-le-de-mo-ri": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/39332770811e7c9c2g0194b5",
+    "checkedAt": "2026-11-26",
+    "note": "人工核验：《希特勒的末日》／H.R.特雷弗-罗珀，同一作品的中文译本"
+  },
+  "xiang-shui-yi-yang-ba-peng-you": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/65a321f0813ab75adg01407b",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《像水一样吧，朋友：我从父亲李小龙身上获得的智慧、哲思和勇气》/ 李香凝，与版权页完整题名和作者匹配"
+  },
+  "xiao-jing-fen-cha-de-hua-yuan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c3b32c805e41e6c3b9eb04f",
+    "checkedAt": "2026-11-01",
+    "note": "人工核验：《小径分岔的花园》/ [阿根廷]豪尔赫·路易斯·博尔赫斯，书名与 Jorge Luis Borges 中文译名精确匹配；选择单本，排除含《杜撰集》的合集及轻经典版本"
+  },
+  "xiao-shuo-sun-mao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d2a32c80813aba9d6g01616d",
+    "checkedAt": "2026-10-27",
+    "note": "人工核验：《小说榫卯》/ 张秋子，书名与作者精确匹配；排除访谈文章及期刊候选"
+  },
+  "xun-dao-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b2b32650813abb5c3g018f2f",
+    "checkedAt": "2026-11-05",
+    "note": "人工核验：《殉道学：塔可夫斯基日记1970—1986》/ [俄]安德烈·塔可夫斯基，书名主体、日记范围与作者精确匹配；排除伽利略传记等异书"
+  },
+  "yao-yuan-de-xiang-ri-kui-di": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/71932380717ea7b7719501e",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《遥远的向日葵地》/ 李娟，书名主体与作者精确匹配；排除解读书和同作者异书"
+  },
+  "ye-xin-shi-dai": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2fa320b0811e1a521g011c60",
+    "checkedAt": "2026-10-29",
+    "note": "人工核验：《野心时代》/ [美]欧逸文，书名与 Evan Osnos 的中文译名精确匹配；排除主题相近异书"
+  },
+  "yi-teng-run-er-de-man-hua-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a17323a0813aba167g010050",
+    "checkedAt": "2026-10-26",
+    "note": "人工核验：《伊藤润二的漫画术：恐怖诞生的地方》/ [日]伊藤润二，书名主体、副题、作者与本次原书精确匹配"
+  },
+  "zhe-xie-ren-na-xie-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/663329e05d0fd9663d681b8",
+    "checkedAt": "2026-10-30",
+    "note": "人工核验：《这些人，那些事》/ 吴念真，书名及作者均精确匹配；排除近似题名异书"
+  },
+  "zhi-zuo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/17732530813aba2fag017960",
+    "checkedAt": "2026-10-26",
+    "note": "人工核验：《制作：人类学、考古学、艺术学和建筑学》/ [英]蒂姆·英戈尔德，书名、完整副题与 Tim Ingold 作者均匹配；排除游戏、服装及视频制作类同名书"
+  },
+  "zuo-jia-men-de-zuo-jia": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d6032c20811e1e350g01027d",
+    "checkedAt": "2026-11-26",
+    "note": "人工核验：《作家们的作家》／豪尔赫·路易斯·博尔赫斯，排除阎连科同名选集"
   }
 }

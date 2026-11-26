@@ -28,7 +28,11 @@ test('topics declare usable entry points, reading choices and valid related topi
     assert.equal(t.parent, undefined, 'reading access must not require a parent topic');
     assert.ok(Array.isArray(t.books) && t.books.some(b => b.reading === 'start'), `${file}: missing start`);
     assert.ok(content.trim().length > 300, `${file}: insufficient editorial content`);
-    assert.ok(content.trimStart().startsWith(`# ${t.title}\n`), `${file}: title mismatch`);
+    const trimmedContent = content.trimStart();
+    assert.ok(
+      trimmedContent.startsWith(`# ${t.title}\n`) || trimmedContent.startsWith(`# ${t.title}\r\n`),
+      `${file}: title mismatch`,
+    );
     assert.equal(new Set(t.related).size, t.related.length);
     for (const slug of t.related) { assert.notEqual(slug, t.slug); assert.ok(bySlug.has(slug), `${file}: missing related ${slug}`); }
     const identities = new Set();
