@@ -6,12 +6,13 @@ import { BookMeta } from "@/lib/books";
 import { SearchIcon, ShuffleIcon } from "@/components/Icons";
 import { trackHomeModuleClick, useHomeModuleImpression } from "@/components/HomeModuleAnalytics";
 
-interface SearchBarProps {
+export interface RandomBookButtonProps {
   books: Array<Pick<BookMeta, "slug">>;
   onRandomBook?: () => void;
+  className?: string;
 }
 
-export default function SearchBar({ books, onRandomBook }: SearchBarProps) {
+export function RandomBookButton({ books, onRandomBook, className = "" }: RandomBookButtonProps) {
   const router = useRouter();
   const randomButtonRef = useHomeModuleImpression<HTMLButtonElement>('random');
 
@@ -28,6 +29,27 @@ export default function SearchBar({ books, onRandomBook }: SearchBarProps) {
   };
 
   return (
+    <button
+      ref={randomButtonRef}
+      onClick={handleRandomBook}
+      data-home-analytics-direct="true"
+      data-home-module="random"
+      className={`flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-lg border border-[rgba(79,58,35,0.16)] bg-(--color-surface) px-3.5 text-sm font-semibold text-stone-800 transition-colors hover:border-brand/40 hover:bg-(--color-surface-muted) hover:text-brand ${className}`.trim()}
+      title="随机一本书"
+    >
+      <ShuffleIcon className="w-5 h-5" />
+      <span>随机一本</span>
+    </button>
+  );
+}
+
+interface SearchBarProps {
+  books: Array<Pick<BookMeta, "slug">>;
+  onRandomBook?: () => void;
+}
+
+export default function SearchBar({ books, onRandomBook }: SearchBarProps) {
+  return (
     <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2">
       <Link
         href="/search"
@@ -42,17 +64,7 @@ export default function SearchBar({ books, onRandomBook }: SearchBarProps) {
         </span>
       </Link>
 
-      <button
-        ref={randomButtonRef}
-        onClick={handleRandomBook}
-        data-home-analytics-direct="true"
-        data-home-module="random"
-        className="flex min-h-11 items-center justify-center gap-1.5 rounded-lg border border-[rgba(79,58,35,0.16)] bg-(--color-surface) px-3.5 text-sm font-semibold text-stone-800 transition-colors hover:border-brand/40 hover:bg-(--color-surface-muted) hover:text-brand"
-        title="随机一本书"
-      >
-        <ShuffleIcon className="w-5 h-5" />
-        <span>随机一本</span>
-      </button>
+      <RandomBookButton books={books} onRandomBook={onRandomBook} />
     </div>
   );
 }

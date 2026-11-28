@@ -103,16 +103,16 @@ export default function HomePage() {
       />
       <div className="page-content-6xl">
         <HomeModuleAnalytics module="intro">
-          <HomeIntro />
+          <HomeIntro randomBooks={randomBooks} />
         </HomeModuleAnalytics>
 
         <HomeModuleAnalytics module="continue">
           <ContinueReading />
         </HomeModuleAnalytics>
 
-        {/* Search Bar */}
-        <HomeModuleAnalytics module="search">
-          <div className="mb-8 md:mb-10">
+        {/* Search Bar (mobile only; desktop uses Header global search) */}
+        <HomeModuleAnalytics module="search" className="md:hidden">
+          <div className="mb-8">
             <SearchBar books={randomBooks} />
           </div>
         </HomeModuleAnalytics>

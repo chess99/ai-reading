@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { navigationCurrent } from '@/lib/navigation-section';
 import { usePathname, useRouter } from 'next/navigation';
 import { getStoredPreviousPath } from '@/lib/navigation-history';
-import { HomeIcon, LibraryIcon, MenuIcon, SearchIcon, SettingsIcon, TopicIcon } from '@/components/Icons';
+import { SearchIcon, SettingsIcon, SidebarIcon } from '@/components/Icons';
 import ShareButton, { ShareConfig } from '@/components/ShareButton';
 import { BRAND_NAME } from '@/lib/brand';
 
@@ -20,15 +20,17 @@ interface HeaderProps {
   progressRef?: RefObject<HTMLDivElement | null>;
 }
 
+const desktopNav = [
+  { href: '/', label: '首页' },
+  { href: '/topics', label: '主题' },
+  { href: '/library', label: '书库' },
+] as const;
+
 export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuClick, onSettingsClick, sidebarExpanded, sidebarControls, progressRef }: HeaderProps) {
   const router = useRouter();
   const pathname = usePathname();
-  const desktopNav = [
-    { href: '/', label: '首页', icon: HomeIcon },
-    { href: '/topics', label: '主题', icon: TopicIcon },
-    { href: '/library', label: '书库', icon: LibraryIcon },
-    { href: '/search', label: '搜索', icon: SearchIcon },
-  ] as const;
+  const searchCurrent = navigationCurrent(pathname, '/search');
+  const aboutCurrent = navigationCurrent(pathname, '/about');
 
   const handleBack = () => {
     if (typeof window !== 'undefined' && getStoredPreviousPath(window.sessionStorage)) {
@@ -41,74 +43,42 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuCl
   return (
     <header className={`app-header sticky top-0 z-50 bg-(--color-surface) border-b border-stone-200/80 shadow-[0_1px_0_rgba(79,58,35,0.08)] ${mode === 'home' ? 'hidden md:block' : 'block'}`}>
       <div className="mx-auto w-full px-4 md:px-6">
-        <div className="flex items-center justify-between h-14 md:h-16">
-
-          {/* ── Left slot ──────────────────────────────────── */}
-
-          {/* Desktop: hamburger always (for sidebar) */}
-          <div className="hidden md:flex items-center gap-3 min-w-0">
+        {/* Desktop header */}
+        <div className="hidden md:flex items-center justify-between gap-4 h-16">
+          <div className="flex items-center gap-2 lg:gap-3 min-w-0">
             <button
               onClick={onMenuClick}
-              className="touch-icon -ml-2 hover:bg-stone-100 text-stone-700 active:scale-95"
-              aria-label={sidebarExpanded ? '收起书库' : '打开书库'}
+              className={`touch-icon inline-flex -ml-2 transition-colors active:scale-95 ${
+                sidebarExpanded
+                  ? 'bg-brand/12 text-brand'
+                  : 'text-stone-600 hover:bg-stone-100 hover:text-stone-950'
+              }`}
+              aria-label={sidebarExpanded ? '收起书库索引' : '打开书库索引'}
               aria-expanded={sidebarExpanded}
               aria-controls={sidebarControls}
-              title={sidebarExpanded ? '收起书库' : '打开书库'}
+              title={sidebarExpanded ? '收起书库索引' : '打开书库索引'}
             >
-              <MenuIcon className="w-5 h-5" />
+              <SidebarIcon className="w-5 h-5" />
             </button>
-            <Link href="/" className="inline-flex min-h-11 items-center whitespace-nowrap text-xl lg:text-2xl font-black hover:opacity-80 transition-opacity heading-gradient">
+            <Link
+              href="/"
+              className="inline-flex min-h-11 items-center whitespace-nowrap text-lg lg:text-xl font-black hover:opacity-80 transition-opacity heading-gradient"
+            >
               {BRAND_NAME}
             </Link>
-          </div>
-
-          {/* Mobile home mode: no left element (logo is centered) */}
-
-          {/* Mobile book mode: ← 返回 */}
-          {mode === 'book' && (
-            <button
-              onClick={handleBack}
-              className="md:hidden flex min-h-11 items-center gap-1 text-stone-800 font-semibold text-sm -ml-1 px-1 min-w-[56px] active:scale-95"
-              aria-label="返回"
-            >
-              <svg className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-              </svg>
-              <span>返回</span>
-            </button>
-          )}
-
-          {/* Mobile home mode: spacer to keep logo centered */}
-          {mode === 'home' && (
-            <div className="md:hidden w-[56px]" />
-          )}
-
-          {/* ── Center: Mobile title / desktop page nav ───── */}
-          <div className="flex flex-1 items-center justify-center min-w-0 px-2">
-            {mode === 'book' ? (
-              <span className="md:hidden flex-1 text-center text-sm font-semibold text-stone-950 truncate px-2">
-                {bookTitle}
-              </span>
-            ) : (
-              <Link href="/" className="md:hidden text-xl md:text-2xl font-black hover:opacity-80 transition-opacity heading-gradient">
-                {BRAND_NAME}
-              </Link>
-            )}
-
-            <nav className="hidden md:flex items-center gap-1 rounded-lg border border-stone-200/80 bg-[#fffdf8]/70 p-1">
+            <span aria-hidden="true" className="mx-1 h-4 w-px shrink-0 bg-stone-200 lg:mx-1.5" />
+            <nav aria-label="主导航" className="flex items-center gap-1">
               {desktopNav.map(item => {
-                const Icon = item.icon;
                 const active = navigationCurrent(pathname, item.href);
                 return (
                   <Link
                     key={item.href}
                     href={item.href}
                     aria-current={active}
-                    className={`flex h-11 items-center gap-2 rounded-md px-3 text-sm font-semibold transition-colors ${
-                      active ? 'bg-brand/10 text-brand' : 'text-stone-600 hover:bg-stone-100 hover:text-stone-950'
+                    className={`flex h-10 items-center rounded-lg px-3.5 text-sm font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 ${
+                      active ? 'bg-brand/10 text-brand' : 'text-stone-600 hover:bg-stone-100/80 hover:text-stone-950'
                     }`}
                   >
-                    <Icon className="w-4 h-4" />
                     {item.label}
                   </Link>
                 );
@@ -116,25 +86,98 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuCl
             </nav>
           </div>
 
-          {/* ── Right slot ─────────────────────────────────── */}
-          <div className="flex items-center gap-1 md:gap-3 min-w-[56px] justify-end">
-
-            {/* Share: mobile detail mode only */}
-            {mode === 'book' && shareConfig && (
-              <ShareButton shareConfig={shareConfig} className="touch-icon md:hidden hover:bg-stone-100 group active:scale-95" />
-            )}
-
-            {/* Settings: desktop always + mobile home mode */}
+          <div className="flex items-center gap-1.5 lg:gap-2 shrink-0">
+            <Link
+              href="/search"
+              aria-current={searchCurrent}
+              aria-label="搜索书名、作者或正文"
+              className={`inline-flex h-10 items-center gap-2 rounded-lg border px-3 text-sm transition-colors lg:w-52 xl:w-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 ${
+                searchCurrent
+                  ? 'border-brand/40 bg-brand/10 text-brand font-semibold'
+                  : 'border-[rgba(79,58,35,0.14)] bg-(--color-field) text-stone-500 hover:border-brand/35 hover:bg-[#efe8dc] hover:text-stone-700'
+              }`}
+            >
+              <SearchIcon className="h-4 w-4 shrink-0" />
+              <span className="truncate lg:hidden">搜索</span>
+              <span className="hidden flex-1 truncate text-left lg:inline">搜索书名或正文</span>
+              <kbd
+                aria-hidden="true"
+                className={`hidden lg:inline-flex items-center rounded border px-1.5 py-0.5 font-mono text-[11px] leading-none ${
+                  searchCurrent
+                    ? 'border-brand/30 bg-[#fffdf8]/75 text-brand'
+                    : 'border-[rgba(79,58,35,0.14)] bg-(--color-surface) text-stone-400'
+                }`}
+              >
+                /
+              </kbd>
+            </Link>
+            <Link
+              href="/about"
+              prefetch={false}
+              aria-current={aboutCurrent}
+              className={`inline-flex h-10 items-center rounded-lg px-3 text-sm whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 ${
+                aboutCurrent
+                  ? 'bg-brand/10 text-brand font-semibold'
+                  : 'font-medium text-stone-600 hover:bg-stone-100/80 hover:text-stone-950'
+              }`}
+            >
+              关于
+            </Link>
             <button
               onClick={onSettingsClick}
-              className={`${mode === 'book' ? 'hidden md:inline-flex' : ''} touch-icon hover:bg-stone-100 group active:scale-95`}
+              className="touch-icon inline-flex hover:bg-stone-100 group active:scale-95"
               aria-label="设置"
               title="设置"
             >
               <SettingsIcon className="w-5 h-5 text-stone-700 group-hover:text-brand transition-colors" />
             </button>
           </div>
+        </div>
 
+        {/* Mobile header (hidden on home/topics/library/settings via outer class) */}
+        <div className="flex md:hidden items-center justify-between h-14">
+          {mode === 'book' ? (
+            <button
+              onClick={handleBack}
+              className="flex min-h-11 items-center gap-1 text-stone-800 font-semibold text-sm -ml-1 px-1 min-w-[56px] active:scale-95"
+              aria-label="返回"
+            >
+              <svg className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+              </svg>
+              <span>返回</span>
+            </button>
+          ) : (
+            <div className="w-[56px]" />
+          )}
+
+          <div className="flex flex-1 items-center justify-center min-w-0 px-2">
+            {mode === 'book' ? (
+              <span className="flex-1 text-center text-sm font-semibold text-stone-950 truncate px-2">
+                {bookTitle}
+              </span>
+            ) : (
+              <Link href="/" className="text-xl font-black hover:opacity-80 transition-opacity heading-gradient">
+                {BRAND_NAME}
+              </Link>
+            )}
+          </div>
+
+          <div className="flex items-center gap-1 min-w-[56px] justify-end">
+            {mode === 'book' && shareConfig && (
+              <ShareButton shareConfig={shareConfig} className="touch-icon inline-flex hover:bg-stone-100 group active:scale-95" />
+            )}
+            {mode === 'home' && (
+              <button
+                onClick={onSettingsClick}
+                className="touch-icon inline-flex hover:bg-stone-100 group active:scale-95"
+                aria-label="设置"
+                title="设置"
+              >
+                <SettingsIcon className="w-5 h-5 text-stone-700 group-hover:text-brand transition-colors" />
+              </button>
+            )}
+          </div>
         </div>
       </div>
       {mode === 'book' && (

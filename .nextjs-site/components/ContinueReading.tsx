@@ -42,7 +42,7 @@ export default function ContinueReading() {
   }
 
   return (
-    <div className="mb-4 md:mb-6">
+    <div className="mb-4 md:mb-8">
       <div className="overflow-hidden rounded-xl border border-[#e4dccf] bg-[#f5efe4]">
 
         {/* 主行 */}

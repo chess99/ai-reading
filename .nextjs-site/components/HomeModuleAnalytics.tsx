@@ -7,6 +7,7 @@ import { getReadingHistory } from '@/lib/reading-state';
 
 interface HomeModuleAnalyticsProps {
   module: HomeModule;
+  className?: string;
   children: ReactNode;
 }
 
@@ -74,7 +75,7 @@ export function trackHomeModuleClick(
   });
 }
 
-export default function HomeModuleAnalytics({ module, children }: HomeModuleAnalyticsProps) {
+export default function HomeModuleAnalytics({ module, className, children }: HomeModuleAnalyticsProps) {
   const containerRef = useHomeModuleImpression<HTMLDivElement>(module);
 
   const handleClickCapture = (event: MouseEvent<HTMLDivElement>) => {
@@ -96,7 +97,7 @@ export default function HomeModuleAnalytics({ module, children }: HomeModuleAnal
   };
 
   return (
-    <div ref={containerRef} onClickCapture={handleClickCapture}>
+    <div ref={containerRef} className={className} onClickCapture={handleClickCapture}>
       {children}
     </div>
   );
