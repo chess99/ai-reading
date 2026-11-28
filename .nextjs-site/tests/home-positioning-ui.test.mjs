@@ -6,6 +6,7 @@ const homeSource = readFileSync(new URL('../app/page.tsx', import.meta.url), 'ut
 const layoutSource = readFileSync(new URL('../app/layout.tsx', import.meta.url), 'utf8');
 const librarySource = readFileSync(new URL('../app/library/page.tsx', import.meta.url), 'utf8');
 const introSource = readFileSync(new URL('../components/HomeIntro.tsx', import.meta.url), 'utf8');
+const headerSource = readFileSync(new URL('../components/Header.tsx', import.meta.url), 'utf8');
 const brandSource = readFileSync(new URL('../lib/brand.ts', import.meta.url), 'utf8');
 const verificationSource = readFileSync(
   new URL('../public/baidu_verify_codeva-szqh50c7hX.html', import.meta.url),
@@ -14,7 +15,7 @@ const verificationSource = readFileSync(
 
 test('home prioritizes return tasks and recent content without duplicating discovery sections', () => {
   const continueIndex = homeSource.indexOf('<ContinueReading />');
-  const introIndex = homeSource.indexOf('<HomeIntro />');
+  const introIndex = homeSource.indexOf('<HomeIntro');
   const searchIndex = homeSource.indexOf('<SearchBar');
   const newBooksIndex = homeSource.indexOf('<NewBooks');
 
@@ -25,11 +26,27 @@ test('home prioritizes return tasks and recent content without duplicating disco
   assert.doesNotMatch(homeSource, /按分类浏览全部书籍/, 'The home page should not duplicate the library entry.');
 });
 
-test('home masthead identifies the library and its reading formats', () => {
-  assert.match(introSource, /<PageHeading title="晨笙阅读"/);
+test('home masthead identifies the reading formats without duplicating desktop header links', () => {
+  assert.match(introSource, /BRAND_NAME/);
   assert.match(introSource, /书籍解读与主题阅读/);
-  assert.match(introSource, /data-home-module="topics"/);
-  assert.match(introSource, /data-home-module="library"/);
+  assert.match(introSource, /用于选书、复盘与主题学习/);
+  assert.doesNotMatch(introSource, /浏览主题阅读/);
+  assert.doesNotMatch(introSource, /进入书库/);
+  assert.match(homeSource, /<HomeModuleAnalytics module="search" className="md:hidden">/);
+});
+
+test('desktop header separates content navigation from global utility actions', () => {
+  const desktopNavMatch = headerSource.match(/const desktopNav = \[([\s\S]*?)\] as const;/);
+  assert.ok(desktopNavMatch, 'Desktop header should define desktopNav.');
+  assert.match(desktopNavMatch[1], /href:\s*'\/'/);
+  assert.match(desktopNavMatch[1], /href:\s*'\/topics'/);
+  assert.match(desktopNavMatch[1], /href:\s*'\/library'/);
+  assert.doesNotMatch(desktopNavMatch[1], /href:\s*'\/search'/);
+
+  assert.match(headerSource, /href="\/search"/);
+  assert.match(headerSource, /href="\/about"/);
+  assert.match(headerSource, /SidebarIcon/);
+  assert.doesNotMatch(headerSource, /MenuIcon/);
 });
 
 test('public positioning describes reader value before the production method', () => {

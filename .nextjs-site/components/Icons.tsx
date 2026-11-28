@@ -88,10 +88,11 @@ export function ShuffleIcon({ className = 'w-5 h-5' }: IconProps) {
   );
 }
 
-export function MenuIcon({ className = 'w-5 h-5' }: IconProps) {
+export function SidebarIcon({ className = 'w-5 h-5' }: IconProps) {
   return (
     <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.9} d="M4 7h16M4 12h16M4 17h16" />
+      <rect x="3.5" y="4.5" width="17" height="15" rx="2.5" strokeWidth={1.8} />
+      <path strokeLinecap="round" strokeWidth={1.8} d="M9.5 4.5v15" />
     </svg>
   );
 }

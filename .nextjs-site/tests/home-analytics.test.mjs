@@ -28,7 +28,7 @@ test('home wraps every decision module in analytics boundaries', () => {
   for (const module of ['continue', 'intro', 'search', 'latest']) {
     assert.match(homeSource, new RegExp(`module="${module}"`));
   }
-  assert.match(homeSource, /<HomeIntro \/>/);
+  assert.match(homeSource, /<HomeIntro\b/);
 });
 
 test('random navigation records the selected book directly', () => {
