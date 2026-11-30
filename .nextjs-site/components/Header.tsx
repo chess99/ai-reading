@@ -33,6 +33,8 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
   const pathname = usePathname();
   const searchCurrent = navigationCurrent(pathname, '/search');
   const aboutCurrent = navigationCurrent(pathname, '/about');
+  // 两侧预留相同宽度；分享和目录并排时需容纳两个 44px 点击区及其间距。
+  const mobileSideWidth = shareConfig && onTocClick ? '[--header-side:5.625rem]' : '[--header-side:3.5rem]';
 
   const handleBack = () => {
     if (typeof window !== 'undefined' && getStoredPreviousPath(window.sessionStorage)) {
@@ -137,11 +139,11 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
         </div>
 
         {/* Mobile header (hidden on home/topics/library/settings via outer class) */}
-        <div className="flex md:hidden items-center justify-between h-14">
+        <div className={`grid h-14 grid-cols-[var(--header-side)_minmax(0,1fr)_var(--header-side)] items-center md:hidden ${mobileSideWidth}`}>
           {mode === 'book' ? (
             <button
               onClick={handleBack}
-              className="flex min-h-11 items-center gap-1 text-stone-800 font-semibold text-sm -ml-1 px-1 min-w-[56px] active:scale-95"
+              className="flex min-h-11 justify-self-start items-center gap-1 text-stone-800 font-semibold text-sm -ml-1 px-1 min-w-[56px] active:scale-95"
               aria-label="返回"
             >
               <svg className="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -153,9 +155,9 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
             <div className="w-[56px]" />
           )}
 
-          <div className="flex flex-1 items-center justify-center min-w-0 px-2">
+          <div className="min-w-0 px-2 text-center">
             {mode === 'book' ? (
-              <span className="flex-1 text-center text-sm font-semibold text-stone-950 truncate px-2">
+              <span className="block truncate text-sm font-semibold text-stone-950">
                 {bookTitle}
               </span>
             ) : (
@@ -165,7 +167,7 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
             )}
           </div>
 
-          <div className="flex items-center gap-0.5 min-w-[56px] justify-end">
+          <div className="flex items-center gap-0.5 justify-self-end">
             {mode === 'book' && shareConfig && (
               <ShareButton shareConfig={shareConfig} className="touch-icon inline-flex hover:bg-stone-100 group active:scale-95" />
             )}
