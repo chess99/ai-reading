@@ -1,5 +1,6 @@
 'use client';
 
+import { trackShelfStep } from '@/lib/analytics';
 import FulltextSearchLink from '@/components/FulltextSearchLink';
 
 import { useState, useMemo, useEffect, useRef } from 'react';
@@ -14,6 +15,7 @@ interface BookTreeProps {
   onBookClick?: () => void;
   showFilterInput?: boolean;
   selectedShelf?: string;
+  scope?: 'library' | 'sidebar';
 }
 
 const emptyBooks: BookMeta[] = [];
@@ -43,9 +45,10 @@ function findCategoryPathsInTree(
   return null;
 }
 
-export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick, showFilterInput = false, selectedShelf }: BookTreeProps) {
+export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick, showFilterInput = false, selectedShelf, scope = 'library' }: BookTreeProps) {
   const pathname = usePathname();
   const [expandedCategories, setExpandedCategories] = useState<Set<string>>(() => new Set(rememberedExpandedCategories));
+  const [composing, setComposing] = useState(false);
   const [filterKeyword, setFilterKeyword] = useState(() => rememberedFilterKeyword);
   const listRef = useRef<HTMLDivElement>(null);
   const metadataBySlug = useMemo(() => new Map(allBooks.map(book => [book.slug, book])), [allBooks]);
@@ -230,7 +233,10 @@ export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick,
         key={node.path}
         href={node.path}
         prefetch={false}
-        onClick={onBookClick}
+        onClick={() => {
+          if (scope === 'library') trackShelfStep('shelf_book_open', node.path.split('/')[2]);
+          onBookClick?.();
+        }}
         className={`sidebar-link ${isActive ? 'sidebar-link-active' : ''}`}
         style={{ paddingLeft: `${8 + indent + 16}px` }}
       >
@@ -249,6 +255,7 @@ export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick,
           <div className="relative">
             <input
               type="text"
+              onCompositionStart={() => setComposing(true)} onCompositionEnd={() => setComposing(false)}
               value={filterKeyword}
               onChange={e => setFilterKeyword(e.target.value)}
               aria-label="筛选书库"
@@ -276,7 +283,8 @@ export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick,
           ? filteredTree.map(node => renderNode(node, ''))
           : <p className="text-sm text-stone-400 text-center py-8">没有匹配的书籍</p>
         }
-        <FulltextSearchLink keyword={filterKeyword} onClick={onBookClick} />
+        <FulltextSearchLink keyword={filterKeyword} onClick={onBookClick} scope={scope} composing={composing}
+          count={filteredTree.reduce((total, node) => total + (bookCounts.get(node.path) ?? 0), 0)} />
       </div>
     </div>
   );

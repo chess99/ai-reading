@@ -6,6 +6,7 @@ import { useMemo, useState } from 'react';
 import PageHeading from '@/components/PageHeading';
 import BookTree from '@/components/BookTree';
 import FulltextSearchLink from '@/components/FulltextSearchLink';
+import { trackShelfStep } from '@/lib/analytics';
 import { SearchIcon } from '@/components/Icons';
 import { useMediaQuery } from '@/hooks/use-media-query';
 import type { BookTreeNode } from '@/lib/books';
@@ -23,6 +24,7 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
   const requested = params.get('category') ?? '';
   const selected = shelves.has(requested) ? requested : '';
   const current = selected || bookTree[0]?.path || '';
+  const [composing, setComposing] = useState(false);
   const [keyword, setKeyword] = useState('');
   const query = keyword.trim().toLowerCase();
   const visible = query ? books.filter(book => book.name.toLowerCase().includes(query)) : shelves.get(current) ?? [];
@@ -65,6 +67,7 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
               <label className="relative block">
                 <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-stone-500" />
                 <input type="search" aria-label="筛选书库" placeholder="在全库搜索书名或作者" className="input-brand"
+                  onCompositionStart={() => setComposing(true)} onCompositionEnd={() => setComposing(false)}
                   value={keyword} onChange={event => setKeyword(event.target.value)} />
               </label>
               <h2 className="mb-2 mt-5 flex items-baseline gap-2 font-bold text-stone-900">
@@ -75,14 +78,17 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
                 {visible.map(book => {
                   const [author, ...title] = book.name.split(' - ');
                   return <li key={book.path}>
-                    <Link href={book.path} prefetch={false} className="flex min-h-12 items-baseline justify-between gap-5 py-3 text-stone-900 hover:text-brand">
+                    <Link href={book.path} prefetch={false}
+                      onClick={() => trackShelfStep('shelf_book_open', book.path.split('/')[2])}
+                      className="flex min-h-12 items-baseline justify-between gap-5 py-3 text-stone-900 hover:text-brand">
                       <span className="min-w-0 break-words font-semibold">{title.join(' - ') || book.name}</span>
                       <span className="max-w-2/5 text-right text-sm text-stone-500">{author}</span>
                     </Link>
                   </li>;
                 })}
               </ul>
-              <FulltextSearchLink keyword={keyword} />
+              <FulltextSearchLink keyword={keyword} scope="library" composing={composing}
+                count={visible.length} />
             </section>
           </div>
         ) : (

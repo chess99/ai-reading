@@ -1,9 +1,10 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import TableOfContents from '@/components/TableOfContents';
 import BookLayout from '@/components/BookLayout';
+import { trackShelfStep } from '@/lib/analytics';
 import ShareButton from '@/components/ShareButton';
 import { shelfHref } from '@/lib/library-shelves';
 import SearchHighlights from '@/components/SearchHighlights';
@@ -25,6 +26,19 @@ interface BookPageClientProps {
 
 export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, categoryPath, shelfCount, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
   const [localTocOpen, setLocalTocOpen] = useState(false);
+  const shelfLinkRef = useRef<HTMLAnchorElement>(null);
+  useEffect(() => {
+    const link = shelfLinkRef.current;
+    if (!link || !('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.intersectionRatio >= 0.5)) {
+        trackShelfStep('book_shelf_impression', bookSlug, relatedTopicCount > 0);
+        observer.disconnect();
+      }
+    }, { threshold: 0.5 });
+    observer.observe(link);
+    return () => observer.disconnect();
+  }, [bookSlug, relatedTopicCount]);
   const tocContext = useBookToc();
   const isTocOpen = tocContext ? tocContext.isTocOpen : localTocOpen;
   const setIsTocOpen = tocContext ? tocContext.setIsTocOpen : setLocalTocOpen;
@@ -105,7 +119,8 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                 ))}
               </div>
             )}
-            <Link data-pagefind-ignore href={shelfHref(categoryPath.join('/'))}
+            <Link ref={shelfLinkRef} data-pagefind-ignore href={shelfHref(categoryPath.join('/'))}
+              onClick={() => trackShelfStep('book_shelf_open', bookSlug, relatedTopicCount > 0)}
               className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-brand hover:underline">
               浏览「{categoryPath[categoryPath.length - 1]}」书架的全部 {shelfCount} 本书 →
             </Link>

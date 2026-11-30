@@ -1,5 +1,7 @@
 'use client';
 
+import { useSearchMeasurement } from '@/hooks/use-search-measurement';
+import { trackSearchStep } from '@/lib/analytics';
 import PageHeading from '@/components/PageHeading';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -105,6 +107,13 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
   const { isSearching, isIndexReady, errorMessage } = fulltext;
   const isCurrentResult = fulltext.query === trimmedKeyword;
 
+  const bodyScope = inlineFulltext ? 'inline_fulltext' : 'fulltext';
+  useSearchMeasurement(trimmedKeyword, 'books',
+    activeTab === 'books' && !isComposing ? matchedBooks.length : undefined);
+  const bodySettled = showFulltext && !isComposing && isCurrentResult && !isSearching;
+  useSearchMeasurement(trimmedKeyword, bodyScope,
+    bodySettled ? (errorMessage ? null : fulltext.total) : undefined);
+
   return (
     <div className="page-container">
       <div className="page-content-4xl">
@@ -170,7 +179,9 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                 <p className="text-sm text-stone-500 mb-4">找到 {matchedBooks.length} 个结果</p>
                 <div className="space-y-3">
                   {bookResults.map(book => (
-                    <Link key={book.slug} href={`/books/${book.slug}`} prefetch={false} className="surface-card surface-card-hover block p-4">
+                    <Link key={book.slug} href={`/books/${book.slug}`} prefetch={false}
+                      onClick={() => trackSearchStep('search_result_open', 'books', matchedBooks.length)}
+                      className="surface-card surface-card-hover block p-4">
                       <div className="flex items-start gap-3">
                         <span className="icon-tile w-10 h-10 flex-shrink-0">
                           <BookIcon className="w-5 h-5" />
@@ -239,7 +250,9 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                         {!entry.phraseMatch && fulltext.phraseCount > 0 && (index === 0 || fulltext.entries[index - 1].phraseMatch) && (
                           <p className="mb-4 text-sm text-stone-500">其他相关结果</p>
                         )}
-                        {result ? <Link href={result.url} prefetch={false} className="surface-card surface-card-hover block p-6">
+                        {result ? <Link href={result.url} prefetch={false}
+                          onClick={() => trackSearchStep('search_result_open', bodyScope, fulltext.total)}
+                          className="surface-card surface-card-hover block p-6">
                           <div className="flex items-start gap-4">
                             <span className="icon-tile w-10 h-10 flex-shrink-0">
                               <BookIcon className="w-5 h-5" />

@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { devDependencies } from '@/package.json';
-import { ReadingEvents } from '@/lib/analytics';
 import { FULLTEXT_PAGE_SIZE, loadFulltextBatch, searchFulltext } from '@/lib/fulltext-search.mjs';
 import type { FulltextEntry, PagefindModule, PagefindResult } from '@/lib/fulltext-search.mjs';
 
@@ -185,7 +184,6 @@ export function useFulltextSearch(query: string, enabled: boolean) {
         } else {
           await loadMore();
         }
-        if (!controller.signal.aborted && results.length) ReadingEvents.trackSearch(query);
       } catch (error) {
         if (controller.signal.aborted) return;
         console.warn('Fulltext search failed', error);

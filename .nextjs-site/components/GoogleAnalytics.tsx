@@ -24,8 +24,9 @@ export default function GoogleAnalytics() {
     }
 
     window.dataLayer = window.dataLayer || [];
-    window.gtag = (...args: unknown[]) => {
-      window.dataLayer?.push(args);
+    // gtag.js 以 arguments 对象识别命令队列，包括脚本加载前的事件。
+    window.gtag = function () {
+      window.dataLayer?.push(arguments);
     };
     window.gtag('js', new Date());
     window.gtag('config', config.measurementId, {

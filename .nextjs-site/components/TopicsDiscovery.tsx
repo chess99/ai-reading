@@ -12,6 +12,7 @@ let rememberedKeyword = '';
 let rememberedDomain = '全部';
 
 export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
+  const [composing, setComposing] = useState(false);
   const [keyword, setKeyword] = useState(() => rememberedKeyword);
   const [selectedDomain, setSelectedDomain] = useState(() => rememberedDomain);
 
@@ -32,7 +33,8 @@ export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
         <label className="relative min-w-0 flex-1">
           <span className="sr-only">搜索主题</span>
           <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-stone-500" />
-          <input type="search" value={keyword} onChange={event => setKeyword(event.target.value)}
+          <input type="search" onCompositionStart={() => setComposing(true)} onCompositionEnd={() => setComposing(false)}
+            value={keyword} onChange={event => setKeyword(event.target.value)}
             placeholder="搜索问题、主题或书名" className="input-brand pe-11 [&::-webkit-search-cancel-button]:hidden" />
           {keyword && (
             <button
@@ -62,7 +64,7 @@ export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
           <button type="button" onClick={() => { setKeyword(''); setSelectedDomain('全部'); }} className="btn-outline-brand mt-5">清空筛选</button>
         </div>
       )}
-      <FulltextSearchLink keyword={keyword} />
+      <FulltextSearchLink keyword={keyword} scope="topics" composing={composing} count={filteredTopics.length} />
     </section>
   );
 }
