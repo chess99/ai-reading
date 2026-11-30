@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { buildBookTree, getAllBookMetas } from '@/lib/books';
 import { BRAND_NAME } from '@/lib/brand';
@@ -23,5 +24,9 @@ export const metadata: Metadata = {
 export default function LibraryPage() {
   const bookTree = buildBookTree();
   const bookCount = getAllBookMetas().length;
-  return <LibraryClient bookTree={bookTree} bookCount={bookCount} />;
+  return (
+    <Suspense fallback={<div className="page-container">加载书库中…</div>}>
+      <LibraryClient bookTree={bookTree} bookCount={bookCount} />
+    </Suspense>
+  );
 }
