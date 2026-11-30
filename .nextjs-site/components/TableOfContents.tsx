@@ -4,9 +4,17 @@ import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { ReadingEvents } from '@/lib/analytics';
 import ModalPanel from '@/components/ModalPanel';
+import {
+  EDGE_EXCLUSION_PX,
+  evaluateTocSwipe,
+  hasActiveTextSelection,
+  isInEdgeExclusionZone,
+  isVerticalScrollDominant,
+  shouldIgnoreSwipeTarget,
+} from '@/lib/toc-swipe-gesture';
 
 interface TocItem { id: string; text: string; level: number; }
-interface TableOfContentsProps { isOpen: boolean; onClose: () => void; contentKey: string; }
+interface TableOfContentsProps { isOpen: boolean; onOpen?: () => void; onClose: () => void; contentKey: string; }
 
 function getScrollContainer(): HTMLElement | Window {
   return document.querySelector<HTMLElement>('main.overflow-auto') ?? window;
@@ -16,13 +24,15 @@ function scrollBehavior(): ScrollBehavior {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 }
 
-export default function TableOfContents({ isOpen, onClose, contentKey }: TableOfContentsProps) {
+export default function TableOfContents({ isOpen, onOpen, onClose, contentKey }: TableOfContentsProps) {
   const [toc, setToc] = useState<TocItem[] | null>(null);
   const [activeId, setActiveId] = useState('');
   const pathname = usePathname();
   const inlineRef = useRef<HTMLElement>(null);
   const inlineScrollRef = useRef<HTMLDivElement>(null);
   const drawerScrollRef = useRef<HTMLDivElement>(null);
+  const openRef = useRef(onOpen);
+  openRef.current = onOpen;
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
 
@@ -88,6 +98,104 @@ export default function TableOfContents({ isOpen, onClose, contentKey }: TableOf
     });
     observer.observe(main);
     return () => observer.disconnect();
+  }, [isOpen]);
+
+  useEffect(() => {
+    interface TouchTrack {
+      startX: number;
+      startY: number;
+      startTime: number;
+      canceled: boolean;
+    }
+
+    let track: TouchTrack | null = null;
+    const target: HTMLElement | null = isOpen
+      ? document.getElementById('book-toc-drawer')
+      : document.querySelector<HTMLElement>('main.overflow-auto');
+    if (!target) return;
+
+    const onTouchStart = (event: TouchEvent) => {
+      if (event.touches.length !== 1) {
+        track = null;
+        return;
+      }
+      const touch = event.touches[0];
+      if (isOpen) {
+        if (touch.clientX < EDGE_EXCLUSION_PX) {
+          track = null;
+          return;
+        }
+      } else {
+        const inlineVisible = Boolean(inlineRef.current && getComputedStyle(inlineRef.current).display !== 'none');
+        if (
+          !openRef.current ||
+          inlineVisible ||
+          document.querySelector('dialog.app-dialog[open]') ||
+          hasActiveTextSelection() ||
+          shouldIgnoreSwipeTarget(event.target) ||
+          isInEdgeExclusionZone(touch.clientX, window.innerWidth)
+        ) {
+          track = null;
+          return;
+        }
+      }
+      track = {
+        startX: touch.clientX,
+        startY: touch.clientY,
+        startTime: Date.now(),
+        canceled: false,
+      };
+    };
+
+    const onTouchMove = (event: TouchEvent) => {
+      if (!track || track.canceled) return;
+      if (event.touches.length > 1) {
+        track.canceled = true;
+        return;
+      }
+      const touch = event.touches[0];
+      if (isVerticalScrollDominant(touch.clientX - track.startX, touch.clientY - track.startY)) {
+        track.canceled = true;
+      }
+    };
+
+    const onTouchCancel = () => {
+      track = null;
+    };
+
+    const onTouchEnd = (event: TouchEvent) => {
+      const current = track;
+      track = null;
+      if (!current || current.canceled || event.changedTouches.length !== 1) return;
+      const touch = event.changedTouches[0];
+      if (!isOpen && hasActiveTextSelection()) return;
+
+      const matched = evaluateTocSwipe(
+        {
+          startX: current.startX,
+          startY: current.startY,
+          endX: touch.clientX,
+          endY: touch.clientY,
+          elapsedMs: Date.now() - current.startTime,
+          viewportWidth: window.innerWidth,
+        },
+        isOpen ? 'close' : 'open',
+      );
+      if (!matched) return;
+      if (isOpen) closeRef.current();
+      else openRef.current?.();
+    };
+
+    target.addEventListener('touchstart', onTouchStart, { passive: true });
+    target.addEventListener('touchmove', onTouchMove, { passive: true });
+    target.addEventListener('touchcancel', onTouchCancel, { passive: true });
+    target.addEventListener('touchend', onTouchEnd, { passive: true });
+    return () => {
+      target.removeEventListener('touchstart', onTouchStart);
+      target.removeEventListener('touchmove', onTouchMove);
+      target.removeEventListener('touchcancel', onTouchCancel);
+      target.removeEventListener('touchend', onTouchEnd);
+    };
   }, [isOpen]);
 
   const handleClick = (id: string) => {
