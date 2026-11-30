@@ -13,8 +13,10 @@ interface BookTreeProps {
   allBooks?: BookMeta[];
   onBookClick?: () => void;
   showFilterInput?: boolean;
+  selectedShelf?: string;
 }
 
+const emptyBooks: BookMeta[] = [];
 let rememberedExpandedCategories = new Set<string>();
 let rememberedFilterKeyword = '';
 
@@ -41,7 +43,7 @@ function findCategoryPathsInTree(
   return null;
 }
 
-export default function BookTree({ bookTree, allBooks = [], onBookClick, showFilterInput = false }: BookTreeProps) {
+export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick, showFilterInput = false, selectedShelf }: BookTreeProps) {
   const pathname = usePathname();
   const [expandedCategories, setExpandedCategories] = useState<Set<string>>(() => new Set(rememberedExpandedCategories));
   const [filterKeyword, setFilterKeyword] = useState(() => rememberedFilterKeyword);
@@ -171,6 +173,22 @@ export default function BookTree({ bookTree, allBooks = [], onBookClick, showFil
     return () => window.clearTimeout(scrollTimer);
   }, [pathname, bookTree, allBooks, filterKeyword]);
 
+  useEffect(() => {
+    if (!selectedShelf) return;
+    setFilterKeyword('');
+    const parents = selectedShelf.split('/');
+    setExpandedCategories(previous => {
+      const next = new Set(previous);
+      parents.forEach((_, i) => next.add(parents.slice(0, i + 1).join('/')));
+      return next;
+    });
+    const frame = requestAnimationFrame(() => {
+      listRef.current?.querySelector<HTMLElement>(`[data-shelf="${CSS.escape(selectedShelf)}"]`)
+        ?.scrollIntoView({ block: 'start' });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [selectedShelf]);
+
   const toggleCategory = (categoryPath: string) => {
     const next = new Set(expandedCategories);
     if (next.has(categoryPath)) next.delete(categoryPath);
@@ -187,6 +205,7 @@ export default function BookTree({ bookTree, allBooks = [], onBookClick, showFil
       return (
         <div key={currentPath}>
           <button
+            data-shelf={currentPath}
             onClick={() => toggleCategory(currentPath)}
             aria-expanded={isExpanded}
             className="book-tree-category w-full flex items-center gap-2 px-2 py-1.5 text-sm hover:bg-stone-100 rounded-md transition-colors"

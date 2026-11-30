@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import TableOfContents from '@/components/TableOfContents';
 import BookLayout from '@/components/BookLayout';
+import ShareButton from '@/components/ShareButton';
+import { shelfHref } from '@/lib/library-shelves';
 import SearchHighlights from '@/components/SearchHighlights';
 import { useBookToc } from '@/components/BookTocContext';
 import { saveToHistory } from '@/lib/reading-state';
@@ -14,12 +16,14 @@ interface BookPageClientProps {
   bookTitle: string;
   bookAuthor: string;
   bookTags: string[];
+  categoryPath: string[];
+  shelfCount: number;
   wereadUrl?: string | null;
   relatedTopicCount?: number;
   relatedTopics?: React.ReactNode;
 }
 
-export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
+export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, categoryPath, shelfCount, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
   const [localTocOpen, setLocalTocOpen] = useState(false);
   const tocContext = useBookToc();
   const isTocOpen = tocContext ? tocContext.isTocOpen : localTocOpen;
@@ -42,7 +46,21 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
         <div className="reader-main min-w-0">
           <article data-pagefind-body className="reader-card surface-card">
             <div className="mb-8 border-b border-stone-200 pb-6">
-              <h1 data-pagefind-meta="title" data-pagefind-weight="5" className="page-title break-words">{bookTitle}</h1>
+              <nav data-pagefind-ignore aria-label="所属书架" className="mb-2 flex flex-wrap items-center gap-2 text-sm text-stone-600">
+                {categoryPath.map((category, index) => (
+                  <span key={category} className="inline-flex items-center gap-2">
+                    {index > 0 && <span aria-hidden="true">·</span>}
+                    <Link href={shelfHref(categoryPath.slice(0, index + 1).join('/'))} className="hover:text-brand hover:underline">{category}</Link>
+                  </span>
+                ))}
+              </nav>
+              <div className="flex items-start justify-between gap-4">
+                <h1 data-pagefind-meta="title" data-pagefind-weight="5" className="page-title break-words">{bookTitle}</h1>
+                <span data-pagefind-ignore className="hidden shrink-0 md:inline-flex">
+                  <ShareButton shareConfig={{ title: bookTitle, eventAction: 'share_book', eventLabel: bookTitle }} showLabel
+                    className="inline-flex min-h-11 items-center gap-2 rounded-md px-2 text-sm text-stone-600 hover:text-brand" />
+                </span>
+              </div>
               <p className="text-sm md:text-base text-stone-500 mt-3">{bookAuthor}</p>
               {(wereadUrl || relatedTopicCount > 0) && (
                 <div data-pagefind-ignore className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -87,6 +105,10 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                 ))}
               </div>
             )}
+            <Link data-pagefind-ignore href={shelfHref(categoryPath.join('/'))}
+              className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-brand hover:underline">
+              浏览「{categoryPath[categoryPath.length - 1]}」书架的全部 {shelfCount} 本书 →
+            </Link>
           </article>
         </div>
 

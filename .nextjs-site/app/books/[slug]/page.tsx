@@ -8,7 +8,7 @@ import rehypeRaw from 'rehype-raw';
 import rehypeSanitize from 'rehype-sanitize';
 import rehypeHighlight from 'rehype-highlight';
 import rehypeKatex from 'rehype-katex';
-import { getAllBookMetas, getBookDetailBySlug, getBookTitleToSlugMap, type BookDetail } from '@/lib/books';
+import { getAllBookMetas, getBooksByCategory, getBookDetailBySlug, getBookTitleToSlugMap, type BookDetail } from '@/lib/books';
 import 'highlight.js/styles/atom-one-dark.css';
 import 'katex/dist/katex.min.css';
 import BookPageClient from './page-client';
@@ -189,6 +189,8 @@ export default async function BookPage({ params }: BookPageProps) {
           bookTitle={book.title}
           bookAuthor={book.author}
           bookTags={book.tags}
+          categoryPath={book.categoryPath}
+          shelfCount={getBooksByCategory(book.category).length}
           wereadUrl={wereadUrl}
           relatedTopicCount={relatedTopics.length}
           relatedTopics={<BookRelatedTopics topics={relatedTopics} />}
