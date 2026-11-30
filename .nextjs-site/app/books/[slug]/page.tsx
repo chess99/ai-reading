@@ -191,6 +191,8 @@ export default async function BookPage({ params }: BookPageProps) {
           bookTags={book.tags}
           categoryPath={book.categoryPath}
           shelfCount={getBooksByCategory(book.category).length}
+          bookShareDescription={getBookShareDescription(book)}
+          pageUrl={pageUrl}
           wereadUrl={wereadUrl}
           relatedTopicCount={relatedTopics.length}
           relatedTopics={<BookRelatedTopics topics={relatedTopics} />}

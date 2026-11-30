@@ -28,15 +28,25 @@ export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathn
 
     let wasBelowTop = main.scrollTop > 80;
     let userInteracted = false;
+    let pendingFlush = false;
     const markInteraction = () => { userInteracted = true; };
     const remember = () => {
+      pendingFlush = false;
       anchor = captureReadingPosition(main);
       if (slug) saveBookPosition(slug, anchor, wasBelowTop && userInteracted);
       wasBelowTop = main.scrollTop > 80;
     };
+    const flushBeforeNavigate = (event: MouseEvent) => {
+      if (!pendingFlush || !(event.target instanceof Element)) return;
+      if (event.target.closest('a[href]')) remember();
+    };
+    const onVisibilityChange = () => {
+      if (document.hidden && pendingFlush) remember();
+    };
     const capture = () => {
       // 重排引发的 scroll 事件可能早于 ResizeObserver，不能用新布局覆盖旧锚点。
       if (restoring || width !== main.clientWidth || height !== main.clientHeight || contentHeight !== main.scrollHeight) return;
+      pendingFlush = true;
       window.clearTimeout(scrollTimer);
       cancelAnimationFrame(frame);
       scrollTimer = window.setTimeout(() => {
@@ -62,12 +72,16 @@ export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathn
     if (main.firstElementChild) observer.observe(main.firstElementChild);
     const interactionEvents = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
     interactionEvents.forEach(type => window.addEventListener(type, markInteraction, { passive: true }));
+    document.addEventListener('click', flushBeforeNavigate, true);
+    document.addEventListener('visibilitychange', onVisibilityChange);
     window.addEventListener('pagehide', remember);
     main.addEventListener('scroll', capture, { passive: true });
     return () => {
       delete main.dataset.readingPositionRestored;
       observer.disconnect();
       interactionEvents.forEach(type => window.removeEventListener(type, markInteraction));
+      document.removeEventListener('click', flushBeforeNavigate, true);
+      document.removeEventListener('visibilitychange', onVisibilityChange);
       window.removeEventListener('pagehide', remember);
       main.removeEventListener('scroll', capture);
       window.clearTimeout(scrollTimer);

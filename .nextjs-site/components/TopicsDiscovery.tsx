@@ -56,15 +56,24 @@ export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
         找到 {filteredTopics.length} 个主题
       </p>
       {filteredTopics.length ? (
-        <div className="grid gap-x-8 md:grid-cols-2">{filteredTopics.map(topic => <TopicCard key={topic.slug} topic={topic} />)}</div>
+        <>
+          <div className="grid gap-x-8 md:grid-cols-2">{filteredTopics.map(topic => <TopicCard key={topic.slug} topic={topic} />)}</div>
+          {keyword.trim() && (
+            <div className="mt-4">
+              <FulltextSearchLink keyword={keyword} scope="topics" composing={composing} count={filteredTopics.length} />
+            </div>
+          )}
+        </>
       ) : (
         <div className="py-10 text-center">
           <h2 className="text-lg font-bold text-stone-950">没有找到匹配的主题</h2>
           <p className="mt-2 text-sm text-stone-600">试试其他关键词或领域。</p>
-          <button type="button" onClick={() => { setKeyword(''); setSelectedDomain('全部'); }} className="btn-outline-brand mt-5">清空筛选</button>
+          <div className="mt-4 flex flex-col items-center gap-2">
+            <FulltextSearchLink keyword={keyword} scope="topics" composing={composing} count={0} />
+            <button type="button" onClick={() => { setKeyword(''); setSelectedDomain('全部'); }} className="btn-outline-brand mt-2">清空筛选</button>
+          </div>
         </div>
       )}
-      <FulltextSearchLink keyword={keyword} scope="topics" composing={composing} count={filteredTopics.length} />
     </section>
   );
 }

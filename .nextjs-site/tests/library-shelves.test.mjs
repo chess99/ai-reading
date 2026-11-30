@@ -23,3 +23,10 @@ test('book headers and footers link to the shelf and expose desktop sharing', ()
   assert.match(client, /md:inline-flex[\s\S]*?ShareButton/);
   assert.match(client, /shelfHref\(categoryPath.join\('\/'\)\)/);
 });
+
+test('wide library layout keeps category nav sticky with filter reset and empty state', () => {
+  const library = readFileSync(new URL('../app/library/library-client.tsx', import.meta.url), 'utf8');
+  assert.match(library, /aria-label="分类书架" className="sticky /);
+  assert.match(library, /aria-label="清除筛选"/);
+  assert.match(library, /没有找到匹配的书籍/);
+});

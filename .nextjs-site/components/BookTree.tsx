@@ -279,12 +279,22 @@ export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick,
       </div>
 
       <div ref={listRef} className="book-tree-list flex-1 overflow-auto p-2 space-y-1">
-        {filteredTree.length > 0
-          ? filteredTree.map(node => renderNode(node, ''))
-          : <p className="text-sm text-stone-400 text-center py-8">没有匹配的书籍</p>
-        }
-        <FulltextSearchLink keyword={filterKeyword} onClick={onBookClick} scope={scope} composing={composing}
-          count={filteredTree.reduce((total, node) => total + (bookCounts.get(node.path) ?? 0), 0)} />
+        {filteredTree.length > 0 ? (
+          <>
+            {filteredTree.map(node => renderNode(node, ''))}
+            {filterKeyword.trim() && (
+              <div className="mt-2 border-t border-stone-200/70 px-2 pt-2">
+                <FulltextSearchLink keyword={filterKeyword} onClick={onBookClick} scope={scope} composing={composing}
+                  count={filteredTree.reduce((total, node) => total + (bookCounts.get(node.path) ?? 0), 0)} />
+              </div>
+            )}
+          </>
+        ) : (
+          <div className="py-8 px-2 text-center">
+            <p className="mb-2 text-sm text-stone-400">没有匹配的书籍</p>
+            <FulltextSearchLink keyword={filterKeyword} onClick={onBookClick} scope={scope} composing={composing} count={0} />
+          </div>
+        )}
       </div>
     </div>
   );
