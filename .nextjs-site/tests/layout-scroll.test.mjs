@@ -114,6 +114,11 @@ test('mobile book pages expose TOC in header without a floating body overlay', (
     /aria-controls="book-toc-drawer"[\s\S]*?<TocIcon/,
     'Mobile book header should trigger the book-toc-drawer with TocIcon.',
   );
+  assert.ok(
+    headerSource.indexOf('<ShareButton') !== -1 &&
+      headerSource.indexOf('<ShareButton') < headerSource.indexOf('aria-controls="book-toc-drawer"'),
+    'Mobile book header should place ShareButton before the rightmost TOC button.',
+  );
   assert.match(
     layoutClientSource,
     /onTocClick=\{isBookPage\s*\?\s*toggleToc\s*:\s*undefined\}/,
