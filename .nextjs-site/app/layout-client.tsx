@@ -9,6 +9,7 @@ import UpdateNotification from '@/components/UpdateNotification';
 import SettingsDialog from '@/components/SettingsDialog';
 import { BookTocProvider } from '@/components/BookTocContext';
 import { updateNavigationHistory } from '@/lib/navigation-history';
+import { hasReadingTarget } from '@/lib/reading-position';
 import { useReadingPosition } from '@/hooks/use-reading-position';
 import { useMediaQuery } from '@/hooks/use-media-query';
 
@@ -73,7 +74,7 @@ export default function LayoutClient({ children }: LayoutClientProps) {
   };
 
   useLayoutEffect(() => {
-    if (isInitialNavigation.current) return;
+    if (isInitialNavigation.current || hasReadingTarget(window.location)) return;
     const savedPosition = scrollPositionsRef.current[pathname] ?? { top: 0, left: 0 };
     mainRef.current?.scrollTo({ top: savedPosition.top, left: savedPosition.left });
     updateReadingProgress();
@@ -190,7 +191,7 @@ export default function LayoutClient({ children }: LayoutClientProps) {
     }, 1600);
   };
 
-  useReadingPosition(mainRef, pathname);
+  useReadingPosition(mainRef, pathname, scrollPositionsRef);
 
   useEffect(() => { setLibraryDrawerOpen(false); }, [pathname, isSidebarDocked]);
   useEffect(() => { setIsTocOpen(false); }, [pathname]);

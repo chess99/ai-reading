@@ -1,13 +1,18 @@
 'use client';
 
 import { useLayoutEffect, type RefObject } from 'react';
-import { captureReadingPosition, restoreReadingPosition, takeReloadPosition } from '@/lib/reading-position';
+import { captureReadingPosition, restoreReadingPosition, takeReloadPosition, hasReadingTarget, selectReadingPosition } from '@/lib/reading-position';
+import { getReadingHistory, saveBookPosition } from '@/lib/reading-state';
 
-export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathname: string) {
+export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathname: string,
+  sessionPositions: RefObject<Record<string, { top: number; left: number }>>) {
   useLayoutEffect(() => {
     const main = mainRef.current;
     if (!main) return;
-    const saved = takeReloadPosition(pathname);
+    const slug = pathname.match(/^\/books\/([^/]+)\/?$/)?.[1];
+    const persistent = slug ? getReadingHistory().find(book => book.bookSlug === slug)?.position : undefined;
+    const saved = selectReadingPosition(hasReadingTarget(window.location), takeReloadPosition(pathname),
+      Boolean(sessionPositions.current[pathname]), persistent);
     if (saved) {
       main.dataset.readingPositionRestored = 'true';
       restoreReadingPosition(main, saved);
@@ -21,13 +26,21 @@ export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathn
     let frame = 0;
     let settleFrame = 0;
 
+    let wasBelowTop = main.scrollTop > 80;
+    let userInteracted = false;
+    const markInteraction = () => { userInteracted = true; };
+    const remember = () => {
+      anchor = captureReadingPosition(main);
+      if (slug) saveBookPosition(slug, anchor, wasBelowTop && userInteracted);
+      wasBelowTop = main.scrollTop > 80;
+    };
     const capture = () => {
       // 重排引发的 scroll 事件可能早于 ResizeObserver，不能用新布局覆盖旧锚点。
       if (restoring || width !== main.clientWidth || height !== main.clientHeight || contentHeight !== main.scrollHeight) return;
       window.clearTimeout(scrollTimer);
       cancelAnimationFrame(frame);
       scrollTimer = window.setTimeout(() => {
-        frame = requestAnimationFrame(() => { anchor = captureReadingPosition(main); });
+        frame = requestAnimationFrame(remember);
       }, 120);
     };
     const observer = new ResizeObserver(() => {
@@ -47,14 +60,19 @@ export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathn
     });
     observer.observe(main);
     if (main.firstElementChild) observer.observe(main.firstElementChild);
+    const interactionEvents = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    interactionEvents.forEach(type => window.addEventListener(type, markInteraction, { passive: true }));
+    window.addEventListener('pagehide', remember);
     main.addEventListener('scroll', capture, { passive: true });
     return () => {
       delete main.dataset.readingPositionRestored;
       observer.disconnect();
+      interactionEvents.forEach(type => window.removeEventListener(type, markInteraction));
+      window.removeEventListener('pagehide', remember);
       main.removeEventListener('scroll', capture);
       window.clearTimeout(scrollTimer);
       cancelAnimationFrame(frame);
       cancelAnimationFrame(settleFrame);
     };
-  }, [mainRef, pathname]);
+  }, [mainRef, pathname, sessionPositions]);
 }

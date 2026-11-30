@@ -25,6 +25,9 @@ export default function ContinueReading() {
 
   if (!current) return null;
 
+  const savedHeading = current.position?.heading?.trim();
+  const heading = savedHeading === current.bookTitle ? undefined : savedHeading;
+
   function handleMainClick() {
     ReadingEvents.trackContinueReading(current!.bookSlug);
   }
@@ -72,8 +75,15 @@ export default function ContinueReading() {
             <h2 className="text-lg md:text-xl font-black text-stone-950 mb-0.5 group-hover:text-brand transition-colors">
               {current.bookTitle}
             </h2>
-            <p className="text-sm md:text-base text-stone-600">{current.bookAuthor}</p>
+            <p className="truncate text-sm text-stone-600 md:text-base">
+              {heading && <span className="md:hidden">上次读到：{heading}</span>}
+              <span className={heading ? 'hidden md:inline' : undefined}>{current.bookAuthor}</span>
+            </p>
           </div>
+
+          {heading && (
+            <p className="hidden max-w-[40%] truncate text-sm text-stone-600 md:block">上次读到：{heading}</p>
+          )}
 
           {/* 箭头：右移 2px */}
           <div className="flex-shrink-0 text-stone-400 group-hover:text-brand group-hover:translate-x-0.5 transition-all">

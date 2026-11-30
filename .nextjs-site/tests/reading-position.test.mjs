@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { captureReadingPosition, restoreReadingPosition } from '../lib/reading-position.ts';
+import { getReadingHistory, saveBookPosition, saveToHistory } from '../lib/reading-state.ts';
+import { captureReadingPosition, restoreReadingPosition, selectReadingPosition, hasReadingTarget } from '../lib/reading-position.ts';
 
 function reader() {
   const items = [
@@ -64,4 +65,39 @@ test('repeated chapter labels fall back to the nearby chapter rather than the fi
   items[2].text = '这一段已经改写';
   restoreReadingPosition(main, position);
   assert.equal(main.scrollTop, 252);
+});
+
+test('explicit search targets, reload, session and persisted anchors have stable priority', () => {
+  const position = captureReadingPosition(reader().main);
+  const reload = { ...position, scrollTop: 900 };
+  for (const location of [{ hash: '#chapter', search: '' }, { hash: '', search: '?highlight=概念' }]) {
+    assert.equal(selectReadingPosition(hasReadingTarget(location), reload, true, position), null);
+  }
+  assert.equal(selectReadingPosition(false, reload, true, position), reload);
+  assert.equal(selectReadingPosition(false, null, true, position), null);
+  assert.equal(selectReadingPosition(false, null, false, position), position);
+});
+
+test('reopening preserves the paragraph, deliberate return to top clears it, history stays bounded', t => {
+  const storage = new Map();
+  t.after(() => { delete globalThis.window; });
+  globalThis.window = {};
+  const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: {
+    getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value),
+    removeItem: key => storage.delete(key),
+  } });
+  t.after(() => { if (descriptor) Object.defineProperty(globalThis, 'localStorage', descriptor); else delete globalThis.localStorage; });
+  const book = { bookSlug: 'one', bookTitle: '书', bookAuthor: '作者', timestamp: 1 };
+  const position = captureReadingPosition(reader().main);
+  saveToHistory(book);
+  saveBookPosition('one', position, false);
+  saveToHistory({ ...book, timestamp: 2 });
+  saveBookPosition('one', { ...position, scrollTop: 0 }, false);
+  assert.deepEqual(getReadingHistory()[0].position, position);
+  saveBookPosition('one', { ...position, scrollTop: 0 }, true);
+  assert.equal(getReadingHistory()[0].position, undefined);
+  for (let i = 0; i < 5; i++) saveToHistory({ ...book, bookSlug: String(i) });
+  assert.equal(getReadingHistory().length, 5);
+  assert.ok(!getReadingHistory().some(entry => entry.bookSlug === 'one'));
 });
