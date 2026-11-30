@@ -1,12 +1,13 @@
 'use client';
 
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import Header from '@/components/Header';
 import Sidebar from '@/components/Sidebar';
 import BottomNav from '@/components/BottomNav';
 import UpdateNotification from '@/components/UpdateNotification';
 import SettingsDialog from '@/components/SettingsDialog';
+import { BookTocProvider } from '@/components/BookTocContext';
 import { updateNavigationHistory } from '@/lib/navigation-history';
 import { useReadingPosition } from '@/hooks/use-reading-position';
 import { useMediaQuery } from '@/hooks/use-media-query';
@@ -18,6 +19,7 @@ interface LayoutClientProps {
 export default function LayoutClient({ children }: LayoutClientProps) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [libraryDrawerOpen, setLibraryDrawerOpen] = useState(false);
+  const [isTocOpen, setIsTocOpen] = useState(false);
   const isSidebarDocked = useMediaQuery('(min-width: 1280px)');
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [detailTitle, setDetailTitle] = useState('');
@@ -191,6 +193,10 @@ export default function LayoutClient({ children }: LayoutClientProps) {
   useReadingPosition(mainRef, pathname);
 
   useEffect(() => { setLibraryDrawerOpen(false); }, [pathname, isSidebarDocked]);
+  useEffect(() => { setIsTocOpen(false); }, [pathname]);
+
+  const toggleToc = useCallback(() => setIsTocOpen(open => !open), []);
+  const bookTocValue = useMemo(() => ({ isTocOpen, setIsTocOpen, toggleToc }), [isTocOpen, toggleToc]);
 
   useEffect(() => {
     updateNavigationHistory(window.sessionStorage, pathname, {
@@ -218,6 +224,8 @@ export default function LayoutClient({ children }: LayoutClientProps) {
         mode={showBackHeader ? 'book' : 'home'}
         bookTitle={detailTitle}
         shareConfig={shareConfig}
+        onTocClick={isBookPage ? toggleToc : undefined}
+        tocExpanded={isBookPage ? isTocOpen : false}
         onMenuClick={() => isSidebarDocked ? setSidebarOpen(open => !open) : setLibraryDrawerOpen(open => !open)}
         sidebarExpanded={isSidebarDocked ? sidebarOpen : libraryDrawerOpen}
         sidebarControls={isSidebarDocked ? 'library-sidebar' : 'library-drawer'}
@@ -240,7 +248,9 @@ export default function LayoutClient({ children }: LayoutClientProps) {
           onClick={handleMainClick}
           className="reading-workspace min-w-0 flex-1 overflow-auto overflow-x-hidden overscroll-contain pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0"
         >
-          {children}
+          <BookTocProvider value={bookTocValue}>
+            {children}
+          </BookTocProvider>
         </main>
       </div>
 

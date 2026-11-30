@@ -119,12 +119,7 @@ a, button, input, select {
 }
 
 .reader-toc-inline { display: none; }
-.reader-toc-trigger {
-  position: fixed;
-  right: max(1rem, env(safe-area-inset-right));
-  bottom: calc(5rem + env(safe-area-inset-bottom));
-  z-index: 30;
-}
+.reader-toc-trigger { display: none; }
 
 .toc-item {
   display: block;
@@ -233,7 +228,13 @@ a, button, input, select {
 @media (min-width: 768px) {
   .app-shell { padding-bottom: env(safe-area-inset-bottom); }
   .reading-page { padding-block: 2rem; }
-  .reader-toc-trigger { bottom: max(1.5rem, env(safe-area-inset-bottom)); }
+  .reader-toc-trigger {
+    display: block;
+    position: fixed;
+    right: max(1.25rem, env(safe-area-inset-right));
+    bottom: max(1.5rem, env(safe-area-inset-bottom));
+    z-index: 30;
+  }
 }
 
 /* The main pane can shrink when the library is open; viewport breakpoints

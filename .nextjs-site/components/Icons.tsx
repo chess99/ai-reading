@@ -96,3 +96,11 @@ export function SidebarIcon({ className = 'w-5 h-5' }: IconProps) {
     </svg>
   );
 }
+
+export function TocIcon({ className = 'w-5 h-5' }: IconProps) {
+  return (
+    <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.9} d="M4 6h16M4 12h8m-8 6h16" />
+    </svg>
+  );
+}

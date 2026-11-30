@@ -42,14 +42,14 @@ export default function BookCard({
         : 'mb-1 h-1 w-9 rounded-full bg-brand opacity-75'}
       />
       <h3 className={isLatestLayout
-        ? 'col-start-1 row-start-1 min-w-0 line-clamp-2 pr-2 text-[15px] font-bold leading-snug text-stone-950 transition-colors group-hover:text-brand md:min-h-[2.625rem] md:pr-9'
+        ? 'col-start-1 row-start-1 min-w-0 max-w-full line-clamp-2 pr-2 text-[15px] font-bold leading-snug text-stone-950 transition-colors group-hover:text-brand md:min-h-[2.625rem] md:pr-9'
         : 'min-h-[2.625rem] line-clamp-2 text-sm font-bold leading-snug text-stone-950 transition-colors group-hover:text-brand md:text-[15px]'}
       >
         {book.title}
       </h3>
       <p className={isLatestLayout
-        ? 'col-start-1 row-start-2 min-w-0 truncate text-xs text-stone-500'
-        : 'truncate text-xs text-stone-500'}
+        ? 'col-start-1 row-start-2 min-w-0 max-w-full truncate text-xs text-stone-500'
+        : 'max-w-full truncate text-xs text-stone-500'}
       >
         {book.author}
       </p>

@@ -10,6 +10,14 @@ const tableOfContentsSource = readFileSync(
   new URL('../components/TableOfContents.tsx', import.meta.url),
   'utf8',
 );
+const headerSource = readFileSync(
+  new URL('../components/Header.tsx', import.meta.url),
+  'utf8',
+);
+const globalsCssSource = readFileSync(
+  new URL('../app/globals.css', import.meta.url),
+  'utf8',
+);
 
 test('layout restores independent scroll positions for the app shell main container', () => {
   assert.match(
@@ -82,5 +90,33 @@ test('table of contents follows the app shell main scroll container', () => {
     tableOfContentsSource,
     /scrollContainer\.scrollTo\(\{\s*top:\s*targetScroll,\s*behavior:\s*scrollBehavior\(\)\s*\}\)/,
     'TOC section jumps should scroll the main container.',
+  );
+});
+
+test('mobile book pages expose TOC in header without a floating body overlay', () => {
+  assert.match(
+    globalsCssSource,
+    /\.reader-toc-trigger\s*\{\s*display:\s*none;\s*\}/,
+    'Mobile viewports should hide the floating TOC trigger.',
+  );
+  assert.match(
+    globalsCssSource,
+    /@media\s*\(min-width:\s*768px\)\s*\{[\s\S]*?\.reader-toc-trigger\s*\{[\s\S]*?display:\s*block;/,
+    'Tablet and narrow desktop viewports should show the floating TOC trigger.',
+  );
+  assert.match(
+    globalsCssSource,
+    /@container\s+reading-workspace\s*\(min-width:\s*1200px\)\s*\{[\s\S]*?\.reader-toc-trigger\s*\{\s*display:\s*none;\s*\}/,
+    'Wide desktop workspaces with inline TOC should hide the floating trigger.',
+  );
+  assert.match(
+    headerSource,
+    /aria-controls="book-toc-drawer"[\s\S]*?<TocIcon/,
+    'Mobile book header should trigger the book-toc-drawer with TocIcon.',
+  );
+  assert.match(
+    layoutClientSource,
+    /onTocClick=\{isBookPage\s*\?\s*toggleToc\s*:\s*undefined\}/,
+    'LayoutClient should wire header TOC toggle only on book pages.',
   );
 });

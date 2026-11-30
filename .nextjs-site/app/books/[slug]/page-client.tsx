@@ -5,6 +5,7 @@ import Link from 'next/link';
 import TableOfContents from '@/components/TableOfContents';
 import BookLayout from '@/components/BookLayout';
 import SearchHighlights from '@/components/SearchHighlights';
+import { useBookToc } from '@/components/BookTocContext';
 import { saveToHistory } from '@/lib/reading-state';
 
 interface BookPageClientProps {
@@ -19,7 +20,10 @@ interface BookPageClientProps {
 }
 
 export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
-  const [isTocOpen, setIsTocOpen] = useState(false);
+  const [localTocOpen, setLocalTocOpen] = useState(false);
+  const tocContext = useBookToc();
+  const isTocOpen = tocContext ? tocContext.isTocOpen : localTocOpen;
+  const setIsTocOpen = tocContext ? tocContext.setIsTocOpen : setLocalTocOpen;
 
   useEffect(() => {
     saveToHistory({
@@ -31,7 +35,7 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
   }, [bookSlug, bookTitle, bookAuthor]);
 
   return (
-    <BookLayout onTocToggle={() => setIsTocOpen(true)} isTocOpen={isTocOpen}>
+    <BookLayout onTocToggle={() => setIsTocOpen(!isTocOpen)} isTocOpen={isTocOpen}>
       <SearchHighlights />
       <div className="reader-layout">
         {/* Main content */}
