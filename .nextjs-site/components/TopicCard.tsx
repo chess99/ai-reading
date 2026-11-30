@@ -7,7 +7,7 @@ export default function TopicCard({ topic, compact = false, variant = 'row', ana
     ? 'surface-card surface-card-hover p-5 min-w-[280px] md:min-w-[340px]'
     : variant === 'card'
       ? 'surface-card surface-card-hover h-full p-5'
-      : 'border-b border-[#e4dccf] py-5 transition-colors';
+      : 'border-b border-(--color-border) py-5 transition-colors';
   return (
     <Link href={`/topics/${topic.slug}/`} prefetch={false}
       data-home-item-slug={analyticsPosition ? topic.slug : undefined} data-home-position={analyticsPosition}

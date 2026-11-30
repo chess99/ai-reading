@@ -34,7 +34,7 @@ export function RandomBookButton({ books, onRandomBook, className = "" }: Random
       onClick={handleRandomBook}
       data-home-analytics-direct="true"
       data-home-module="random"
-      className={`flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-lg border border-[rgba(79,58,35,0.16)] bg-(--color-surface) px-3.5 text-sm font-semibold text-stone-800 transition-colors hover:border-brand/40 hover:bg-(--color-surface-muted) hover:text-brand ${className}`.trim()}
+      className={`flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-lg border border-(--color-card-border) bg-(--color-surface) px-3.5 text-sm font-semibold text-stone-800 transition-colors hover:border-brand/40 hover:bg-(--color-surface-muted) hover:text-brand ${className}`.trim()}
       title="随机一本书"
     >
       <ShuffleIcon className="w-5 h-5" />
@@ -53,7 +53,7 @@ export default function SearchBar({ books, onRandomBook }: SearchBarProps) {
     <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2">
       <Link
         href="/search"
-        className="flex min-h-11 min-w-0 items-center gap-2.5 rounded-lg border border-[rgba(79,58,35,0.14)] bg-(--color-field) px-3.5 text-left text-stone-600 transition-colors hover:border-brand/35 hover:bg-[#efe8dc]"
+        className="flex min-h-11 min-w-0 items-center gap-2.5 rounded-lg border border-(--color-card-border) bg-(--color-field) px-3.5 text-left text-stone-600 transition-colors hover:border-brand/35 hover:bg-(--color-field-hover)"
         aria-label="打开搜索"
       >
         <span className="shrink-0">

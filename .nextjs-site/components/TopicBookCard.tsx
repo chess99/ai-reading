@@ -17,7 +17,7 @@ export default function TopicBookCard({ book, index, entry = false }: { book: To
     {!entry && book.originalTitle && book.originalTitle !== book.title && <p className="mt-1 break-words text-xs leading-5 text-stone-500">{book.originalTitle}</p>}
     <p className="mt-3 text-sm leading-6 text-stone-600">{book.reason}</p>
   </>;
-  const className = 'block h-full rounded-lg border border-stone-200 bg-[#fffdf8] p-4';
+  const className = 'block h-full rounded-lg border border-stone-200 bg-(--color-surface) p-4';
   return <div id={entry ? undefined : `book-${index + 1}`} className="min-w-0 scroll-mt-24">
     {available ? <Link href={`/books/${book.slug}/`} prefetch={false} className={`${className} transition-colors hover:border-brand/40 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand/20`} aria-label={`打开《${book.title}》`}>{content}</Link>
       : <div className={className}>{content}</div>}

@@ -26,13 +26,13 @@ export default function BookCard({
       data-home-item-slug={analyticsPosition ? book.slug : undefined}
       data-home-position={analyticsPosition}
       className={isLatestLayout
-        ? 'group relative grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 border-b border-[#e4dccf] py-3.5 md:flex md:min-h-[168px] md:flex-col md:items-start md:gap-2.5 md:rounded-lg md:border md:border-[rgba(79,58,35,0.14)] md:bg-(--color-surface) md:p-4 surface-card-hover'
+        ? 'group relative grid w-full grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 border-b border-(--color-border) py-3.5 md:flex md:min-h-[168px] md:flex-col md:items-start md:gap-2.5 md:rounded-lg md:border md:border-(--color-card-border) md:bg-(--color-surface) md:p-4 surface-card-hover'
         : 'group surface-card surface-card-hover relative flex min-h-[168px] w-40 flex-shrink-0 flex-col gap-2.5 p-4 md:w-48'}
     >
       {isNew && (
         <span className={isLatestLayout
-          ? 'absolute right-2 top-0 rounded bg-stone-900 px-1.5 py-0.5 text-[10px] font-black leading-none tracking-wide text-[#fffdf8] md:right-3 md:top-3'
-          : 'absolute right-3 top-3 rounded bg-stone-900 px-1.5 py-0.5 text-[10px] font-black leading-none tracking-wide text-[#fffdf8]'}
+          ? 'absolute right-2 top-0 rounded bg-(--color-cta-bg) px-1.5 py-0.5 text-[10px] font-black leading-none tracking-wide text-(--color-cta-text) md:right-3 md:top-3'
+          : 'absolute right-3 top-3 rounded bg-(--color-cta-bg) px-1.5 py-0.5 text-[10px] font-black leading-none tracking-wide text-(--color-cta-text)'}
         >
           NEW
         </span>

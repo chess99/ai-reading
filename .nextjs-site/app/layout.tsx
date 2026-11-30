@@ -6,6 +6,7 @@ import GoogleAnalytics from '@/components/GoogleAnalytics';
 import { BASE_URL } from '@/lib/config';
 import { BRAND_NAME, SITE_DESCRIPTION, SITE_TITLE } from '@/lib/brand';
 import { appVersion, buildVersion, libraryVersion } from '@/lib/build-info';
+import { PREFERENCES_INIT_SCRIPT } from '@/lib/reading-preferences';
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   viewportFit: 'cover',
-  colorScheme: 'light',
+  colorScheme: 'light dark',
   themeColor: '#fffdf8',
 };
 
@@ -57,8 +58,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="zh-CN">
+    <html lang="zh-CN" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: PREFERENCES_INIT_SCRIPT }} />
         <meta name="ai-reading-build" content={buildVersion} />
         <meta name="ai-reading-app" content={appVersion} />
         <meta name="ai-reading-library" content={libraryVersion} />

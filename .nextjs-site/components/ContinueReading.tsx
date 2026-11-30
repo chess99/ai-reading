@@ -46,14 +46,14 @@ export default function ContinueReading() {
 
   return (
     <div className="mb-4 md:mb-8">
-      <div className="overflow-hidden rounded-xl border border-[#e4dccf] bg-[#f5efe4]">
+      <div className="overflow-hidden rounded-xl border border-(--color-border) bg-(--color-surface-muted)">
 
         {/* 主行 */}
         <Link
           href={`/books/${current.bookSlug}`}
           data-home-item-slug={current.bookSlug}
           data-home-position="1"
-          className="flex items-center gap-3.5 p-4 md:p-5 group transition-colors duration-150 hover:bg-[#efe7d8]/55"
+          className="flex items-center gap-3.5 p-4 md:p-5 group transition-colors duration-150 hover:bg-(--color-field-hover)/55"
           onClick={handleMainClick}
         >
           {/* Icon */}
@@ -100,13 +100,13 @@ export default function ContinueReading() {
         {rest.length > 0 && (
           <>
             <button
-              className="min-h-11 w-full flex items-center justify-between px-5 md:px-6 py-2 border-t border-[#e4dccf] text-left hover:bg-[#efe7d8]/60 transition-colors"
+              className="min-h-11 w-full flex items-center justify-between px-5 md:px-6 py-2 border-t border-(--color-border) text-left hover:bg-(--color-field-hover)/60 transition-colors"
               onClick={() => setIsOpen(v => !v)}
               aria-expanded={isOpen}
             >
               <span className="text-xs text-stone-600 flex items-center gap-2">
                 最近读过
-                <span className="bg-[#e8decb]/70 text-stone-700 text-[10px] font-semibold px-1.5 py-0.5 rounded">
+                <span className="bg-(--color-field-hover) text-stone-700 text-[10px] font-semibold px-1.5 py-0.5 rounded">
                   +{rest.length}
                 </span>
               </span>
@@ -132,7 +132,7 @@ export default function ContinueReading() {
                     key={item.bookSlug}
                     data-home-item-slug={item.bookSlug}
                     data-home-position={index + 2}
-                    className="flex items-center gap-3 px-3 py-2 rounded-md text-left hover:bg-[#efe7d8]/70 hover:translate-x-0.5 transition-all group/item w-full"
+                    className="flex items-center gap-3 px-3 py-2 rounded-md text-left hover:bg-(--color-field-hover)/70 hover:translate-x-0.5 transition-all group/item w-full"
                     onClick={() => handleHistoryClick(item)}
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-brand/45 flex-shrink-0" />

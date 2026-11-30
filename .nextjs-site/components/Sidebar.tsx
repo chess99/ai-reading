@@ -75,7 +75,7 @@ export default function Sidebar({ isOpen, onClose, docked }: SidebarProps) {
 
   const content = <>
       {/* Tab Navigation */}
-      <div className="grid grid-cols-2 gap-1 border-b border-stone-200 bg-[#fffdf8] p-2">
+      <div className="grid grid-cols-2 gap-1 border-b border-stone-200 bg-(--color-surface) p-2">
         <button
           onClick={() => setActiveTab('files')}
           aria-pressed={activeTab === 'files'}
@@ -181,7 +181,7 @@ export default function Sidebar({ isOpen, onClose, docked }: SidebarProps) {
     </>;
 
   if (docked) return isOpen ? (
-    <aside id="library-sidebar" aria-label="书库索引" className="flex h-full w-72 flex-col border-r border-stone-200/90 bg-[#fffdf8]">
+    <aside id="library-sidebar" aria-label="书库索引" className="flex h-full w-72 flex-col border-r border-stone-200/90 bg-(--color-surface)">
       <header className="flex items-center justify-between border-b border-stone-200 px-4 py-3">
         <h2 className="text-lg font-black text-stone-950">书库索引</h2>
         <button onClick={onClose} className="touch-icon hover:bg-stone-100" aria-label="收起书库">

@@ -5,6 +5,16 @@ import Link from 'next/link';
 import { ReadingEvents } from '@/lib/analytics';
 import { BRAND_NAME } from '@/lib/brand';
 import { requestUpdateCheck } from '@/lib/pwa-updates';
+import {
+  applyPreferences,
+  DEFAULT_PREFERENCES,
+  FontSizePreference,
+  PREFERENCES_CHANGE_EVENT,
+  readPreferences,
+  ReadingPreferences,
+  savePreferences,
+  ThemePreference,
+} from '@/lib/reading-preferences';
 
 interface SettingsContentProps {
   onNavigate?: () => void;
@@ -14,6 +24,19 @@ interface BuildManifest {
   booksCount?: number;
   books?: Record<string, unknown>;
 }
+
+const themeOptions: Array<{ value: ThemePreference; label: string }> = [
+  { value: 'light', label: '暖纸浅色' },
+  { value: 'dark', label: '夜间深色' },
+  { value: 'system', label: '跟随系统' },
+];
+
+const fontSizeOptions: Array<{ value: FontSizePreference; label: string }> = [
+  { value: 'sm', label: '小' },
+  { value: 'md', label: '标准' },
+  { value: 'lg', label: '大' },
+  { value: 'xl', label: '特大' },
+];
 
 const feedbackIssueUrl =
   'https://github.com/chess99/ai-reading/issues/new?' +
@@ -34,13 +57,35 @@ const feedbackIssueUrl =
   }).toString();
 
 export default function SettingsContent({ onNavigate }: SettingsContentProps) {
+  const [preferences, setPreferences] = useState<ReadingPreferences>(DEFAULT_PREFERENCES);
   const [offlineMode, setOfflineMode] = useState(false);
+  const [offlineStatus, setOfflineStatus] = useState('');
   const [isPrefetching, setIsPrefetching] = useState(false);
   const [cachedCount, setCachedCount] = useState(0);
   const [bookCount, setBookCount] = useState(0);
   const [prefetchProgress, setPrefetchProgress] = useState(0);
+  const [confirmClearCache, setConfirmClearCache] = useState(false);
+  const [storageStatus, setStorageStatus] = useState('');
   const [isCheckingUpdate, setIsCheckingUpdate] = useState(false);
   const [updateStatus, setUpdateStatus] = useState('');
+
+  useEffect(() => {
+    const syncPrefs = () => setPreferences(readPreferences());
+    syncPrefs();
+    window.addEventListener(PREFERENCES_CHANGE_EVENT, syncPrefs);
+    window.addEventListener('storage', syncPrefs);
+    return () => {
+      window.removeEventListener(PREFERENCES_CHANGE_EVENT, syncPrefs);
+      window.removeEventListener('storage', syncPrefs);
+    };
+  }, []);
+
+  const updatePreferences = (patch: Partial<ReadingPreferences>) => {
+    const next: ReadingPreferences = { ...preferences, ...patch };
+    setPreferences(next);
+    savePreferences(next);
+    applyPreferences(next);
+  };
 
   const handleCheckUpdate = async () => {
     setIsCheckingUpdate(true);
@@ -87,6 +132,11 @@ export default function SettingsContent({ onNavigate }: SettingsContentProps) {
 
   const handleOfflineModeToggle = async () => {
     const newValue = !offlineMode;
+    setOfflineStatus('');
+    if (newValue && !navigator.serviceWorker?.controller) {
+      setOfflineStatus('Service Worker 未就绪，请刷新页面后重试');
+      return;
+    }
     setOfflineMode(newValue);
     localStorage.setItem('offline-mode', String(newValue));
     ReadingEvents.trackOfflineMode(newValue);
@@ -94,8 +144,8 @@ export default function SettingsContent({ onNavigate }: SettingsContentProps) {
   };
 
   const prefetchAllBooks = async () => {
-    if (!navigator.serviceWorker.controller) {
-      alert('Service Worker 未就绪，请刷新页面后重试');
+    if (!navigator.serviceWorker?.controller) {
+      setOfflineStatus('Service Worker 未就绪，请刷新页面后重试');
       return;
     }
     setIsPrefetching(true);
@@ -121,20 +171,82 @@ export default function SettingsContent({ onNavigate }: SettingsContentProps) {
     setTimeout(checkCachedBooks, 1000);
   };
 
-  const handleClearCache = async () => {
-    if (!confirm('确定要清除所有缓存吗？这将删除所有已下载的书籍。')) return;
+  const executeClearCache = async () => {
     try {
       const cacheNames = await caches.keys();
       await Promise.all(cacheNames.map(name => caches.delete(name)));
       setCachedCount(0);
-      alert('缓存已清除');
+      setConfirmClearCache(false);
+      setStorageStatus('缓存已清除');
     } catch {
-      alert('清除缓存失败');
+      setConfirmClearCache(false);
+      setStorageStatus('清除缓存失败');
     }
   };
 
   return (
     <div>
+      {/* 阅读外观 */}
+      <div className="settings-section">
+        <h2 className="font-bold text-stone-950 mb-3">阅读外观</h2>
+
+        <div className="space-y-4">
+          <div>
+            <p className="text-sm font-medium text-stone-700 mb-2">界面主题</p>
+            <div role="group" aria-label="界面主题" className="grid grid-cols-3 gap-2">
+              {themeOptions.map(option => {
+                const active = preferences.theme === option.value;
+                return (
+                  <button
+                    key={option.value}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => updatePreferences({ theme: option.value })}
+                    className={`min-h-10 rounded-lg border px-3 text-sm font-semibold transition-colors ${
+                      active
+                        ? 'border-brand/50 bg-brand/12 text-brand'
+                        : 'border-(--color-border) bg-(--color-surface) text-stone-700 hover:bg-(--color-surface-muted)'
+                    }`}
+                  >
+                    {option.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div>
+            <p className="text-sm font-medium text-stone-700 mb-2">正文字号</p>
+            <div role="group" aria-label="正文字号" className="grid grid-cols-4 gap-2">
+              {fontSizeOptions.map(option => {
+                const active = preferences.fontSize === option.value;
+                return (
+                  <button
+                    key={option.value}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => updatePreferences({ fontSize: option.value })}
+                    className={`min-h-10 rounded-lg border px-2 text-sm font-semibold transition-colors ${
+                      active
+                        ? 'border-brand/50 bg-brand/12 text-brand'
+                        : 'border-(--color-border) bg-(--color-surface) text-stone-700 hover:bg-(--color-surface-muted)'
+                    }`}
+                  >
+                    {option.label}
+                  </button>
+                );
+              })}
+            </div>
+            <p
+              className="mt-3 rounded-lg bg-(--color-field) px-3.5 py-2.5 text-stone-700"
+              style={{ fontSize: 'var(--reader-font-size)', lineHeight: 'var(--reader-line-height)' }}
+            >
+              阅读时，清晰的版面与合眼的字距能让人更久地留在思考里。
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* 离线模式 */}
       <div className="settings-section">
         <div className="flex items-start justify-between mb-3">
@@ -155,6 +267,9 @@ export default function SettingsContent({ onNavigate }: SettingsContentProps) {
             <span className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${offlineMode ? 'translate-x-6' : 'translate-x-1'}`} />
           </button>
         </div>
+        {offlineStatus && (
+          <p role="status" className="mb-3 text-sm font-medium text-brand">{offlineStatus}</p>
+        )}
         {isPrefetching && (
           <div className="mt-3">
             <div className="flex items-center justify-between text-sm text-stone-600 mb-2">
@@ -180,12 +295,38 @@ export default function SettingsContent({ onNavigate }: SettingsContentProps) {
       {/* 存储管理 */}
       <div className="settings-section">
         <h2 className="font-bold text-stone-950 mb-3">存储管理</h2>
-        <button
-          onClick={handleClearCache}
-          className="min-h-11 px-4 py-2 border border-[#e4dccf] text-stone-700 rounded-lg font-semibold hover:bg-(--color-surface-muted) transition-colors active:scale-[0.99]"
-        >
-          清除所有缓存
-        </button>
+        {confirmClearCache ? (
+          <div className="rounded-lg border border-(--color-border) bg-(--color-field) p-3.5">
+            <p className="text-sm font-medium text-stone-800 mb-3">确定要清除所有缓存吗？这将删除所有已下载的离线书籍。</p>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={executeClearCache}
+                className="min-h-10 rounded-lg bg-(--color-cta-bg) px-4 text-sm font-semibold text-(--color-cta-text) transition-opacity hover:opacity-85"
+              >
+                确认清除
+              </button>
+              <button
+                type="button"
+                onClick={() => setConfirmClearCache(false)}
+                className="min-h-10 rounded-lg border border-(--color-border) bg-(--color-surface) px-4 text-sm font-semibold text-stone-700 hover:bg-(--color-surface-muted)"
+              >
+                取消
+              </button>
+            </div>
+          </div>
+        ) : (
+          <button
+            type="button"
+            onClick={() => { setStorageStatus(''); setConfirmClearCache(true); }}
+            className="min-h-11 px-4 py-2 border border-(--color-border) text-stone-700 rounded-lg font-semibold hover:bg-(--color-surface-muted) transition-colors active:scale-[0.99]"
+          >
+            清除所有缓存
+          </button>
+        )}
+        {storageStatus && (
+          <p role="status" className="mt-2.5 text-sm text-stone-600">{storageStatus}</p>
+        )}
       </div>
 
       {/* 反馈与补充 */}
@@ -199,7 +340,7 @@ export default function SettingsContent({ onNavigate }: SettingsContentProps) {
             href="/request-book"
             prefetch={false}
             onClick={onNavigate}
-            className="inline-flex min-h-11 items-center rounded-lg bg-stone-900 px-4 text-sm font-semibold text-white hover:bg-stone-700"
+            className="inline-flex min-h-11 items-center rounded-lg bg-(--color-cta-bg) px-4 text-sm font-semibold text-(--color-cta-text) transition-opacity hover:opacity-85"
           >
             申请加入书库
           </Link>
@@ -218,14 +359,14 @@ export default function SettingsContent({ onNavigate }: SettingsContentProps) {
       {/* 站点信息 */}
       <div className="settings-section">
         <h2 className="font-bold text-stone-950 mb-3">站点信息</h2>
-        <div className="divide-y divide-[#e4dccf] text-sm">
+        <div className="divide-y divide-(--color-border) text-sm">
           <div className="flex items-center justify-between gap-3 py-2.5">
             <div>
               <p className="font-semibold text-stone-950">版本更新</p>
               <p aria-live="polite" className="mt-0.5 leading-5 text-stone-500">{updateStatus || '检查最新内容和版本'}</p>
             </div>
             <button onClick={handleCheckUpdate} disabled={isCheckingUpdate}
-              className="min-h-11 shrink-0 rounded-lg border border-[#e4dccf] px-3 font-semibold text-stone-700 hover:bg-(--color-surface-muted) disabled:opacity-50">
+              className="min-h-11 shrink-0 rounded-lg border border-(--color-border) px-3 font-semibold text-stone-700 hover:bg-(--color-surface-muted) disabled:opacity-50">
               {isCheckingUpdate ? '检查中…' : '检查更新'}
             </button>
           </div>

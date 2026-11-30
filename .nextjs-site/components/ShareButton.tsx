@@ -60,7 +60,7 @@ export default function ShareButton({
         {showLabel && <span>{label}</span>}
       </button>
       {copied && (
-        <span className="absolute right-0 top-full mt-2 whitespace-nowrap rounded-md border border-stone-200 bg-[#fffdf8] px-2.5 py-1.5 text-xs font-semibold text-stone-700 shadow-sm">
+        <span className="absolute right-0 top-full mt-2 whitespace-nowrap rounded-md border border-stone-200 bg-(--color-surface) px-2.5 py-1.5 text-xs font-semibold text-stone-700 shadow-sm">
           链接已复制
         </span>
       )}
