@@ -46,6 +46,7 @@ interface FulltextSnapshot {
 }
 
 let cachedFulltextSnapshot: FulltextSnapshot | null = null;
+let cachedCountResults: { query: string; results: PagefindResult[] } | null = null;
 
 function saveSnapshotIfSettled(session: SearchSession, state: SearchState) {
   if (session.signal.aborted || state.query !== session.query) return;
@@ -169,11 +170,18 @@ export function useFulltextSearch(query: string, enabled: boolean) {
     setIsSearching(true);
     const timer = setTimeout(async () => {
       try {
-        const pagefind = await getPagefind();
-        if (controller.signal.aborted) return;
-        setIsIndexReady(true);
-        const results = await searchFulltext(pagefind, query);
-        if (controller.signal.aborted) return;
+        let results: PagefindResult[];
+        if (cachedCountResults?.query === query) {
+          results = cachedCountResults.results;
+          setIsIndexReady(true);
+        } else {
+          const pagefind = await getPagefind();
+          if (controller.signal.aborted) return;
+          setIsIndexReady(true);
+          results = await searchFulltext(pagefind, query);
+          if (controller.signal.aborted) return;
+          cachedCountResults = { query, results };
+        }
         const session: SearchSession = { query, results, cursor: 0, failedIds: new Set(), inFlight: false, signal: controller.signal };
         sessionRef.current = session;
         const initialState = { query, entries: [], total: results.length, phraseCount: results.filter(result => result.phraseMatch).length };
@@ -217,7 +225,40 @@ export function useFulltextSearch(query: string, enabled: boolean) {
     retryFailed: () => loadMore(true),
     retrySearch: () => {
       cachedFulltextSnapshot = null;
+      cachedCountResults = null;
       setRetry(value => value + 1);
     },
   };
+}
+
+export function useFulltextCount(query: string, enabled: boolean): number | null {
+  const [countState, setCountState] = useState<{ query: string; count: number } | null>(null);
+
+  useEffect(() => {
+    if (!enabled || !query) return;
+    if (cachedFulltextSnapshot?.query === query || cachedCountResults?.query === query) return;
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const pagefind = await getPagefind();
+        if (controller.signal.aborted) return;
+        const results = await searchFulltext(pagefind, query);
+        if (controller.signal.aborted) return;
+        cachedCountResults = { query, results };
+        setCountState({ query, count: results.length });
+      } catch {
+        // 静默忽略后台计数失败，由用户切到正文时正常提示与重试。
+      }
+    }, 250);
+    return () => {
+      controller.abort();
+      clearTimeout(timer);
+    };
+  }, [query, enabled]);
+
+  if (!enabled || !query) return null;
+  if (cachedFulltextSnapshot?.query === query) return cachedFulltextSnapshot.state.total;
+  if (cachedCountResults?.query === query) return cachedCountResults.results.length;
+  if (countState?.query === query) return countState.count;
+  return null;
 }
