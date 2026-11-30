@@ -68,7 +68,7 @@ export default function ListenPage() {
                     <CopyFeedButton value={feed.url} />
                     <a
                       href={feed.url}
-                      className="inline-flex items-center justify-center rounded-lg bg-stone-900 px-3 py-2 text-sm font-bold text-[#fffdf8] transition-colors hover:bg-stone-800"
+                      className="inline-flex items-center justify-center rounded-lg bg-(--color-cta-bg) px-3 py-2 text-sm font-bold text-(--color-cta-text) transition-colors hover:opacity-90"
                     >
                       打开 RSS
                     </a>
@@ -87,7 +87,7 @@ export default function ListenPage() {
             </p>
             <div className="flex flex-wrap gap-2">
               {clients.map(client => (
-                <span key={client} className="rounded-full border border-[rgba(79,58,35,0.14)] bg-(--color-field) px-3 py-1.5 text-sm font-semibold text-stone-700">
+                <span key={client} className="rounded-full border border-(--color-card-border) bg-(--color-field) px-3 py-1.5 text-sm font-semibold text-stone-700">
                   {client}
                 </span>
               ))}
@@ -107,7 +107,7 @@ export default function ListenPage() {
               <CopyFeedButton value={opmlUrl} />
               <a
                 href={opmlUrl}
-                className="inline-flex items-center justify-center rounded-lg bg-stone-900 px-3 py-2 text-sm font-bold text-[#fffdf8] transition-colors hover:bg-stone-800"
+                className="inline-flex items-center justify-center rounded-lg bg-(--color-cta-bg) px-3 py-2 text-sm font-bold text-(--color-cta-text) transition-colors hover:opacity-90"
               >
                 下载 OPML
               </a>

@@ -165,7 +165,7 @@ export default function UpdateNotification() {
         {error && <p role="alert" className="mt-2 text-sm text-red-700">{error}</p>}
         <div className="mt-3 flex gap-2">
           <button onClick={handleUpdate} disabled={isUpdating}
-            className="min-h-11 flex-1 rounded-lg bg-stone-900 px-4 py-2 text-sm font-semibold text-[#fffdf8] hover:bg-stone-800 disabled:opacity-50">
+            className="min-h-11 flex-1 rounded-lg bg-(--color-cta-bg) px-4 py-2 text-sm font-semibold text-(--color-cta-text) hover:opacity-90 disabled:opacity-50">
             {isUpdating ? '正在更新…' : isReading ? '更新并继续阅读' : '刷新查看'}
           </button>
           <button disabled={isUpdating} onClick={() => {

@@ -96,7 +96,7 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
               className={`inline-flex h-10 items-center gap-2 rounded-lg border px-3 text-sm transition-colors lg:w-52 xl:w-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 ${
                 searchCurrent
                   ? 'border-brand/40 bg-brand/10 text-brand font-semibold'
-                  : 'border-[rgba(79,58,35,0.14)] bg-(--color-field) text-stone-500 hover:border-brand/35 hover:bg-[#efe8dc] hover:text-stone-700'
+                  : 'border-(--color-card-border) bg-(--color-field) text-stone-500 hover:border-brand/35 hover:bg-(--color-field-hover) hover:text-stone-700'
               }`}
             >
               <SearchIcon className="h-4 w-4 shrink-0" />
@@ -106,8 +106,8 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
                 aria-hidden="true"
                 className={`hidden lg:inline-flex items-center rounded border px-1.5 py-0.5 font-mono text-[11px] leading-none ${
                   searchCurrent
-                    ? 'border-brand/30 bg-[#fffdf8]/75 text-brand'
-                    : 'border-[rgba(79,58,35,0.14)] bg-(--color-surface) text-stone-400'
+                    ? 'border-brand/30 bg-(--color-surface)/75 text-brand'
+                    : 'border-(--color-card-border) bg-(--color-surface) text-stone-400'
                 }`}
               >
                 /

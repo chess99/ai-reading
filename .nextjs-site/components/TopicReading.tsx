@@ -28,7 +28,7 @@ export default function TopicReading({ topics }: TopicReadingProps) {
             href="/topics"
             prefetch={false}
             data-home-item-slug="all-topics"
-            className="group flex min-w-[144px] md:min-w-[160px] flex-col justify-center rounded-lg border border-dashed border-brand/30 bg-[#fffdf8]/70 px-4 py-5 transition-all duration-200 hover:border-brand/55 hover:bg-brand/10"
+            className="group flex min-w-[144px] md:min-w-[160px] flex-col justify-center rounded-lg border border-dashed border-brand/30 bg-(--color-surface)/70 px-4 py-5 transition-all duration-200 hover:border-brand/55 hover:bg-brand/10"
             aria-label="查看全部主题阅读"
           >
             <span className="text-sm font-black tracking-tight text-stone-950 transition-colors group-hover:text-brand">

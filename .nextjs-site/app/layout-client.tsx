@@ -10,6 +10,7 @@ import SettingsDialog from '@/components/SettingsDialog';
 import { BookTocProvider } from '@/components/BookTocContext';
 import { updateNavigationHistory } from '@/lib/navigation-history';
 import { hasReadingTarget } from '@/lib/reading-position';
+import { applyPreferences, readPreferences, subscribeSystemTheme } from '@/lib/reading-preferences';
 import { useReadingPosition } from '@/hooks/use-reading-position';
 import { useMediaQuery } from '@/hooks/use-media-query';
 
@@ -195,6 +196,16 @@ export default function LayoutClient({ children }: LayoutClientProps) {
 
   useEffect(() => { setLibraryDrawerOpen(false); }, [pathname, isSidebarDocked]);
   useEffect(() => { setIsTocOpen(false); }, [pathname]);
+  useEffect(() => {
+    const sync = () => { applyPreferences(readPreferences()); };
+    sync();
+    const unsubscribe = subscribeSystemTheme(sync);
+    window.addEventListener('storage', sync);
+    return () => {
+      unsubscribe();
+      window.removeEventListener('storage', sync);
+    };
+  }, []);
 
   const toggleToc = useCallback(() => setIsTocOpen(open => !open), []);
   const bookTocValue = useMemo(() => ({ isTocOpen, setIsTocOpen, toggleToc }), [isTocOpen, toggleToc]);

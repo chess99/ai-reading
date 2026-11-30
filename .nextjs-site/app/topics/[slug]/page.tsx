@@ -90,7 +90,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
       <div className="topic-reading-layout">
         <div className="min-w-0 flex-1">
           <section data-pagefind-body className="reader-card surface-card">
-            <header className="border-b border-[#e4dccf] pb-6">
+            <header className="border-b border-(--color-border) pb-6">
               <p data-pagefind-ignore className="mb-3 text-xs font-bold text-brand">{topic.domains.join(' · ')} <span className="mx-2 text-stone-300">/</span> {TOPIC_MODE_LABELS[topic.mode]}</p>
               <div className="flex items-start justify-between gap-4">
                 <h1 data-pagefind-meta="title" data-pagefind-weight="5" className="page-title break-words">{topic.title}</h1>
@@ -101,7 +101,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
               <p className="mt-4 text-base leading-7 text-stone-600">{topic.description}</p>
               <p className="mt-4 text-xs text-stone-500">书单 {topic.bookCount} 本 · 解读 {topic.availableCount} 本可读</p>
             </header>
-            <section aria-labelledby="starting-books" className="my-7 rounded-xl border border-[#e4dccf] bg-(--color-surface-muted)/60 p-4 md:p-5">
+            <section aria-labelledby="starting-books" className="my-7 rounded-xl border border-(--color-border) bg-(--color-surface-muted)/60 p-4 md:p-5">
               <h2 id="starting-books" className="text-lg font-black text-stone-950">从这里开始</h2>
               <p className="mb-4 mt-2 text-sm leading-6 text-stone-600">{topic.entry}</p>
               <div className={`grid gap-3 ${starters.length > 1 ? 'sm:grid-cols-2' : ''}`}>

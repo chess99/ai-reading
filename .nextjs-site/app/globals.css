@@ -17,9 +17,50 @@
   --color-surface: #fffdf8;
   --color-surface-muted: #f5efe4;
   --color-field: #f4efe6;
+  --color-field-hover: #efe8dc;
+  --color-card-border: rgba(79, 58, 35, 0.14);
+  --color-cta-bg: #25211d;
+  --color-cta-text: #fffdf8;
+  --reader-font-size: 1.0625rem;
+  --reader-line-height: 1.9;
   --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-fast: 180ms;
   --dur-medium: 260ms;
+}
+
+html[data-font-size="sm"] { --reader-font-size: 0.9375rem; --reader-line-height: 1.8; }
+html[data-font-size="md"] { --reader-font-size: 1.0625rem; --reader-line-height: 1.9; }
+html[data-font-size="lg"] { --reader-font-size: 1.1875rem; --reader-line-height: 1.9; }
+html[data-font-size="xl"] { --reader-font-size: 1.3125rem; --reader-line-height: 1.95; }
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-brand: #d4a259;
+  --color-brand-dark: #e6bc7c;
+  --color-ink: #efeae2;
+  --color-ink-strong: #f5f0e8;
+  --color-text-strong: #f5f0e8;
+  --color-text: #d6cfc5;
+  --color-text-muted: #9c9387;
+  --color-border: #363029;
+  --color-surface: #191714;
+  --color-surface-muted: #24201b;
+  --color-field: #26221d;
+  --color-field-hover: #302b24;
+  --color-card-border: rgba(235, 222, 200, 0.14);
+  --color-cta-bg: #e7dfd3;
+  --color-cta-text: #191714;
+  --color-stone-50: #221f1a;
+  --color-stone-100: #2a2620;
+  --color-stone-200: #363029;
+  --color-stone-300: #4d453b;
+  --color-stone-400: #8c8378;
+  --color-stone-500: #a49b8f;
+  --color-stone-600: #bfb7ab;
+  --color-stone-700: #d6cfc5;
+  --color-stone-800: #e5ded4;
+  --color-stone-900: #f0eae0;
+  --color-stone-950: #f8f4ed;
 }
 
 @keyframes fadeIn {
@@ -132,14 +173,17 @@ a, button, input, select {
   overflow-wrap: anywhere;
   font-size: 0.875rem;
   line-height: 1.5;
-  color: #57534e;
+  color: var(--color-stone-600, #57534e);
 }
-.toc-item:hover { background: #f4efe6; }
+.toc-item:hover { background: var(--color-field); }
 .toc-item-active {
   border-left-color: var(--color-brand);
   background: rgba(154, 107, 47, 0.1);
   color: var(--color-brand-dark);
   font-weight: 600;
+}
+html[data-theme="dark"] .toc-item-active {
+  background: rgba(212, 162, 89, 0.14);
 }
 .toc-item:focus-visible,
 .touch-icon:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
@@ -301,16 +345,21 @@ a, button, input, select {
 @layer components {
   .surface-card {
     @apply rounded-lg border;
-    border-color: rgba(79, 58, 35, 0.14);
+    border-color: var(--color-card-border);
     background: var(--color-surface);
   }
 }
 
 .surface-floating {
-  border: 1px solid rgba(79, 58, 35, 0.16);
+  border: 1px solid var(--color-card-border);
   background: rgba(255, 253, 248, 0.96);
   box-shadow: 0 24px 50px -26px rgba(79, 58, 35, 0.55);
   backdrop-filter: blur(12px);
+}
+
+html[data-theme="dark"] .surface-floating {
+  background: rgba(34, 30, 25, 0.96);
+  box-shadow: 0 24px 50px -24px rgba(0, 0, 0, 0.78);
 }
 
 .surface-card-hover {
@@ -325,6 +374,9 @@ a, button, input, select {
   .surface-card-hover:hover {
     border-color: rgba(154, 107, 47, 0.34);
     background-color: var(--color-surface-muted);
+  }
+  html[data-theme="dark"] .surface-card-hover:hover {
+    border-color: rgba(212, 162, 89, 0.42);
   }
 }
 
@@ -347,16 +399,16 @@ a, button, input, select {
 
 @media (hover: hover) {
   .btn-outline-brand:hover {
-    background: #2b2a26;
-    color: #fffdf8;
+    background: var(--color-cta-bg);
+    color: var(--color-cta-text);
     transform: translateY(-1px);
     box-shadow: 0 14px 28px -18px rgba(43, 42, 38, 0.8);
   }
 }
 
 .btn-outline-brand:active {
-  background: #2b2a26;
-  color: #fffdf8;
+  background: var(--color-cta-bg);
+  color: var(--color-cta-text);
   transform: scale(0.985);
 }
 
@@ -367,7 +419,7 @@ a, button, input, select {
 
 .input-brand {
   @apply w-full h-11 pl-[44px] pr-4 rounded-lg border text-base font-medium outline-none transition-all;
-  border-color: rgba(79, 58, 35, 0.14);
+  border-color: var(--color-card-border);
   background: var(--color-field);
 }
 
@@ -389,11 +441,20 @@ a, button, input, select {
   color: var(--color-brand);
 }
 
+html[data-theme="dark"] .chip-brand {
+  background: rgba(212, 162, 89, 0.16);
+}
+
 .chip-muted {
   @apply px-2.5 py-1 text-xs md:text-sm;
   border-radius: 8px;
   background: rgba(79, 58, 35, 0.08);
   color: #6f6254;
+}
+
+html[data-theme="dark"] .chip-muted {
+  background: rgba(235, 222, 200, 0.1);
+  color: #b8afa2;
 }
 
 .chip-info {
@@ -423,7 +484,7 @@ a, button, input, select {
 }
 
 .sidebar-tag-button {
-  @apply px-3 py-1.5 text-sm rounded-md transition-colors bg-stone-100 text-stone-700 hover:bg-stone-900 hover:text-white;
+  @apply px-3 py-1.5 text-sm rounded-md transition-colors bg-stone-100 text-stone-700 hover:bg-stone-900 hover:text-stone-50;
 }
 
 .section-title {
@@ -503,6 +564,23 @@ a, button, input, select {
   border-radius: 2px;
 }
 
+html[data-theme="dark"] .search-excerpt mark {
+  background-color: rgba(212, 162, 89, 0.28);
+  color: #f6dcb2;
+}
+
+html[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #464038;
+}
+
+html[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: #5e564c;
+}
+
+html[data-theme="dark"] .app-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+}
+
 /* Markdown 内容样式优化 */
 .markdown-content {
   @apply leading-relaxed;
@@ -549,6 +627,14 @@ a, button, input, select {
   scroll-margin-top: 100px;
 }
 
+html[data-theme="dark"] .markdown-content h3 {
+  color: #ece6dc;
+}
+
+html[data-theme="dark"] .markdown-content h4 {
+  color: #ddd5ca;
+}
+
 /* 标题后紧跟标题时减少上边距 */
 .markdown-content h1 + h2,
 .markdown-content h2 + h3,
@@ -558,8 +644,9 @@ a, button, input, select {
 
 /* 段落样式 */
 .markdown-content p {
-  @apply mb-6 leading-8;
-  font-size: 1.0625rem;
+  @apply mb-6;
+  font-size: var(--reader-font-size);
+  line-height: var(--reader-line-height);
 }
 
 /* 列表样式 */
@@ -577,8 +664,8 @@ a, button, input, select {
 }
 
 .markdown-content li {
-  @apply leading-7 md:leading-8;
-  font-size: 1.0625rem;
+  font-size: var(--reader-font-size);
+  line-height: var(--reader-line-height);
   padding-left: 0.5rem;
 }
 
@@ -636,6 +723,11 @@ a, button, input, select {
   border-left-color: var(--color-brand);
   background: #f8f3ea;
   color: #6f6254;
+}
+
+html[data-theme="dark"] .markdown-content blockquote {
+  background: #221f1a;
+  color: #bfb7ab;
 }
 
 .markdown-content blockquote p {
@@ -699,6 +791,11 @@ a, button, input, select {
   background: #fffdf8;
 }
 
+html[data-theme="dark"] .markdown-table-wrapper {
+  border-color: rgba(235, 222, 200, 0.16);
+  background: #1e1b17;
+}
+
 .markdown-content table {
   width: 100%;
   min-width: 100%;
@@ -710,6 +807,10 @@ a, button, input, select {
   background: linear-gradient(to bottom, rgba(244, 239, 230, 0.92), rgba(244, 239, 230, 0.72));
 }
 
+html[data-theme="dark"] .markdown-content thead {
+  background: linear-gradient(to bottom, rgba(42, 38, 32, 0.95), rgba(34, 30, 25, 0.85));
+}
+
 .markdown-content th {
   @apply px-4 py-3 text-left font-semibold;
   color: #4f3a23;
@@ -717,9 +818,18 @@ a, button, input, select {
   white-space: nowrap;
 }
 
+html[data-theme="dark"] .markdown-content th {
+  color: #e6bc7c;
+  border-bottom-color: rgba(235, 222, 200, 0.22);
+}
+
 .markdown-content td {
   @apply px-4 py-3;
   border-bottom: 1px solid rgba(79, 58, 35, 0.12);
+}
+
+html[data-theme="dark"] .markdown-content td {
+  border-bottom-color: rgba(235, 222, 200, 0.1);
 }
 
 .markdown-content tbody tr {

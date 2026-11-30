@@ -80,7 +80,7 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                 <span data-pagefind-ignore className="hidden shrink-0 md:inline-flex">
                   <ShareButton
                     shareConfig={{ title: bookTitle, text: bookShareDescription, url: pageUrl, eventAction: 'share_book', eventLabel: bookTitle }}
-                    className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e4dccf] px-3 text-sm font-semibold text-stone-700 transition-colors hover:border-brand/40 hover:text-brand"
+                    className="inline-flex h-10 items-center gap-2 rounded-lg border border-(--color-border) px-3 text-sm font-semibold text-stone-700 transition-colors hover:border-brand/40 hover:text-brand"
                     iconClassName="h-4 w-4"
                     showLabel
                   />
@@ -94,7 +94,7 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                       href={wereadUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-10 items-center rounded-md bg-stone-950 px-4 text-sm font-bold text-white transition-colors hover:bg-brand focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2"
+                      className="inline-flex min-h-10 items-center rounded-md bg-(--color-cta-bg) px-4 text-sm font-bold text-(--color-cta-text) transition-colors hover:bg-brand hover:text-white focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2"
                     >
                       微信读书看原书 ↗
                     </a>
@@ -123,7 +123,7 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                     key={tag}
                     href={`/search?q=${encodeURIComponent(tag)}&tab=books`}
                     prefetch={false}
-                    className="chip-brand hover:bg-brand hover:text-white transition-colors cursor-pointer text-sm"
+                    className="chip-brand hover:bg-brand hover:text-(--color-cta-text) transition-colors cursor-pointer text-sm"
                   >
                     {tag}
                   </Link>
@@ -137,7 +137,7 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                   href={shelfHref(categoryPath.join('/'))}
                   prefetch={false}
                   onClick={() => trackShelfStep('book_shelf_open', bookSlug, relatedTopicCount > 0)}
-                  className="group flex items-center justify-between gap-4 rounded-xl border border-[#e4dccf] bg-(--color-surface-muted)/45 px-4 py-3.5 transition-colors hover:border-brand/40 hover:bg-(--color-surface-muted)/80"
+                  className="group flex items-center justify-between gap-4 rounded-xl border border-(--color-border) bg-(--color-surface-muted)/45 px-4 py-3.5 transition-colors hover:border-brand/40 hover:bg-(--color-surface-muted)/80"
                 >
                   <div className="min-w-0">
                     <p className="text-xs font-semibold text-stone-500">
