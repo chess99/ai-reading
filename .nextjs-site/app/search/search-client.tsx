@@ -1,7 +1,7 @@
 'use client';
 
 import PageHeading from '@/components/PageHeading';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { BookMeta } from '@/lib/books';
@@ -28,6 +28,17 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
   const [isComposing, setIsComposing] = useState(false);
   const [showAllBooks, setShowAllBooks] = useState(false);
 
+  const lastQueryString = useRef(searchParams.toString());
+
+  // 同一路由内从书库抽屉进入搜索也要采用链接指定的词与范围。
+  useEffect(() => {
+    const incoming = searchParams.toString();
+    if (incoming === lastQueryString.current) return;
+    lastQueryString.current = incoming;
+    setKeyword(searchParams.get('q') ?? '');
+    setActiveTab(searchParams.get('tab') === 'fulltext' ? 'fulltext' : 'books');
+  }, [searchParams]);
+
   const trimmedKeyword = useMemo(() => keyword.trim(), [keyword]);
 
   useEffect(() => {
@@ -43,6 +54,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
     const nextUrl = `${window.location.pathname}${nextQuery ? `?${nextQuery}` : ''}`;
     const currentUrl = `${window.location.pathname}${window.location.search}`;
     if (nextUrl !== currentUrl) {
+      lastQueryString.current = nextQuery;
       window.history.replaceState(window.history.state, '', nextUrl);
     }
   }, [trimmedKeyword, activeTab, isComposing]);
@@ -87,7 +99,9 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
     [matchedBooks, showAllBooks]
   );
 
-  const fulltext = useFulltextSearch(trimmedKeyword, activeTab === 'fulltext' && !isComposing);
+  const inlineFulltext = activeTab === 'books' && !!trimmedKeyword && !isComposing && matchedBooks.length === 0;
+  const showFulltext = activeTab === 'fulltext' || inlineFulltext;
+  const fulltext = useFulltextSearch(trimmedKeyword, showFulltext && !isComposing);
   const { isSearching, isIndexReady, errorMessage } = fulltext;
   const isCurrentResult = fulltext.query === trimmedKeyword;
 
@@ -136,7 +150,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                   : 'text-stone-500 hover:text-stone-700'
               }`}
             >
-              {tab === 'books' ? '书名' : '正文'}
+              {tab === 'books' ? '书籍' : '正文'}
             </button>
           ))}
         </div>
@@ -185,32 +199,14 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                   </button>
                 )}
               </>
-            ) : (
-              <div className="text-center py-16">
-                <div className="icon-tile w-14 h-14 mx-auto mb-4">
-                  <SearchIcon className="w-7 h-7" />
-                </div>
-                <p className="px-4 text-stone-500 text-base md:text-lg">未找到匹配的书籍</p>
-                <p className="text-stone-400 text-sm mt-2 mb-5">试试其他关键词，在正文中查找，或提交一本想看的书。</p>
-                <div className="flex flex-wrap items-center justify-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setActiveTab('fulltext')}
-                    className="btn-outline-brand inline-flex items-center justify-center"
-                  >
-                    在正文中搜索「{trimmedKeyword}」
-                  </button>
-                  <Link href="/request-book" prefetch={false} className="inline-flex h-12 items-center justify-center rounded-lg border border-stone-200 px-5 font-semibold text-stone-700 transition-colors hover:border-brand/40 hover:text-brand">
-                    申请加入书库
-                  </Link>
-                </div>
-              </div>
-            )}
+            ) : inlineFulltext ? (
+              <p className="my-4 text-sm text-stone-600">没有匹配的书籍，以下为正文搜索结果。</p>
+            ) : null}
           </>
         )}
 
         {/* Fulltext tab */}
-        {activeTab === 'fulltext' && (
+        {showFulltext && (
           <>
             {isSearching && (
               <p className="text-sm text-stone-500 mt-3 mb-4">
@@ -297,6 +293,7 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                 </div>
                 <p className="px-4 text-stone-500 text-base md:text-lg">正文中未找到匹配内容</p>
                 <p className="text-stone-400 text-sm mt-2 mb-5">试试更短的关键词或其他表达。</p>
+                <Link href="/request-book" prefetch={false} className="btn-outline-brand">申请加入书库</Link>
               </div>
             ) : null}
           </>

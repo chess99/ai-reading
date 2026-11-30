@@ -1,5 +1,7 @@
 'use client';
 
+import FulltextSearchLink from '@/components/FulltextSearchLink';
+
 import { useState, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -255,6 +257,7 @@ export default function BookTree({ bookTree, allBooks = [], onBookClick, showFil
           ? filteredTree.map(node => renderNode(node, ''))
           : <p className="text-sm text-stone-400 text-center py-8">没有匹配的书籍</p>
         }
+        <FulltextSearchLink keyword={filterKeyword} onClick={onBookClick} />
       </div>
     </div>
   );

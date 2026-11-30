@@ -1,5 +1,7 @@
 'use client';
 
+import FulltextSearchLink from '@/components/FulltextSearchLink';
+
 import { useEffect, useMemo, useState } from 'react';
 import TopicCard from '@/components/TopicCard';
 import { CloseIcon, SearchIcon } from '@/components/Icons';
@@ -60,6 +62,7 @@ export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
           <button type="button" onClick={() => { setKeyword(''); setSelectedDomain('全部'); }} className="btn-outline-brand mt-5">清空筛选</button>
         </div>
       )}
+      <FulltextSearchLink keyword={keyword} />
     </section>
   );
 }
