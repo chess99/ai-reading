@@ -246,7 +246,8 @@ export default function LayoutClient({ children }: LayoutClientProps) {
           ref={mainRef}
           onScroll={saveCurrentScrollPosition}
           onClick={handleMainClick}
-          className="reading-workspace min-w-0 flex-1 overflow-auto overflow-x-hidden overscroll-contain pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0"
+          data-book-reader={isBookPage || undefined}
+          className="reading-workspace min-w-0 flex-1 overflow-auto overflow-x-hidden overscroll-contain pb-[calc(4rem+env(safe-area-inset-bottom))] data-book-reader:pb-[env(safe-area-inset-bottom)] md:pb-0 md:data-book-reader:pb-0"
         >
           <BookTocProvider value={bookTocValue}>
             {children}
@@ -254,7 +255,7 @@ export default function LayoutClient({ children }: LayoutClientProps) {
         </main>
       </div>
 
-      <BottomNav />
+      {!isBookPage && <BottomNav />}
       <UpdateNotification />
       <SettingsDialog isOpen={settingsOpen} onClose={() => setSettingsOpen(false)} />
     </div>
