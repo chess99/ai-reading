@@ -110,6 +110,26 @@ export function trackEvent(
   });
 }
 
+export type SearchScope = 'library' | 'sidebar' | 'topics' | 'books' | 'fulltext' | 'inline_fulltext';
+
+export function trackSearchStep(
+  event: 'search_results_shown' | 'search_fulltext_open' | 'search_result_open',
+  scope: SearchScope, count: number | null,
+) {
+  const outcome = count === null ? 'error' : count === 0 ? 'empty' : 'matched';
+  trackAnalyticsEvent(event, {
+    event_category: '搜索', event_label: `${scope}|${outcome}`, value: count ?? undefined,
+    search_scope: scope, result_status: outcome, result_count: count ?? undefined,
+  });
+}
+
+export function trackShelfStep(event: 'book_shelf_impression' | 'book_shelf_open' | 'shelf_book_open',
+  slug: string, hasTopics?: boolean) {
+  trackAnalyticsEvent(event, {
+    event_category: '书架', event_label: slug, book_slug: slug, has_related_topics: hasTopics,
+  });
+}
+
 function trackHomeModuleEvent(
   eventName: 'home_module_impression' | 'home_module_click',
   action: '模块曝光' | '模块点击',
@@ -176,14 +196,6 @@ export const ReadingEvents = {
    */
   trackContinueReading(bookSlug: string) {
     trackEvent('阅读', '继续阅读', bookSlug);
-  },
-
-  /**
-   * 追踪搜索行为
-   * @param keyword 搜索关键词
-   */
-  trackSearch(keyword: string) {
-    trackEvent('搜索', '执行搜索', keyword);
   },
 
   /**

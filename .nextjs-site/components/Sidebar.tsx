@@ -107,6 +107,7 @@ export default function Sidebar({ isOpen, onClose, docked }: SidebarProps) {
             <BookTree
               bookTree={bookTree}
               allBooks={books}
+              scope="sidebar"
               showFilterInput
               onBookClick={docked ? undefined : onClose}
             />

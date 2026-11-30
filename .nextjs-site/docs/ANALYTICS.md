@@ -33,7 +33,6 @@ export const analyticsConfig = {
 | 事件 | 类别 | 动作 | 标签 | 触发时机 |
 |------|------|------|------|----------|
 | 章节切换 | 阅读 | 切换章节 | 书籍-章节 | 点击目录跳转 |
-| 搜索 | 搜索 | 执行搜索 | 关键词 | 搜索有结果时 |
 | 继续阅读 | 阅读 | 继续阅读 | 书籍 slug | 点击首页继续阅读卡片 |
 | 离线模式 | 设置 | 离线模式 | 启用/禁用 | 切换离线模式开关 |
 | 首页模块曝光 | 首页 | 模块曝光 | 模块至少 25% 进入有效视口并停留 600ms |
@@ -72,6 +71,21 @@ trackAnalyticsEvent('event_name', {
 });
 ```
 
+### 搜索与书架漏斗
+
+| GA4 事件名 | 采集时机 |
+|---|---|
+| `search_results_shown` | 有关键词的局部筛选或书籍搜索稳定 350 毫秒，或正文检索返回。区分命中、零命中和索引错误，翻页不重复计数。 |
+| `search_fulltext_open` | 从书库、索引抽屉或主题筛选进入正文搜索。 |
+| `search_result_open` | 点击书籍、正文或书籍零命中时就地展示的正文结果。 |
+| `book_shelf_impression` | 书末同书架入口至少一半进入视口，每次打开一本书计一次。 |
+| `book_shelf_open` | 点击文末同书架入口。 |
+| `shelf_book_open` | 从书库主页面点开书籍。 |
+
+搜索事件携带 `search_scope`、`result_status` 和 `result_count`（错误时省略数量）。局部筛选的来源为 `library`、`sidebar`、`topics`，全站搜索范围为 `books`、`fulltext`、`inline_fulltext`。这些自定义参数不含查询原词。平台自动采集的网址仍可能包含 `q` 或 `highlight`，须在平台的数据流设置里单独核查。
+
+在 GA4 注册事件维度 `search_scope`、`result_status` 和 `has_related_topics`。按同一会话看“局部筛选 → 转搜正文 → 打开正文结果”；书末漏斗看“入口曝光 → 点击 → 从书架打开书籍”，可用前后事件的 `book_slug` 区分重开原书和换书。百度统计将搜索范围和结果状态写入事件标签，命中数写入事件值。历史“执行搜索”只统计有命中的正文查询，与新口径分开分析。
+
 ### 预定义事件
 
 ```typescript
@@ -80,11 +94,8 @@ import { ReadingEvents } from '@/lib/analytics';
 // 追踪章节切换
 ReadingEvents.trackChapterChange(bookSlug, chapterTitle);
 
-// 追踪阅读进度（会在 25%、50%、75%、100% 时自动上报）
+// 可选进度接口，阅读页目前没有调用
 ReadingEvents.trackReadingProgress(bookSlug, progress);
-
-// 追踪搜索
-ReadingEvents.trackSearch(keyword);
 
 // 追踪 PWA 安装
 ReadingEvents.trackPWAInstall();
@@ -99,7 +110,7 @@ ReadingEvents.trackOfflineMode(enabled);
 2. 访问网站，打开浏览器开发者工具（F12）
 3. 切换到 Network 标签
 4. 刷新页面，搜索 `hm.baidu.com` 与 `googletagmanager.com`
-5. 如果两个请求都出现，说明已成功加载 ✅
+5. 用 Tag Assistant 开启调试，在 GA4 DebugView 对照一次零命中和一次结果点击，核对事件名、来源和次数；在百度统计后台核对相应的自定义事件。
 
 ## PWA 兼容性
 
