@@ -8,7 +8,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { BookMeta } from '@/lib/books';
 import { BookIcon, CloseIcon, SearchIcon } from '@/components/Icons';
-import { useFulltextSearch } from '@/hooks/use-fulltext-search';
+import { useFulltextCount, useFulltextSearch } from '@/hooks/use-fulltext-search';
 
 type SearchTab = 'books' | 'fulltext';
 type SearchBookMeta = Pick<BookMeta, 'slug' | 'title' | 'author' | 'category' | 'tags'>;
@@ -106,6 +106,17 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
   const fulltext = useFulltextSearch(trimmedKeyword, showFulltext && !isComposing);
   const { isSearching, isIndexReady, errorMessage } = fulltext;
   const isCurrentResult = fulltext.query === trimmedKeyword;
+  const backgroundFulltextCount = useFulltextCount(
+    trimmedKeyword,
+    activeTab === 'books' && !showFulltext && Boolean(trimmedKeyword) && !isComposing,
+  );
+  const hasSettledQuery = Boolean(trimmedKeyword) && !isComposing;
+  const booksBadgeCount = hasSettledQuery ? matchedBooks.length : null;
+  const fulltextBadgeCount = !hasSettledQuery
+    ? null
+    : showFulltext && isCurrentResult && !isSearching && !errorMessage
+      ? fulltext.total
+      : backgroundFulltextCount;
 
   const bodyScope = inlineFulltext ? 'inline_fulltext' : 'fulltext';
   useSearchMeasurement(trimmedKeyword, 'books',
@@ -148,20 +159,32 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
 
         {/* Tabs */}
         <div className="flex border-b border-stone-200 mb-6">
-          {(['books', 'fulltext'] as const).map(tab => (
-            <button
-              key={tab}
-              onClick={() => setActiveTab(tab)}
-              aria-pressed={activeTab === tab}
-              className={`px-5 py-2.5 text-sm font-medium transition-colors ${
-                activeTab === tab
-                  ? 'text-brand border-b-2 border-brand'
-                  : 'text-stone-500 hover:text-stone-700'
-              }`}
-            >
-              {tab === 'books' ? '书籍' : '正文'}
-            </button>
-          ))}
+          {(['books', 'fulltext'] as const).map(tab => {
+            const count = tab === 'books' ? booksBadgeCount : fulltextBadgeCount;
+            return (
+              <button
+                key={tab}
+                onClick={() => setActiveTab(tab)}
+                aria-pressed={activeTab === tab}
+                className={`inline-flex items-center px-5 py-2.5 text-sm font-medium transition-colors ${
+                  activeTab === tab
+                    ? 'text-brand border-b-2 border-brand'
+                    : 'text-stone-500 hover:text-stone-700'
+                }`}
+              >
+                <span>{tab === 'books' ? '书籍' : '正文'}</span>
+                {count !== null && (
+                  <span
+                    className={`ml-1.5 inline-flex items-center rounded-full px-1.5 py-0.5 text-[11px] font-semibold tabular-nums leading-none ${
+                      activeTab === tab ? 'bg-brand/15 text-brand' : 'bg-stone-100 text-stone-500'
+                    }`}
+                  >
+                    {count}
+                  </span>
+                )}
+              </button>
+            );
+          })}
         </div>
 
         {/* Books tab */}
@@ -214,7 +237,12 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
               !errorMessage && (isSearching || !isCurrentResult) ? (
                 <p className="my-4 text-sm text-stone-500">没有匹配的书籍，正在正文中继续查找…</p>
               ) : !errorMessage && fulltext.entries.length > 0 ? (
-                <p className="my-4 text-sm text-stone-600">没有匹配的书籍，以下为正文搜索结果。</p>
+                <div className="my-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-(--color-border) bg-(--color-surface-muted)/55 px-4 py-3 text-sm">
+                  <span className="text-stone-600">没有匹配的书籍，以下为正文搜索结果。</span>
+                  <Link href="/request-book" prefetch={false} className="font-semibold text-brand hover:underline">
+                    没找到想看的书？申请加入书库 →
+                  </Link>
+                </div>
               ) : null
             ) : null}
           </>
