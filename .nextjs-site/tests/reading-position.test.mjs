@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { getReadingHistory, saveBookPosition, saveToHistory } from '../lib/reading-state.ts';
+import { getReadBookSlugs, getReadingHistory, isBookRead, markBookAsRead, saveBookPosition, saveToHistory } from '../lib/reading-state.ts';
 import { captureReadingPosition, restoreReadingPosition, selectReadingPosition, hasReadingTarget } from '../lib/reading-position.ts';
 
 function reader() {
@@ -100,4 +100,29 @@ test('reopening preserves the paragraph, deliberate return to top clears it, his
   for (let i = 0; i < 5; i++) saveToHistory({ ...book, bookSlug: String(i) });
   assert.equal(getReadingHistory().length, 5);
   assert.ok(!getReadingHistory().some(entry => entry.bookSlug === 'one'));
+});
+
+test('read books tracking is independent of the 5-item history limit and bounded', t => {
+  const storage = new Map();
+  t.after(() => { delete globalThis.window; });
+  globalThis.window = {};
+  const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+  Object.defineProperty(globalThis, 'localStorage', { configurable: true, value: {
+    getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value),
+    removeItem: key => storage.delete(key),
+  } });
+  t.after(() => { if (descriptor) Object.defineProperty(globalThis, 'localStorage', descriptor); else delete globalThis.localStorage; });
+
+  markBookAsRead('first-book');
+  for (let i = 0; i < 6; i++) {
+    saveToHistory({ bookSlug: `history-${i}`, bookTitle: `书${i}`, bookAuthor: '作者', timestamp: i });
+    markBookAsRead(`read-${i}`);
+  }
+  assert.equal(isBookRead('first-book'), true);
+  assert.equal(isBookRead('history-0'), false);
+  markBookAsRead('first-book');
+  const slugs = getReadBookSlugs();
+  assert.equal(slugs[0], 'first-book');
+  assert.equal(slugs.filter(s => s === 'first-book').length, 1);
+  assert.equal(slugs.length, 7);
 });

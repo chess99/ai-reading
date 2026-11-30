@@ -2,7 +2,7 @@
 
 import { useLayoutEffect, type RefObject } from 'react';
 import { captureReadingPosition, restoreReadingPosition, takeReloadPosition, hasReadingTarget, selectReadingPosition } from '@/lib/reading-position';
-import { getReadingHistory, saveBookPosition } from '@/lib/reading-state';
+import { getReadingHistory, markBookAsRead, saveBookPosition } from '@/lib/reading-state';
 
 export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathname: string,
   sessionPositions: RefObject<Record<string, { top: number; left: number }>>) {
@@ -33,7 +33,16 @@ export function useReadingPosition(mainRef: RefObject<HTMLElement | null>, pathn
     const remember = () => {
       pendingFlush = false;
       anchor = captureReadingPosition(main);
-      if (slug) saveBookPosition(slug, anchor, wasBelowTop && userInteracted);
+      if (slug) {
+        saveBookPosition(slug, anchor, wasBelowTop && userInteracted);
+        if (userInteracted) {
+          const maxScroll = Math.max(0, main.scrollHeight - main.clientHeight);
+          const ratio = maxScroll > 0 ? main.scrollTop / maxScroll : 0;
+          if (main.scrollTop >= 600 || (maxScroll > 0 && ratio >= 0.3)) {
+            markBookAsRead(slug);
+          }
+        }
+      }
       wasBelowTop = main.scrollTop > 80;
     };
     const flushBeforeNavigate = (event: MouseEvent) => {
