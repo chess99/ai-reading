@@ -13,6 +13,8 @@ mode: comparison
 entry: 想学会亲手研究一家公司值多少钱，却在“捡便宜烟蒂股”“买贵一点的好生意”“做不做DCF估值”之间找不到各自成立的条件。
 related:
   - chang-qi-tou-zi
+  - ji-shu-fen-xi-jiao-yi
+  - liang-hua-tou-zi
   - shang-ye-mo-shi-jing-ying
   - shang-ye-jing-zheng-zhan-lve
   - shi-chang-zhou-qi-hong-guan-feng-xian
