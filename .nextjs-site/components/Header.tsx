@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { navigationCurrent } from '@/lib/navigation-section';
 import { usePathname, useRouter } from 'next/navigation';
 import { getStoredPreviousPath } from '@/lib/navigation-history';
-import { SearchIcon, SettingsIcon, SidebarIcon } from '@/components/Icons';
+import { SearchIcon, SettingsIcon, SidebarIcon, TocIcon } from '@/components/Icons';
 import ShareButton, { ShareConfig } from '@/components/ShareButton';
 import { BRAND_NAME } from '@/lib/brand';
 
@@ -13,6 +13,8 @@ interface HeaderProps {
   mode?: 'home' | 'book';
   bookTitle?: string;
   shareConfig?: ShareConfig;
+  onTocClick?: () => void;
+  tocExpanded?: boolean;
   onMenuClick?: () => void;
   onSettingsClick?: () => void;
   sidebarExpanded?: boolean;
@@ -26,7 +28,7 @@ const desktopNav = [
   { href: '/library', label: '书库' },
 ] as const;
 
-export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuClick, onSettingsClick, sidebarExpanded, sidebarControls, progressRef }: HeaderProps) {
+export default function Header({ mode = 'home', bookTitle, shareConfig, onTocClick, tocExpanded, onMenuClick, onSettingsClick, sidebarExpanded, sidebarControls, progressRef }: HeaderProps) {
   const router = useRouter();
   const pathname = usePathname();
   const searchCurrent = navigationCurrent(pathname, '/search');
@@ -163,7 +165,23 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onMenuCl
             )}
           </div>
 
-          <div className="flex items-center gap-1 min-w-[56px] justify-end">
+          <div className="flex items-center gap-0.5 min-w-[56px] justify-end">
+            {mode === 'book' && onTocClick && (
+              <button
+                onClick={onTocClick}
+                className={`touch-icon inline-flex transition-colors active:scale-95 ${
+                  tocExpanded
+                    ? 'bg-brand/12 text-brand'
+                    : 'text-stone-700 hover:bg-stone-100'
+                }`}
+                aria-label={tocExpanded ? '收起目录' : '打开目录'}
+                aria-expanded={tocExpanded}
+                aria-controls="book-toc-drawer"
+                title={tocExpanded ? '收起目录' : '打开目录'}
+              >
+                <TocIcon className="w-5 h-5" />
+              </button>
+            )}
             {mode === 'book' && shareConfig && (
               <ShareButton shareConfig={shareConfig} className="touch-icon inline-flex hover:bg-stone-100 group active:scale-95" />
             )}

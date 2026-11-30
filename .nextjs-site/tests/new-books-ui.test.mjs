@@ -17,4 +17,5 @@ test('latest books provide a compact mobile card and an explicit library exit', 
   assert.match(newBooksSource, /浏览书库/);
   assert.match(bookCardSource, /grid-cols-\[minmax\(0,1fr\)_auto\]/);
   assert.match(bookCardSource, /md:flex/);
+  assert.match(bookCardSource, /max-w-full truncate text-xs text-stone-500/);
 });
