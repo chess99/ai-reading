@@ -63,6 +63,16 @@ export function restoreReadingPosition(main: HTMLElement, position: ReadingPosit
   });
 }
 
+export function hasReadingTarget(location: Pick<Location, 'hash' | 'search'>) {
+  return Boolean(location.hash || new URLSearchParams(location.search).get('highlight'));
+}
+
+export function selectReadingPosition(hasTarget: boolean, reload: ReadingPosition | null,
+  hasSessionPosition: boolean, persistent?: ReadingPosition) {
+  if (hasTarget) return null;
+  return reload ?? (hasSessionPosition ? null : persistent ?? null);
+}
+
 export function savePositionForReload(): void {
   const main = document.querySelector<HTMLElement>('main.overflow-auto');
   if (!main) return;

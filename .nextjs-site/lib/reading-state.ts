@@ -1,8 +1,11 @@
+import type { ReadingPosition } from './reading-position';
+
 export interface ReadingState {
   bookSlug: string;
   bookTitle: string;
   bookAuthor: string;
   timestamp: number;
+  position?: ReadingPosition;
 }
 
 const HISTORY_KEY = 'reading-state-history';
@@ -15,7 +18,8 @@ export function saveToHistory(state: ReadingState): void {
   try {
     const history = getReadingHistory();
     const deduped = history.filter(s => s.bookSlug !== state.bookSlug);
-    const next = [state, ...deduped].slice(0, MAX_HISTORY);
+    const previous = history.find(s => s.bookSlug === state.bookSlug);
+    const next = [{ ...previous, ...state }, ...deduped].slice(0, MAX_HISTORY);
     localStorage.setItem(HISTORY_KEY, JSON.stringify(next));
   } catch (error) {
     console.error('Failed to save reading history:', error);
@@ -39,12 +43,25 @@ export function getReadingHistory(): ReadingState[] {
 
     const saved = localStorage.getItem(HISTORY_KEY);
     if (!saved) return [];
-    return JSON.parse(saved) as ReadingState[];
+    const entries = JSON.parse(saved);
+    return Array.isArray(entries) ? entries.filter(entry => typeof entry?.bookSlug === 'string') : [];
   } catch (error) {
     console.error('Failed to load reading history:', error);
-    localStorage.removeItem(HISTORY_KEY);
     return [];
   }
+}
+
+/** 滚动只更新已有记录，不改变最近打开的书籍顺序。 */
+export function saveBookPosition(slug: string, position: ReadingPosition, returnedToTop: boolean) {
+  if (position.scrollTop <= 80 && !returnedToTop) return;
+  try {
+    const history = getReadingHistory();
+    const book = history.find(entry => entry.bookSlug === slug);
+    if (!book) return;
+    if (position.scrollTop <= 80) delete book.position;
+    else book.position = position;
+    localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+  } catch { /* 存储不可用时仍可继续阅读。 */ }
 }
 
 /** 清空历史（保留供将来 UI 使用） */
