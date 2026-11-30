@@ -166,6 +166,9 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
           </div>
 
           <div className="flex items-center gap-0.5 min-w-[56px] justify-end">
+            {mode === 'book' && shareConfig && (
+              <ShareButton shareConfig={shareConfig} className="touch-icon inline-flex hover:bg-stone-100 group active:scale-95" />
+            )}
             {mode === 'book' && onTocClick && (
               <button
                 onClick={onTocClick}
@@ -181,9 +184,6 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
               >
                 <TocIcon className="w-5 h-5" />
               </button>
-            )}
-            {mode === 'book' && shareConfig && (
-              <ShareButton shareConfig={shareConfig} className="touch-icon inline-flex hover:bg-stone-100 group active:scale-95" />
             )}
             {mode === 'home' && (
               <button
