@@ -6,12 +6,16 @@ export function shelfHref(category: string) {
 
 export function indexShelves(tree: BookTreeNode[]) {
   const shelves = new Map<string, BookTreeNode[]>();
-  function collect(node: BookTreeNode): BookTreeNode[] {
-    if (node.type === 'book') return [node];
-    const books = (node.children ?? []).flatMap(collect);
+  const bookShelfNames = new Map<string, string>();
+  function collect(node: BookTreeNode, parentName = ''): BookTreeNode[] {
+    if (node.type === 'book') {
+      if (parentName) bookShelfNames.set(node.path, parentName);
+      return [node];
+    }
+    const books = (node.children ?? []).flatMap(child => collect(child, node.name));
     shelves.set(node.path, books);
     return books;
   }
-  const books = tree.flatMap(collect);
-  return { books, shelves };
+  const books = tree.flatMap(node => collect(node));
+  return { books, shelves, bookShelfNames };
 }

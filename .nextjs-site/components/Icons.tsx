@@ -104,3 +104,22 @@ export function TocIcon({ className = 'w-5 h-5' }: IconProps) {
     </svg>
   );
 }
+
+export function ListIcon({ className = 'w-4 h-4' }: IconProps) {
+  return (
+    <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" />
+    </svg>
+  );
+}
+
+export function GridIcon({ className = 'w-4 h-4' }: IconProps) {
+  return (
+    <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="4" y="4" width="6.5" height="6.5" rx="1.2" strokeWidth={1.8} />
+      <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2" strokeWidth={1.8} />
+      <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2" strokeWidth={1.8} />
+      <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2" strokeWidth={1.8} />
+    </svg>
+  );
+}
