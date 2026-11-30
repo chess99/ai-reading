@@ -1,6 +1,6 @@
 # 主题书单待入库作品
 
-当前有 66 部作品待补解读，涉及 50 个主题。
+当前有 73 部作品待补解读，涉及 50 个主题。
 
 本表从主题书单汇总，以作品与作者区分同名书；起读用途和出现次数用于安排入库，不代表作品质量排名。版本、译名和购买信息需在入库时核对，不能把同名馆藏直接替换进来。
 
@@ -10,9 +10,11 @@
 |---|---|---|---:|---|
 | 目标 | 艾利·高德拉特,杰夫·科克斯 | The Goal | 1 | [看懂商业模式与公司经营](../topics/shang-ye-mo-shi-jing-ying.md)、[组织流程与持续改进](../topics/zu-zhi-yun-zhuan.md) |
 | 持续发现 | 特蕾莎·托雷斯 | Continuous Discovery Habits | 1 | [持续发现值得做的产品](../topics/chan-pin-fa-xian.md) |
+| 打开量化投资的黑箱 | 里希·K.纳兰 | Inside the Black Box | 1 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 风险认知 | 格尔德·吉仁泽 | Risk Savvy | 1 | [怎样理解概率、风险与预测](../topics/gai-lv-feng-xian-yu-ce.md) |
 | 格鲁夫给经理人的第一课 | 安迪·格鲁夫 | High Output Management | 1 | [从自己做好到带人做好](../topics/you-xiao-guan-li-zhe.md) |
 | 给孩子的诗 | 北岛 | — | 1 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
+| 量化交易 | 欧内斯特·P.陈 | Quantitative Trading | 1 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 没关系，是悲伤啊！ | 梅根·德凡 | It's OK That You're Not OK | 1 | [面对丧失与哀伤](../topics/sang-shi-ai-shang-si-wang.md) |
 | 魔鬼数学 | 乔丹·艾伦伯格 | How Not to Be Wrong | 1 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
 | 气候变迁：亟待解决的人类共同问题 | 马克·马斯林 | Climate Change: A Very Short Introduction | 1 | [气候、能源与环境选择](../topics/huan-jing-qi-hou-ke-chi-xu.md) |
@@ -40,10 +42,11 @@
 | 货币金融学 | 弗雷德里克·S.米什金 | The Economics of Money, Banking, and Financial Markets | 0 | [市场周期、信用与宏观风险](../topics/shi-chang-zhou-qi-hong-guan-feng-xian.md) |
 | 技术的社会形成 | 唐纳德·麦肯齐,朱迪·瓦吉曼 | The Social Shaping of Technology | 0 | [技术怎样进入社会](../topics/ji-shu-she-hui.md) |
 | 加速 | 妮科尔·福斯格伦,耶斯·亨布尔,吉恩·金 | Accelerate | 0 | [产品团队与可靠交付](../topics/chan-pin-zu-zhi-jiao-fu.md) |
+| 交易与交易所 | 拉里·哈里斯 | Trading and Exchanges | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 焦虑症与恐惧症手册 | 艾德蒙·伯恩 | The Anxiety and Phobia Workbook | 0 | [理解焦虑与抑郁](../topics/jiao-lv-yi-yu.md) |
+| 金融机器学习的进展 | 马科斯·洛佩斯·德·普拉多 | Advances in Financial Machine Learning | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 冷启动 | 安德鲁·陈 | The Cold Start Problem | 0 | [平台、网络效应与冷启动](../topics/ping-tai-wang-luo-xiao-ying.md) |
 | 力量训练基础 | 马克·瑞比托 | Starting Strength | 0 | [按目标理解运动与体能](../topics/yun-dong-ti-neng.md) |
-| 量化交易 | 欧内斯特·陈 | Quantitative Trading | 0 | [理解交易系统、检验与纪律](../topics/jiao-yi-xi-tong-ji-lv.md) |
 | 聆听音乐 | 克雷格·莱特 | Listening to Music | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
 | 青春期大脑风暴 | 丹尼尔·西格尔 | Brainstorm | 0 | [陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
 | 情绪 | 莉莎·费德曼·巴瑞特 | How Emotions Are Made | 0 | [理解日常情绪](../topics/qing-xu.md) |
@@ -60,17 +63,21 @@
 | 统计的艺术 | 戴维·施皮格尔霍尔特 | The Art of Statistics | 0 | [如何判断论证、数据与证据](../topics/zheng-ju-pan-duan.md) |
 | 西西弗神话 | 阿尔贝·加缪 | Le Mythe de Sisyphe | 0 | [面对痛苦、限制与意义](../topics/tong-ku-zi-you-yi-yi.md) |
 | 信息规则 | 卡尔·夏皮罗,哈尔·瓦里安 | Information Rules | 0 | [平台、网络效应与冷启动](../topics/ping-tai-wang-luo-xiao-ying.md) |
+| 因子投资：方法与实践 | 石川,刘洋溢,连祥斌 | — | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 音乐的故事 | 霍华德·古多尔 | The Story of Music | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
 | 由内而外的教养 | 丹尼尔·西格尔,玛丽·哈策尔 | Parenting from the Inside Out | 0 | [做足够好的父母](../topics/zu-gou-hao-de-fu-mu.md) |
 | 与青春期和解 | 劳伦斯·斯坦伯格 | Age of Opportunity | 0 | [陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
+| 预期收益 | 安蒂·伊尔马宁 | Expected Returns | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 怎样解题 | 乔治·波利亚 | How to Solve It | 0 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
 | 照护 | 凯博文 | The Soul of Care | 0 | [面对衰老与长期照护](../topics/shuai-lao-ji-bing-zhao-hu.md) |
 | 这个世界运作的真相 | 瓦茨拉夫·史密尔 | How the World Really Works | 0 | [技术背后的材料、工程与能源](../topics/wu-zhi-ji-shu.md) |
 | 正义的理念 | 阿马蒂亚·森 | The Idea of Justice | 0 | [公平与正义：不同原则怎样争论](../topics/gong-ping-zheng-yi.md) |
 | 至关重要的关系 | 里德·霍夫曼,本·卡斯诺瓦 | The Start-up of You | 0 | [让能力转化为职业机会](../topics/zhi-ye-zi-ben.md) |
 | 中国国家治理的制度逻辑 | 周雪光 | — | 0 | [理解现代中国的社会与治理](../topics/zhong-guo-xian-dai-zhuan-xing.md) |
+| 主动投资组合管理 | 理查德·C.格林诺德,罗纳德·N.卡恩 | Active Portfolio Management | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 转型中的地方政府：官员激励与治理 | 周黎安 | — | 0 | [理解现代中国的社会与治理](../topics/zhong-guo-xian-dai-zhuan-xing.md) |
 | 宗教的七种理论 | 包尔丹 | Seven Theories of Religion | 0 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
 | 宗教生活的基本形式 | 埃米尔·涂尔干 | The Elementary Forms of Religious Life | 0 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
 | Eat, Drink, and Be Healthy | 沃尔特·威利特,帕特里克·斯凯雷特 | Eat, Drink, and Be Healthy | 0 | [饮食与代谢：怎样判断建议](../topics/yin-shi-dai-xie.md) |
 | Get Your Loved One Sober | 罗伯特·迈耶斯,布伦达·沃尔夫 | Get Your Loved One Sober | 0 | [理解成瘾与恢复](../topics/cheng-yin-shi-kong-hui-fu.md) |
+| Systematic Trading | 罗伯特·卡弗 | Systematic Trading | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
