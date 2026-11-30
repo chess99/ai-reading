@@ -125,3 +125,9 @@ test('mobile book pages expose TOC in header without a floating body overlay', (
     'LayoutClient should wire header TOC toggle only on book pages.',
   );
 });
+
+test('only book pages release the mobile navigation space and keep the safe area', () => {
+  assert.match(layoutClientSource, /!isBookPage && <BottomNav/);
+  assert.match(layoutClientSource, /data-book-reader=\{isBookPage \|\| undefined\}/);
+  assert.ok(layoutClientSource.includes('data-book-reader:pb-[env(safe-area-inset-bottom)]'));
+});
