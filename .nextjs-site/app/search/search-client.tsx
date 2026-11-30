@@ -211,7 +211,11 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                 )}
               </>
             ) : inlineFulltext ? (
-              <p className="my-4 text-sm text-stone-600">没有匹配的书籍，以下为正文搜索结果。</p>
+              !errorMessage && (isSearching || !isCurrentResult) ? (
+                <p className="my-4 text-sm text-stone-500">没有匹配的书籍，正在正文中继续查找…</p>
+              ) : !errorMessage && fulltext.entries.length > 0 ? (
+                <p className="my-4 text-sm text-stone-600">没有匹配的书籍，以下为正文搜索结果。</p>
+              ) : null
             ) : null}
           </>
         )}
@@ -305,8 +309,12 @@ export default function SearchPageClient({ allBooks }: SearchPageClientProps) {
                   <SearchIcon className="w-7 h-7" />
                 </div>
                 <p className="px-4 text-stone-500 text-base md:text-lg">正文中未找到匹配内容</p>
-                <p className="text-stone-400 text-sm mt-2 mb-5">试试更短的关键词或其他表达。</p>
-                <Link href="/request-book" prefetch={false} className="btn-outline-brand">申请加入书库</Link>
+                <p className="text-stone-400 text-sm mt-2 mb-5">
+                  {inlineFulltext
+                    ? '书名与正文中都未找到匹配内容，试试更短的关键词，或提交一本想看的书。'
+                    : '试试更短的关键词或其他表达。'}
+                </p>
+                <Link href="/request-book" prefetch={false} className="btn-outline-brand inline-flex items-center justify-center">申请加入书库</Link>
               </div>
             ) : null}
           </>

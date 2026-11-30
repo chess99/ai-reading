@@ -2,12 +2,12 @@
 
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import PageHeading from '@/components/PageHeading';
 import BookTree from '@/components/BookTree';
 import FulltextSearchLink from '@/components/FulltextSearchLink';
 import { trackShelfStep } from '@/lib/analytics';
-import { SearchIcon } from '@/components/Icons';
+import { CloseIcon, SearchIcon } from '@/components/Icons';
 import { useMediaQuery } from '@/hooks/use-media-query';
 import type { BookTreeNode } from '@/lib/books';
 import { indexShelves, shelfHref } from '@/lib/library-shelves';
@@ -23,24 +23,40 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
   const { books, shelves } = useMemo(() => indexShelves(bookTree), [bookTree]);
   const requested = params.get('category') ?? '';
   const selected = shelves.has(requested) ? requested : '';
-  const current = selected || bookTree[0]?.path || '';
+  const [selectedCategory, setSelectedCategory] = useState(selected);
+  useEffect(() => { setSelectedCategory(selected); }, [selected]);
+  const current = selectedCategory || bookTree[0]?.path || '';
   const [composing, setComposing] = useState(false);
   const [keyword, setKeyword] = useState('');
   const query = keyword.trim().toLowerCase();
-  const visible = query ? books.filter(book => book.name.toLowerCase().includes(query)) : shelves.get(current) ?? [];
+  const visible = useMemo(
+    () => (query ? books.filter(book => book.name.toLowerCase().includes(query)) : shelves.get(current) ?? []),
+    [query, books, shelves, current]
+  );
+
+  function selectShelf(path: string) {
+    setKeyword('');
+    setSelectedCategory(path);
+    window.history.replaceState(window.history.state, '', shelfHref(path));
+    const main = document.querySelector<HTMLElement>('main.overflow-auto');
+    if (main && main.scrollTop > 120) {
+      main.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }
 
   function shelfLink(node: BookTreeNode) {
     const active = node.path === current && !query;
     return (
       <Link href={shelfHref(node.path)} prefetch={false} replace scroll={false}
-        onNavigate={event => {
+        onClick={event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
           event.preventDefault();
-          setKeyword('');
-          window.history.replaceState(window.history.state, '', shelfHref(node.path));
+          selectShelf(node.path);
         }}
         aria-current={active ? 'page' : undefined}
-        className={`flex min-h-10 items-center justify-between gap-2 rounded-md px-3 text-sm hover:bg-stone-100 ${active ? 'bg-brand/10 font-bold text-brand' : 'text-stone-700'}`}>
-        {node.name}<span className="text-xs tabular-nums text-stone-500">{shelves.get(node.path)?.length}</span>
+        className={`flex min-h-10 items-center justify-between gap-2 rounded-md px-3 text-sm transition-colors hover:bg-stone-100 ${active ? 'bg-brand/10 font-bold text-brand' : 'text-stone-700'}`}>
+        <span className="min-w-0 truncate">{node.name}</span>
+        <span className="shrink-0 text-xs tabular-nums text-stone-500">{shelves.get(node.path)?.length}</span>
       </Link>
     );
   }
@@ -51,12 +67,12 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
         <PageHeading title="书库" description={`${bookCount} 本书籍解读，按分类浏览`} />
         {wide ? (
           <div className="grid grid-cols-[14rem_minmax(0,1fr)] items-start gap-10">
-            <nav aria-label="分类书架" className="space-y-1 border-r border-stone-200 pr-4">
+            <nav aria-label="分类书架" className="sticky top-6 max-h-[calc(100dvh-7.5rem)] overflow-y-auto overscroll-contain space-y-1 border-r border-stone-200/80 pr-4">
               {bookTree.map(group => (
                 <div key={group.path}>
                   {shelfLink(group)}
                   {(current === group.path || current.startsWith(group.path + '/')) && (
-                    <ul className="ml-3 border-l border-stone-200 pl-2">
+                    <ul className="ml-3 mt-0.5 space-y-0.5 border-l border-stone-200 pl-2">
                       {group.children?.filter(node => node.type === 'category').map(node => <li key={node.path}>{shelfLink(node)}</li>)}
                     </ul>
                   )}
@@ -64,31 +80,58 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
               ))}
             </nav>
             <section aria-label="书架书目">
-              <label className="relative block">
+              <div className="relative">
                 <SearchIcon className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-stone-500" />
-                <input type="search" aria-label="筛选书库" placeholder="在全库搜索书名或作者" className="input-brand"
+                <input type="search" aria-label="筛选书库" placeholder="在全库搜索书名或作者"
+                  className="input-brand pe-11 [&::-webkit-search-cancel-button]:hidden"
                   onCompositionStart={() => setComposing(true)} onCompositionEnd={() => setComposing(false)}
                   value={keyword} onChange={event => setKeyword(event.target.value)} />
-              </label>
+                {keyword && (
+                  <button
+                    type="button"
+                    onClick={() => setKeyword('')}
+                    className="touch-icon absolute right-0 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-600"
+                    aria-label="清除筛选"
+                  >
+                    <CloseIcon className="w-3.5 h-3.5" />
+                  </button>
+                )}
+              </div>
               <h2 className="mb-2 mt-5 flex items-baseline gap-2 font-bold text-stone-900">
                 {query ? '全库搜索结果' : current.split('/').join(' · ')}
                 <span className="text-sm font-normal text-stone-500">{visible.length} 本</span>
               </h2>
-              <ul className="divide-y divide-stone-200">
-                {visible.map(book => {
-                  const [author, ...title] = book.name.split(' - ');
-                  return <li key={book.path}>
-                    <Link href={book.path} prefetch={false}
-                      onClick={() => trackShelfStep('shelf_book_open', book.path.split('/')[2])}
-                      className="flex min-h-12 items-baseline justify-between gap-5 py-3 text-stone-900 hover:text-brand">
-                      <span className="min-w-0 break-words font-semibold">{title.join(' - ') || book.name}</span>
-                      <span className="max-w-2/5 text-right text-sm text-stone-500">{author}</span>
-                    </Link>
-                  </li>;
-                })}
-              </ul>
-              <FulltextSearchLink keyword={keyword} scope="library" composing={composing}
-                count={visible.length} />
+              {visible.length > 0 ? (
+                <>
+                  <ul className="divide-y divide-stone-200/80">
+                    {visible.map(book => {
+                      const [author, ...title] = book.name.split(' - ');
+                      return <li key={book.path}>
+                        <Link href={book.path} prefetch={false}
+                          onClick={() => trackShelfStep('shelf_book_open', book.path.split('/')[2])}
+                          className="flex min-h-12 items-center justify-between gap-5 -mx-3 rounded-lg px-3 py-2.5 text-stone-900 transition-colors hover:bg-brand/5 hover:text-brand">
+                          <span className="min-w-0 truncate font-semibold">{title.join(' - ') || book.name}</span>
+                          <span className="shrink-0 max-w-[42%] truncate text-right text-sm text-stone-500">{author}</span>
+                        </Link>
+                      </li>;
+                    })}
+                  </ul>
+                  {query && (
+                    <div className="mt-4 border-t border-stone-200/70 pt-3">
+                      <FulltextSearchLink keyword={keyword} scope="library" composing={composing} count={visible.length} />
+                    </div>
+                  )}
+                </>
+              ) : (
+                <div className="py-12 text-center">
+                  <p className="text-base font-semibold text-stone-700">没有找到匹配的书籍</p>
+                  <p className="mt-1.5 text-sm text-stone-500">试试其他关键词，或在全库正文中继续查找。</p>
+                  <div className="mt-4 flex flex-col items-center gap-2">
+                    <FulltextSearchLink keyword={keyword} scope="library" composing={composing} count={0} />
+                    <button type="button" onClick={() => setKeyword('')} className="btn-outline-brand mt-2">清空筛选</button>
+                  </div>
+                </div>
+              )}
             </section>
           </div>
         ) : (

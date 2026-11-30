@@ -82,7 +82,12 @@ export default function ContinueReading() {
           </div>
 
           {heading && (
-            <p className="hidden max-w-[40%] truncate text-sm text-stone-600 md:block">上次读到：{heading}</p>
+            <div className="hidden max-w-[38%] shrink-0 text-right md:block">
+              <p className="text-[11px] font-medium text-stone-500">上次读到</p>
+              <p className="mt-0.5 truncate text-sm font-semibold text-stone-700 group-hover:text-brand transition-colors">
+                {heading}
+              </p>
+            </div>
           )}
 
           {/* 箭头：右移 2px */}

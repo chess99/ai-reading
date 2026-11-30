@@ -15,5 +15,5 @@ test('empty book matches use the full-text results without changing the selected
   assert.match(search, /'书籍' : '正文'/);
   assert.match(search, /inlineFulltext = activeTab === 'books' && !!trimmedKeyword && !isComposing && matchedBooks.length === 0/);
   assert.match(search, /useFulltextSearch\(trimmedKeyword, showFulltext && !isComposing\)/);
-  assert.match(search, /正文中未找到匹配内容[\s\S]*?申请加入书库/);
+  assert.match(search, /正文中未找到匹配内容[\s\S]*?btn-outline-brand inline-flex items-center justify-center[^>]*>申请加入书库/);
 });

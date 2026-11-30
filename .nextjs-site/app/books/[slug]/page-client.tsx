@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import TableOfContents from '@/components/TableOfContents';
 import BookLayout from '@/components/BookLayout';
+import { ChevronRightIcon } from '@/components/Icons';
 import { trackShelfStep } from '@/lib/analytics';
 import ShareButton from '@/components/ShareButton';
 import { shelfHref } from '@/lib/library-shelves';
@@ -19,12 +20,14 @@ interface BookPageClientProps {
   bookTags: string[];
   categoryPath: string[];
   shelfCount: number;
+  bookShareDescription?: string;
+  pageUrl?: string;
   wereadUrl?: string | null;
   relatedTopicCount?: number;
   relatedTopics?: React.ReactNode;
 }
 
-export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, categoryPath, shelfCount, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
+export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, categoryPath, shelfCount, bookShareDescription, pageUrl, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
   const [localTocOpen, setLocalTocOpen] = useState(false);
   const shelfLinkRef = useRef<HTMLAnchorElement>(null);
   useEffect(() => {
@@ -60,19 +63,27 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
         <div className="reader-main min-w-0">
           <article data-pagefind-body className="reader-card surface-card">
             <div className="mb-8 border-b border-stone-200 pb-6">
-              <nav data-pagefind-ignore aria-label="所属书架" className="mb-2 flex flex-wrap items-center gap-2 text-sm text-stone-600">
-                {categoryPath.map((category, index) => (
-                  <span key={category} className="inline-flex items-center gap-2">
-                    {index > 0 && <span aria-hidden="true">·</span>}
-                    <Link href={shelfHref(categoryPath.slice(0, index + 1).join('/'))} className="hover:text-brand hover:underline">{category}</Link>
-                  </span>
-                ))}
-              </nav>
+              {categoryPath.length > 0 && (
+                <nav data-pagefind-ignore aria-label="所属书架" className="mb-3 flex flex-wrap items-center gap-1.5 text-xs font-bold text-brand">
+                  {categoryPath.map((category, index) => (
+                    <span key={category} className="inline-flex items-center gap-1.5">
+                      {index > 0 && <span aria-hidden="true" className="text-stone-300">/</span>}
+                      <Link href={shelfHref(categoryPath.slice(0, index + 1).join('/'))} prefetch={false} className="hover:underline">
+                        {category}
+                      </Link>
+                    </span>
+                  ))}
+                </nav>
+              )}
               <div className="flex items-start justify-between gap-4">
                 <h1 data-pagefind-meta="title" data-pagefind-weight="5" className="page-title break-words">{bookTitle}</h1>
                 <span data-pagefind-ignore className="hidden shrink-0 md:inline-flex">
-                  <ShareButton shareConfig={{ title: bookTitle, eventAction: 'share_book', eventLabel: bookTitle }} showLabel
-                    className="inline-flex min-h-11 items-center gap-2 rounded-md px-2 text-sm text-stone-600 hover:text-brand" />
+                  <ShareButton
+                    shareConfig={{ title: bookTitle, text: bookShareDescription, url: pageUrl, eventAction: 'share_book', eventLabel: bookTitle }}
+                    className="inline-flex h-10 items-center gap-2 rounded-lg border border-[#e4dccf] px-3 text-sm font-semibold text-stone-700 transition-colors hover:border-brand/40 hover:text-brand"
+                    iconClassName="h-4 w-4"
+                    showLabel
+                  />
                 </span>
               </div>
               <p className="text-sm md:text-base text-stone-500 mt-3">{bookAuthor}</p>
@@ -119,11 +130,27 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                 ))}
               </div>
             )}
-            <Link ref={shelfLinkRef} data-pagefind-ignore href={shelfHref(categoryPath.join('/'))}
-              onClick={() => trackShelfStep('book_shelf_open', bookSlug, relatedTopicCount > 0)}
-              className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-brand hover:underline">
-              浏览「{categoryPath[categoryPath.length - 1]}」书架的全部 {shelfCount} 本书 →
-            </Link>
+            {categoryPath.length > 0 && (
+              <div data-pagefind-ignore className="mt-8 border-t border-stone-200 pt-6">
+                <Link
+                  ref={shelfLinkRef}
+                  href={shelfHref(categoryPath.join('/'))}
+                  prefetch={false}
+                  onClick={() => trackShelfStep('book_shelf_open', bookSlug, relatedTopicCount > 0)}
+                  className="group flex items-center justify-between gap-4 rounded-xl border border-[#e4dccf] bg-(--color-surface-muted)/45 px-4 py-3.5 transition-colors hover:border-brand/40 hover:bg-(--color-surface-muted)/80"
+                >
+                  <div className="min-w-0">
+                    <p className="text-xs font-semibold text-stone-500">
+                      同书架延伸 · {categoryPath.join(' / ')}
+                    </p>
+                    <p className="mt-0.5 text-sm font-bold text-stone-900 group-hover:text-brand transition-colors">
+                      浏览「{categoryPath[categoryPath.length - 1]}」书架的全部 {shelfCount} 本书
+                    </p>
+                  </div>
+                  <ChevronRightIcon className="h-5 w-5 shrink-0 text-stone-400 group-hover:text-brand group-hover:translate-x-0.5 transition-all" />
+                </Link>
+              </div>
+            )}
           </article>
         </div>
 
