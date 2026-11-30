@@ -154,7 +154,7 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
           </article>
         </div>
 
-        <TableOfContents contentKey={bookSlug} isOpen={isTocOpen} onClose={() => setIsTocOpen(false)} />
+        <TableOfContents contentKey={bookSlug} isOpen={isTocOpen} onOpen={() => setIsTocOpen(true)} onClose={() => setIsTocOpen(false)} />
       </div>
     </BookLayout>
   );
