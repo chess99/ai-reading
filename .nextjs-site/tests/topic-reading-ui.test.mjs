@@ -35,3 +35,10 @@ test('home topic carousel keeps a direct all-topics entry', () => {
   assert.match(source, /全部主题/);
   assert.match(source, /继续浏览/);
 });
+
+test('topic book cards display read state from real reading progress', () => {
+  const card = readFileSync(new URL('../components/TopicBookCard.tsx', import.meta.url), 'utf8');
+  const hook = readFileSync(new URL('../hooks/use-reading-position.ts', import.meta.url), 'utf8');
+  assert.match(card, /<ReadBookBadge slug=\{book\.slug\}/);
+  assert.match(hook, /if \(userInteracted\)[\s\S]*?markBookAsRead\(slug\)/);
+});

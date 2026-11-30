@@ -11,6 +11,8 @@ export interface ReadingState {
 const HISTORY_KEY = 'reading-state-history';
 const LEGACY_KEY = 'reading-state-last-book';
 const MAX_HISTORY = 5;
+const READ_BOOKS_KEY = 'ai-reading:read-books';
+const MAX_READ_BOOKS = 500;
 
 /** 将当前书插入历史队首，去重，最多保留 MAX_HISTORY 条 */
 export function saveToHistory(state: ReadingState): void {
@@ -72,6 +74,34 @@ export function clearReadingHistory(): void {
   } catch (error) {
     console.error('Failed to clear reading history:', error);
   }
+}
+
+/** 读取已实际阅读过的书籍 slug 列表（与 5 条继续阅读历史独立）。 */
+export function getReadBookSlugs(): string[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const saved = localStorage.getItem(READ_BOOKS_KEY);
+    if (!saved) return [];
+    const parsed = JSON.parse(saved);
+    return Array.isArray(parsed) ? parsed.filter((item): item is string => typeof item === 'string' && item.length > 0) : [];
+  } catch {
+    return [];
+  }
+}
+
+export function isBookRead(slug: string): boolean {
+  if (!slug) return false;
+  return getReadBookSlugs().includes(slug);
+}
+
+export function markBookAsRead(slug: string): void {
+  if (typeof window === 'undefined' || !slug) return;
+  try {
+    const current = getReadBookSlugs().filter(item => item !== slug);
+    const next = [slug, ...current].slice(0, MAX_READ_BOOKS);
+    localStorage.setItem(READ_BOOKS_KEY, JSON.stringify(next));
+    window.dispatchEvent?.(new Event('ai-reading:read-books-change'));
+  } catch { /* 存储不可用时仍可继续阅读。 */ }
 }
 
 // 保留旧导出以防其他地方引用
