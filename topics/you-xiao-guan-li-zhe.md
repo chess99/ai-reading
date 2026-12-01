@@ -13,7 +13,7 @@ mode: path
 entry: 刚开始带人，最熟悉的活还在自己手里。交出去怕出错，接回来做，同事下次仍然等你拍板。
 related:
   - tuan-dui-xie-zuo
-  - gou-tong-biao-da
+  - kun-nan-tan-hua
   - quan-li-bian-ge
 date: '2026-12-01'
 books:

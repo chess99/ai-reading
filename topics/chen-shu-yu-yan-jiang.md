@@ -12,7 +12,7 @@ domains:
 mode: path
 entry: 十分钟汇报结束，同事记住了一个数字，却说不出你建议做什么。下周换一群听众再讲，哪些内容该提前，哪些可以删掉？
 related:
-  - gou-tong-biao-da
+  - kun-nan-tan-hua
   - xie-zuo-chuang-yi
   - zheng-ju-pan-duan
 date: '2026-12-01'
