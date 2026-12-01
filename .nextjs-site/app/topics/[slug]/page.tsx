@@ -56,6 +56,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
   if (!topic) notFound();
   const related = getRelatedTopics(topic);
   const content = topic.content.replace(/^\s*#\s+[^\n\r]+(?:\r?\n)+/, '');
+  const hasHistoryMap = content.includes('<section id="history-map">');
   const hasMath = content.includes('$');
   const hasCodeBlock = content.includes('```') || content.includes('~~~');
   const remarkPlugins: ComponentProps<typeof ReactMarkdown>['remarkPlugins'] = hasMath
@@ -107,12 +108,24 @@ export default async function TopicPage({ params }: TopicPageProps) {
               <div className={`grid gap-3 ${starters.length > 1 ? 'sm:grid-cols-2' : ''}`}>
                 {starters.map(({ book, index }) => <TopicBookCard key={book.title} book={book} index={index} entry />)}
               </div>
-              <a href="#reading-list" className="mt-4 inline-block text-sm font-semibold text-brand hover:underline">查看完整书单与读法 ↓</a>
+              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-brand">
+                <a href="#reading-list" className="hover:underline">查看完整书单与读法 ↓</a>
+                {hasHistoryMap && <a href="#history-map" className="hover:underline">对照历史地图 ↓</a>}
+              </div>
             </section>
             <div data-search-content className="markdown-content">
               <ReactMarkdown remarkPlugins={remarkPlugins}
                 rehypePlugins={rehypePlugins}
                 components={{ a: ({ href, title, children }) => href?.startsWith('/books/') || href?.startsWith('/topics/') ? <Link href={href} prefetch={false} title={title}>{children}</Link> : <a href={href} title={title}>{children}</a>,
+                  section: ({ node, children, ...props }) => {
+                    // rehype-sanitize prefixes IDs supplied by the article.
+                    if (props.id !== 'user-content-history-map') return <section {...props}>{children}</section>;
+                    return <section id="history-map" aria-label="中国历史地图" className="scroll-mt-24">
+                      {children}
+                      <iframe src="https://deanchen.me/jiangshan-map/?embed=1" title="江山时序交互历史地图"
+                        loading="lazy" className="block h-[440px] w-full rounded-xl border border-(--color-border) sm:h-[500px]" />
+                    </section>;
+                  },
                   table: ({ children, ...props }) => <div className="markdown-table-wrapper"><table {...props}>{children}</table></div> }}>
                 {content}
               </ReactMarkdown>
