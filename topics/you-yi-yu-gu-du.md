@@ -15,7 +15,6 @@ mode: comparison
 entry: 通讯录和群聊加得越来越满，真到难过或想找人吃顿饭时，却翻半天找不出一个打得出电话的人。
 related:
   - qing-xu
-  - xing-fu
   - ren-sheng-zhe-xue
 date: '2026-11-21'
 books:
