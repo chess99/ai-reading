@@ -1,6 +1,6 @@
 # 主题书单待入库作品
 
-当前有 73 部作品待补解读，涉及 50 个主题。
+当前有 77 部作品待补解读，涉及 51 个主题。
 
 本表从主题书单汇总，以作品与作者区分同名书；起读用途和出现次数用于安排入库，不代表作品质量排名。版本、译名和购买信息需在入库时核对，不能把同名馆藏直接替换进来。
 
@@ -20,6 +20,7 @@
 | 气候变迁：亟待解决的人类共同问题 | 马克·马斯林 | Climate Change: A Very Short Introduction | 1 | [气候、能源与环境选择](../topics/huan-jing-qi-hou-ke-chi-xu.md) |
 | 人的宗教 | 休斯顿·史密斯 | The World's Religions | 1 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
 | 如何听懂音乐 | 艾伦·科普兰 | What to Listen for in Music | 1 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
+| 万古江河 | 许倬云 | — | 1 | [中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 为什么要相信达尔文 | 杰里·科因 | Why Evolution Is True | 1 | [生命、演化与相互依存](../topics/sheng-ming-yan-hua.md) |
 | 转行 | 埃米尼亚·伊瓦拉 | Working Identity | 1 | [职业选择与转型](../topics/zhi-ye-xuan-ze.md) |
 | Friendship | 莉迪娅·丹沃思 | Friendship | 1 | [友情、孤独与社会连接](../topics/you-yi-yu-gu-du.md) |
@@ -30,6 +31,7 @@
 | 自我关怀的力量 | 克里斯廷·内夫 | Self-Compassion | 0 | [反复想、迟迟不行动时读什么](../topics/jing-shen-nei-hao.md)、[怎样建立更稳定的自我评价](../topics/wen-ding-zi-zun.md) |
 | 霸权之后 | 罗伯特·基欧汉 | After Hegemony | 0 | [国际秩序、合作与冲突](../topics/guo-ji-zhi-xu-di-yuan.md) |
 | 斑马为什么不得胃溃疡 | 罗伯特·萨波尔斯基 | Why Zebras Don't Get Ulcers | 0 | [理解压力与恢复](../topics/ya-li-hui-fu.md) |
+| 波峰与波谷 | 阎步克 | — | 0 | [中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 成瘾与大脑 | 玛亚·莎拉维兹 | Unbroken Brain | 0 | [理解成瘾与恢复](../topics/cheng-yin-shi-kong-hui-fu.md) |
 | 从一到无穷大 | 乔治·伽莫夫 | One Two Three… Infinity | 0 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
 | 大国政治的悲剧 | 约翰·米尔斯海默 | The Tragedy of Great Power Politics | 0 | [国际秩序、合作与冲突](../topics/guo-ji-zhi-xu-di-yuan.md) |
@@ -39,6 +41,7 @@
 | 孤独世纪 | 诺瑞娜·赫兹 | The Lonely Century | 0 | [友情、孤独与社会连接](../topics/you-yi-yu-gu-du.md) |
 | 观看之道 | 约翰·伯格 | Ways of Seeing | 0 | [观看艺术：作品、形式与历史](../topics/yi-shu-shen-mei.md) |
 | 国际政治中的知觉与错误知觉 | 罗伯特·杰维斯 | Perception and Misperception in International Politics | 0 | [国际秩序、合作与冲突](../topics/guo-ji-zhi-xu-di-yuan.md) |
+| 忽必烈的挑战 | 杉山正明 | クビライの挑戦 | 0 | [中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 货币金融学 | 弗雷德里克·S.米什金 | The Economics of Money, Banking, and Financial Markets | 0 | [市场周期、信用与宏观风险](../topics/shi-chang-zhou-qi-hong-guan-feng-xian.md) |
 | 技术的社会形成 | 唐纳德·麦肯齐,朱迪·瓦吉曼 | The Social Shaping of Technology | 0 | [技术怎样进入社会](../topics/ji-shu-she-hui.md) |
 | 加速 | 妮科尔·福斯格伦,耶斯·亨布尔,吉恩·金 | Accelerate | 0 | [产品团队与可靠交付](../topics/chan-pin-zu-zhi-jiao-fu.md) |
@@ -48,6 +51,7 @@
 | 冷启动 | 安德鲁·陈 | The Cold Start Problem | 0 | [平台、网络效应与冷启动](../topics/ping-tai-wang-luo-xiao-ying.md) |
 | 力量训练基础 | 马克·瑞比托 | Starting Strength | 0 | [按目标理解运动与体能](../topics/yun-dong-ti-neng.md) |
 | 聆听音乐 | 克雷格·莱特 | Listening to Music | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
+| 漫长的余生 | 罗新 | — | 0 | [中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 青春期大脑风暴 | 丹尼尔·西格尔 | Brainstorm | 0 | [陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
 | 情绪 | 莉莎·费德曼·巴瑞特 | How Emotions Are Made | 0 | [理解日常情绪](../topics/qing-xu.md) |
 | 情绪勒索 | 苏珊·福沃德,唐娜·弗雷泽 | Emotional Blackmail | 0 | [关系中的控制、边界与安全](../topics/guan-xi-an-quan-bian-jie.md) |
