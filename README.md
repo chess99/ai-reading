@@ -32,7 +32,7 @@
 ├── topics/                  # 跨书主题阅读策展文稿（与书库独立选书）
 ├── docs/                    # 分类计划、策展规范与待补书单（topic-book-backlog.md）
 ├── .nextjs-site/            # Next.js 静态站点工程与全文索引脚本
-└── AGENTS.md                # 仓库协作、书目命名与策展规范（CLAUDE.md 软链至此）
+└── AGENTS.md                # 仓库协作、书目命名与策展规范
 ```
 
 ## 本地开发与构建
