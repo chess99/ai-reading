@@ -116,7 +116,8 @@
     "slug": "ru-he-ti-sheng-gou-tong-yu-biao-da",
     "title": "如何提升沟通与表达",
     "targets": [
-      "gou-tong-biao-da"
+      "kun-nan-tan-hua",
+      "chen-shu-yu-yan-jiang"
     ]
   },
   {
@@ -187,7 +188,9 @@
     "slug": "ru-he-ting-zhi-jing-shen-nei-hao",
     "title": "如何停止精神内耗",
     "targets": [
-      "jing-shen-nei-hao"
+      "qing-xu",
+      "wen-ding-zi-zun",
+      "ke-chi-xu-xi-guan"
     ]
   },
   {
@@ -293,7 +296,7 @@
     "slug": "ti-gao-shen-du-gong-zuo-neng-li",
     "title": "如何提高深度工作能力",
     "targets": [
-      "shen-du-gong-zuo"
+      "shi-jian-jing-li-xi-tong"
     ]
   },
   {
@@ -588,6 +591,30 @@
     "title": "产品从 0 到 1",
     "targets": [
       "chan-pin-fa-xian"
+    ]
+  },
+  {
+    "slug": "shen-du-gong-zuo",
+    "title": "怎样保护专注并完成重要工作",
+    "targets": [
+      "shi-jian-jing-li-xi-tong"
+    ]
+  },
+  {
+    "slug": "gou-tong-biao-da",
+    "title": "沟通、困难谈话与清楚表达",
+    "targets": [
+      "kun-nan-tan-hua",
+      "chen-shu-yu-yan-jiang"
+    ]
+  },
+  {
+    "slug": "jing-shen-nei-hao",
+    "title": "反复想、迟迟不行动时读什么",
+    "targets": [
+      "qing-xu",
+      "wen-ding-zi-zun",
+      "ke-chi-xu-xi-guan"
     ]
   }
 ]
