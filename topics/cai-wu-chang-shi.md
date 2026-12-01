@@ -16,7 +16,7 @@ related:
   - chang-qi-tou-zi
   - shuai-lao-ji-bing-zhao-hu
   - gong-zuo-zhu-fang
-  - xiao-fei-zhu-yi-jie-ceng
+  - xiao-fei-wen-hua
 date: '2026-11-20'
 books:
   - title: 小狗钱钱

@@ -363,7 +363,8 @@
     "slug": "kan-dong-xiao-fei-zhu-yi-cai-fu-yu-jie-ceng-ji-hui",
     "title": "看懂消费主义、财富与阶层机会",
     "targets": [
-      "xiao-fei-zhu-yi-jie-ceng"
+      "xiao-fei-wen-hua",
+      "cai-fu-yu-jie-ceng-liu-dong"
     ]
   },
   {
@@ -556,6 +557,14 @@
     "title": "如何建立领导力与团队协作",
     "targets": [
       "tuan-dui-xie-zuo"
+    ]
+  },
+  {
+    "slug": "xiao-fei-zhu-yi-jie-ceng",
+    "title": "消费、财富与机会差距",
+    "targets": [
+      "xiao-fei-wen-hua",
+      "cai-fu-yu-jie-ceng-liu-dong"
     ]
   }
 ]
