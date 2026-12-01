@@ -385,7 +385,7 @@
     "slug": "ru-he-li-jie-xing-fu",
     "title": "如何理解幸福",
     "targets": [
-      "xing-fu"
+      "ren-sheng-zhe-xue"
     ]
   },
   {
@@ -565,6 +565,22 @@
     "targets": [
       "xiao-fei-wen-hua",
       "cai-fu-yu-jie-ceng-liu-dong"
+    ]
+  },
+  {
+    "slug": "xing-fu",
+    "title": "幸福与好生活的不同答案",
+    "targets": [
+      "ren-sheng-zhe-xue"
+    ]
+  },
+  {
+    "slug": "ke-huan-tui-li-xu-shi-shi-jie",
+    "title": "科幻、推理与奇幻：虚构世界里的思想实验",
+    "targets": [
+      "ke-huan-si-xiang-shi-yan",
+      "tui-li-xiao-shuo",
+      "qi-huan-shi-jie"
     ]
   }
 ]

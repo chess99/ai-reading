@@ -1,6 +1,6 @@
 # 主题书单待入库作品
 
-当前有 122 部作品待补解读，涉及 63 个主题。
+当前有 171 部作品待补解读，涉及 74 个主题。
 
 本表从主题书单汇总，以作品与作者区分同名书；起读用途和出现次数用于安排入库，不代表作品质量排名。版本、译名和购买信息需在入库时核对，不能把同名馆藏直接替换进来。
 
@@ -11,37 +11,50 @@
 | 漫长的余生 | 罗新 | — | 1 | [历史学家怎样从史料写出历史](../topics/shi-liao-yu-li-shi-xie-zuo.md)、[中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 目标 | 艾利·高德拉特,杰夫·科克斯 | The Goal | 1 | [看懂商业模式与公司经营](../topics/shang-ye-mo-shi-jing-ying.md)、[组织流程与持续改进](../topics/zu-zhi-yun-zhuan.md) |
 | 不平等的童年 | 安妮特·拉鲁 | Unequal Childhoods: Class, Race, and Family Life | 1 | [财富怎样代际传递，机会怎样分化](../topics/cai-fu-yu-jie-ceng-liu-dong.md) |
+| 忏悔录 | 奥古斯丁 | Confessiones | 1 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
 | 持续发现 | 特蕾莎·托雷斯 | Continuous Discovery Habits | 1 | [持续发现值得做的产品](../topics/chan-pin-fa-xian.md) |
 | 打开量化投资的黑箱 | 里希·K.纳兰 | Inside the Black Box | 1 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
+| 地海巫师 | 厄休拉·勒古恩 | A Wizard of Earthsea | 1 | [怎样读奇幻世界](../topics/qi-huan-shi-jie.md) |
+| 电影艺术：形式与风格 | 大卫·波德维尔,克里斯汀·汤普森,杰夫·史密斯 | Film Art: An Introduction | 1 | [怎样看一场电影](../topics/dian-ying-guan-kan.md) |
 | 风险认知 | 格尔德·吉仁泽 | Risk Savvy | 1 | [怎样理解概率、风险与预测](../topics/gai-lv-feng-xian-yu-ce.md) |
+| 福尔摩斯冒险史 | 阿瑟·柯南·道尔 | The Adventures of Sherlock Holmes | 1 | [推理小说怎样安排线索与真相](../topics/tui-li-xiao-shuo.md) |
 | 格鲁夫给经理人的第一课 | 安迪·格鲁夫 | High Output Management | 1 | [从自己做好到带人做好](../topics/you-xiao-guan-li-zhe.md) |
-| 给孩子的诗 | 北岛 | — | 1 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
+| 给孩子的诗 | 北岛编 | — | 1 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
 | 工业革命 | 罗伯特·C. 艾伦 | The Industrial Revolution: A Very Short Introduction | 1 | [工业化怎样改变普通人的生活](../topics/jing-ji-shi.md) |
 | 货币崛起 | 尼尔·弗格森 | The Ascent of Money: A Financial History of the World | 1 | [信用、银行与金融危机的历史](../topics/jin-rong-shi.md) |
+| 建筑体验 | 斯蒂恩·艾勒·拉斯姆森 | Om at opleve arkitektur | 1 | [怎样读懂一座建筑](../topics/jian-zhu-yue-du.md) |
 | 江村经济 | 费孝通 | Peasant Life in China: A Field Study of Country Life in the Yangtze Valley | 1 | [从田野进入人类学](../topics/ren-lei-xue-yu-tian-ye.md) |
 | 量化交易 | 欧内斯特·P.陈 | Quantitative Trading | 1 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 没关系，是悲伤啊！ | 梅根·德凡 | It's OK That You're Not OK | 1 | [面对丧失与哀伤](../topics/sang-shi-ai-shang-si-wang.md) |
 | 魔鬼数学 | 乔丹·艾伦伯格 | How Not to Be Wrong | 1 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
+| 你的第一本哲学书 | 托马斯·内格尔 | What Does It All Mean? A Very Short Introduction to Philosophy | 1 | [从问题进入西方哲学](../topics/xi-fang-zhe-xue-ru-men.md) |
+| 彷徨 | 鲁迅 | — | 1 | [在小说中读权力与日常生活](../topics/quan-li-yu-ri-chang-wen-xue.md) |
 | 气候变迁：亟待解决的人类共同问题 | 马克·马斯林 | Climate Change: A Very Short Introduction | 1 | [气候、能源与环境选择](../topics/huan-jing-qi-hou-ke-chi-xu.md) |
-| 人的宗教 | 休斯顿·史密斯 | The World's Religions | 1 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
 | 如何听懂音乐 | 艾伦·科普兰 | What to Listen for in Music | 1 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
+| 神堂记忆 | 景军 | The Temple of Memories: History, Power, and Morality in a Chinese Village | 1 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
+| 唐诗三百首 | 蘅塘退士编 | — | 1 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
 | 万古江河 | 许倬云 | — | 1 | [中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 为什么要相信达尔文 | 杰里·科因 | Why Evolution Is True | 1 | [生命、演化与相互依存](../topics/sheng-ming-yan-hua.md) |
+| 这是不是个人 | 普里莫·莱维 | Se questo è un uomo | 1 | [面对痛苦、限制与意义](../topics/tong-ku-zi-you-yi-yi.md) |
 | 转行 | 埃米尼亚·伊瓦拉 | Working Identity | 1 | [职业选择与转型](../topics/zhi-ye-xuan-ze.md) |
 | 做新闻 | 盖伊·塔奇曼 | Making News: A Study in the Construction of Reality | 1 | [媒体、信息与公共讨论](../topics/mei-ti-gong-gong-tao-lun.md) |
 | Friendship | 莉迪娅·丹沃思 | Friendship | 1 | [友情、孤独与社会连接](../topics/you-yi-yu-gu-du.md) |
 | 伯克毕生发展心理学 | 劳拉·伯克 | Development Through the Lifespan | 0 | [儿童发展与安全关系](../topics/er-tong-an-quan-gan-fa-zhan.md)、[陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
+| 功利主义 | 约翰·斯图亚特·穆勒 | Utilitarianism | 0 | [公平与正义：不同原则怎样争论](../topics/gong-ping-zheng-yi.md)、[从问题进入西方哲学](../topics/xi-fang-zhe-xue-ru-men.md) |
 | 礼物的流动 | 阎云翔 | The Flow of Gifts: Reciprocity and Social Networks in a Chinese Village | 0 | [从田野进入人类学](../topics/ren-lei-xue-yu-tian-ye.md)、[消费怎样表达身份和地位](../topics/xiao-fei-wen-hua.md) |
 | 为什么学生不喜欢上学？ | 丹尼尔·威林厄姆 | Why Don't Students Like School? | 0 | [怎样学得会、记得住、用得上](../topics/chang-qi-xue-xi.md)、[营造家庭学习与阅读环境](../topics/jia-ting-xue-xi-jiao-yu-huan-jing.md) |
 | 政治秩序与政治衰败 | 弗朗西斯·福山 | Political Order and Political Decay: From the Industrial Revolution to the Globalization of Democracy | 0 | [国家与文明兴衰的不同解释](../topics/wen-ming-xing-shuai.md)、[制度、公共权力与纠错](../topics/zhi-du-quan-li.md) |
 | 中国居民膳食指南 | 中国营养学会 | — | 0 | [建立能持续的健康生活](../topics/jian-kang-sheng-huo.md)、[饮食与代谢：怎样判断建议](../topics/yin-shi-dai-xie.md) |
 | 中国女工 | 潘毅 | Made in China: Women Factory Workers in a Global Workplace | 0 | [当工作和住处都不稳定](../topics/gong-zuo-zhu-fang.md)、[性别如何进入社会结构](../topics/xing-bie-she-hui-jie-gou.md) |
 | 自我关怀的力量 | 克里斯廷·内夫 | Self-Compassion | 0 | [反复想、迟迟不行动时读什么](../topics/jing-shen-nei-hao.md)、[怎样建立更稳定的自我评价](../topics/wen-ding-zi-zun.md) |
+| 15世纪意大利的绘画与经验 | 迈克尔·巴克森德尔 | Painting and Experience in Fifteenth-Century Italy | 0 | [观看艺术：作品、形式与历史](../topics/yi-shu-shen-mei.md) |
 | 霸权之后 | 罗伯特·基欧汉 | After Hegemony: Cooperation and Discord in the World Political Economy | 0 | [国际秩序、合作与冲突](../topics/guo-ji-zhi-xu-di-yuan.md) |
 | 斑马为什么不得胃溃疡 | 罗伯特·萨波尔斯基 | Why Zebras Don't Get Ulcers | 0 | [理解压力与恢复](../topics/ya-li-hui-fu.md) |
+| 豹 | 朱塞佩·托马西·迪·兰佩杜萨 | Il Gattopardo | 0 | [时代怎样改变小说人物的选择](../topics/xiao-shuo-ming-yun-ren-xing.md) |
 | 波峰与波谷 | 阎步克 | — | 0 | [中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 成瘾与大脑 | 玛亚·莎拉维兹 | Unbroken Brain | 0 | [理解成瘾与恢复](../topics/cheng-yin-shi-kong-hui-fu.md) |
 | 城市小空间的社会生活 | 威廉·H. 怀特 | The Social Life of Small Urban Spaces | 0 | [街区、土地与城市生活](../topics/cheng-shi-kong-jian.md) |
+| 传习录 | 王守仁述,门人辑 | — | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
 | 从一到无穷大 | 乔治·伽莫夫 | One Two Three… Infinity | 0 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
 | 打破社交媒体棱镜 | 克里斯·贝尔 | Breaking the Social Media Prism: How to Make Our Platforms Less Polarizing | 0 | [媒体、信息与公共讨论](../topics/mei-ti-gong-gong-tao-lun.md) |
 | 大分流 | 彭慕兰 | The Great Divergence: China, Europe, and the Making of the Modern World Economy | 0 | [国家与文明兴衰的不同解释](../topics/wen-ming-xing-shuai.md) |
@@ -50,6 +63,12 @@
 | 大西洋世界形成中的非洲和非洲人 | 约翰·桑顿 | Africa and Africans in the Making of the Atlantic World, 1400–1800 | 0 | [世界历史：时间、连接与经验](../topics/shi-jie-li-shi.md) |
 | 当我们一起 | 维伟克·莫西 | Together | 0 | [友情、孤独与社会连接](../topics/you-yi-yu-gu-du.md) |
 | 档案之魅 | 阿莱特·法尔热 | Le Goût de l’archive | 0 | [历史学家怎样从史料写出历史](../topics/shi-liao-yu-li-shi-xie-zuo.md) |
+| 导演 | 西德尼·吕美特 | Making Movies | 0 | [怎样看一场电影](../topics/dian-ying-guan-kan.md) |
+| 道德形而上学奠基 | 伊曼努尔·康德 | Grundlegung zur Metaphysik der Sitten | 0 | [从问题进入西方哲学](../topics/xi-fang-zhe-xue-ru-men.md) |
+| 第一哲学沉思集 | 勒内·笛卡尔 | Meditationes de prima philosophia | 0 | [从问题进入西方哲学](../topics/xi-fang-zhe-xue-ru-men.md) |
+| 点与线 | 松本清张 | 点と線 | 0 | [推理小说怎样安排线索与真相](../topics/tui-li-xiao-shuo.md) |
+| 电影是什么？ | 安德烈·巴赞 | Qu’est-ce que le cinéma ? | 0 | [怎样看一场电影](../topics/dian-ying-guan-kan.md) |
+| 都柏林人 | 詹姆斯·乔伊斯 | Dubliners | 0 | [怎样读一篇小说](../topics/wen-xue-ren-wen.md) |
 | 都市财富 | 约翰·R. 洛根,哈威·L. 莫洛奇 | Urban Fortunes: The Political Economy of Place | 0 | [街区、土地与城市生活](../topics/cheng-shi-kong-jian.md) |
 | 对赌 | 安妮·杜克 | Thinking in Bets | 0 | [如何做重大决策](../topics/zhong-da-jue-ce.md) |
 | 非传统营销 | 拜伦·夏普 | How Brands Grow | 0 | [理解营销与增长](../topics/zeng-zhang-ying-xiao.md) |
@@ -58,44 +77,66 @@
 | 公共事物的治理之道 | 埃莉诺·奥斯特罗姆 | Governing the Commons: The Evolution of Institutions for Collective Action | 0 | [制度、公共权力与纠错](../topics/zhi-du-quan-li.md) |
 | 公众及其问题 | 约翰·杜威 | The Public and Its Problems | 0 | [媒体、信息与公共讨论](../topics/mei-ti-gong-gong-tao-lun.md) |
 | 公众舆论 | 沃尔特·李普曼 | Public Opinion | 0 | [媒体、信息与公共讨论](../topics/mei-ti-gong-gong-tao-lun.md) |
-| 功利主义 | 约翰·斯图亚特·穆勒 | Utilitarianism | 0 | [公平与正义：不同原则怎样争论](../topics/gong-ping-zheng-yi.md) |
 | 孤独世纪 | 诺瑞娜·赫兹 | The Lonely Century | 0 | [友情、孤独与社会连接](../topics/you-yi-yu-gu-du.md) |
 | 观看之道 | 约翰·伯格 | Ways of Seeing | 0 | [观看艺术：作品、形式与历史](../topics/yi-shu-shen-mei.md) |
 | 国际政治中的知觉与错误知觉 | 罗伯特·杰维斯 | Perception and Misperception in International Politics | 0 | [国际秩序、合作与冲突](../topics/guo-ji-zhi-xu-di-yuan.md) |
+| 黑暗的左手 | 厄休拉·勒古恩 | The Left Hand of Darkness | 0 | [科幻如何用假设改变世界](../topics/ke-huan-si-xiang-shi-yan.md) |
 | 忽必烈的挑战 | 杉山正明 | クビライの挑戦 | 0 | [中国历史：通史与具体时代](../topics/zhong-guo-li-shi.md) |
 | 货币金融学 | 弗雷德里克·S.米什金 | The Economics of Money, Banking, and Financial Markets | 0 | [市场周期、信用与宏观风险](../topics/shi-chang-zhou-qi-hong-guan-feng-xian.md) |
 | 技术的社会形成 | 唐纳德·麦肯齐,朱迪·瓦吉曼 | The Social Shaping of Technology | 0 | [技术怎样进入社会](../topics/ji-shu-she-hui.md) |
 | 加速 | 妮科尔·福斯格伦,耶斯·亨布尔,吉恩·金 | Accelerate | 0 | [产品团队与可靠交付](../topics/chan-pin-zu-zhi-jiao-fu.md) |
+| 建筑：形式、空间和秩序 | 程大锦 | Architecture: Form, Space, and Order | 0 | [怎样读懂一座建筑](../topics/jian-zhu-yue-du.md) |
+| 建筑养成记 | 斯图尔特·布兰德 | How Buildings Learn: What Happens After They're Built | 0 | [怎样读懂一座建筑](../topics/jian-zhu-yue-du.md) |
 | 交易与交易所 | 拉里·哈里斯 | Trading and Exchanges | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 焦虑症与恐惧症手册 | 艾德蒙·伯恩 | The Anxiety and Phobia Workbook | 0 | [理解焦虑与抑郁](../topics/jiao-lv-yi-yu.md) |
 | 姐妹们与陌生人 | 艾米莉·洪尼格 | Sisters and Strangers: Women in the Shanghai Cotton Mills, 1919–1949 | 0 | [工业化怎样改变普通人的生活](../topics/jing-ji-shi.md) |
 | 金融机器学习的进展 | 马科斯·洛佩斯·德·普拉多 | Advances in Financial Machine Learning | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 金融之王 | 利雅卡特·艾哈迈德 | Lords of Finance: The Bankers Who Broke the World | 0 | [信用、银行与金融危机的历史](../topics/jin-rong-shi.md) |
 | 近代中国的银行业 | 程麟荪 | Banking in Modern China: Entrepreneurs, Professional Managers, and the Development of Chinese Banks, 1897–1937 | 0 | [信用、银行与金融危机的历史](../topics/jin-rong-shi.md) |
+| 近思录 | 朱熹,吕祖谦编 | — | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
 | 冷启动 | 安德鲁·陈 | The Cold Start Problem | 0 | [平台、网络效应与冷启动](../topics/ping-tai-wang-luo-xiao-ying.md) |
 | 力量训练基础 | 马克·瑞比托 | Starting Strength | 0 | [按目标理解运动与体能](../topics/yun-dong-ti-neng.md) |
 | 历史学家的技艺 | 马克·布洛赫 | Apologie pour l’histoire ou Métier d’historien | 0 | [历史学家怎样从史料写出历史](../topics/shi-liao-yu-li-shi-xie-zuo.md) |
 | 聆听音乐 | 克雷格·莱特 | Listening to Music | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
+| 六祖坛经 | 惠能说,门人传录 | — | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
 | 伦巴第街 | 沃尔特·白芝浩 | Lombard Street: A Description of the Money Market | 0 | [信用、银行与金融危机的历史](../topics/jin-rong-shi.md) |
+| 罗杰疑案 | 阿加莎·克里斯蒂 | The Murder of Roger Ackroyd | 0 | [推理小说怎样安排线索与真相](../topics/tui-li-xiao-shuo.md) |
 | 马丁·盖尔归来 | 娜塔莉·泽蒙·戴维斯 | The Return of Martin Guerre | 0 | [历史学家怎样从史料写出历史](../topics/shi-liao-yu-li-shi-xie-zuo.md) |
+| 孟子 | 孟轲及其弟子 | — | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
+| 魔戒 | J. R. R. 托尔金 | The Lord of the Rings | 0 | [怎样读奇幻世界](../topics/qi-huan-shi-jie.md) |
+| 墨子 | 墨翟及后学 | — | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
 | 奶酪与蛆虫 | 卡洛·金茨堡 | Il formaggio e i vermi: Il cosmo di un mugnaio del ’500 | 0 | [历史学家怎样从史料写出历史](../topics/shi-liao-yu-li-shi-xie-zuo.md) |
+| 你一生的故事 | 特德·姜 | Stories of Your Life and Others | 0 | [科幻如何用假设改变世界](../topics/ke-huan-si-xiang-shi-yan.md) |
+| 皮拉内西 | 苏珊娜·克拉克 | Piranesi | 0 | [怎样读奇幻世界](../topics/qi-huan-shi-jie.md) |
 | 青春期大脑风暴 | 丹尼尔·西格尔 | Brainstorm | 0 | [陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
+| 倾城之恋 | 张爱玲 | — | 0 | [时代怎样改变小说人物的选择](../topics/xiao-shuo-ming-yun-ren-xing.md) |
 | 情绪 | 莉莎·费德曼·巴瑞特 | How Emotions Are Made | 0 | [理解日常情绪](../topics/qing-xu.md) |
 | 情绪勒索 | 苏珊·福沃德,唐娜·弗雷泽 | Emotional Blackmail | 0 | [关系中的控制、边界与安全](../topics/guan-xi-an-quan-bian-jie.md) |
 | 区分：判断力的社会批判 | 皮埃尔·布尔迪厄 | La Distinction: Critique sociale du jugement | 0 | [消费怎样表达身份和地位](../topics/xiao-fei-wen-hua.md) |
+| 人的宗教 | 休斯顿·史密斯 | The World's Religions | 0 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
+| 人类理解研究 | 大卫·休谟 | An Enquiry concerning Human Understanding | 0 | [从问题进入西方哲学](../topics/xi-fang-zhe-xue-ru-men.md) |
 | 人人都在晒，凭什么你出彩？ | 奥斯丁·克莱恩 | Show Your Work! | 0 | [让能力转化为职业机会](../topics/zhi-ye-zi-ben.md) |
 | 日常生活中的自我呈现 | 欧文·戈夫曼 | The Presentation of Self in Everyday Life | 0 | [从日常生活进入社会学](../topics/she-hui-xue-gong-tong-sheng-huo.md) |
+| 如何聆听爵士乐 | 特德·焦亚 | How to Listen to Jazz | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
+| 三口棺材 | 约翰·狄克森·卡尔 | The Hollow Man | 0 | [推理小说怎样安排线索与真相](../topics/tui-li-xiao-shuo.md) |
 | 社会学 | 安东尼·吉登斯,菲利普·萨顿 | Sociology | 0 | [从日常生活进入社会学](../topics/she-hui-xue-gong-tong-sheng-huo.md) |
-| 审判 | 弗兰茨·卡夫卡 | The Trial | 0 | [在小说中读权力与日常生活](../topics/quan-li-yu-ri-chang-wen-xue.md) |
+| 审判 | 弗兰茨·卡夫卡 | Der Process | 0 | [在小说中读权力与日常生活](../topics/quan-li-yu-ri-chang-wen-xue.md) |
+| 生活中的意义 | 苏珊·沃尔夫 | Meaning in Life and Why It Matters | 0 | [什么样的一生算过得好](../topics/ren-sheng-zhe-xue.md) |
 | 失智与痴呆老人家庭照护手册 | 南希·梅丝,彼得·拉宾斯 | The 36-Hour Day | 0 | [面对衰老与长期照护](../topics/shuai-lao-ji-bing-zhao-hu.md) |
 | 诗的八堂课 | 江弱水 | — | 0 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
+| 视听：幻觉的构建 | 米歇尔·希翁 | L’Audio-vision : son et image au cinéma | 0 | [怎样看一场电影](../topics/dian-ying-guan-kan.md) |
 | 数学：确定性的丧失 | 莫里斯·克莱因 | Mathematics: The Loss of Certainty | 0 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
+| 漱玉词 | 李清照 | — | 0 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
 | 四千周 | 奥利弗·伯克曼 | Four Thousand Weeks | 0 | [管理时间、承诺与精力](../topics/shi-jian-jing-li-xi-tong.md) |
+| 苏州古典园林 | 刘敦桢主编 | — | 0 | [怎样读懂一座建筑](../topics/jian-zhu-yue-du.md) |
+| 素食者 | 韩江 | 채식주의자 | 0 | [身体、身份与他人的目光](../topics/shen-ti-shen-fen-wen-xue.md) |
+| 索拉里斯星 | 斯坦尼斯瓦夫·莱姆 | Solaris | 0 | [科幻如何用假设改变世界](../topics/ke-huan-si-xiang-shi-yan.md) |
 | 他为什么打我 | 伦迪·班克罗夫特 | Why Does He Do That? | 0 | [关系中的控制、边界与安全](../topics/guan-xi-an-quan-bian-jie.md) |
-| 唐诗三百首 | 蘅塘退士 | — | 0 | [怎样接近一首诗](../topics/shi-ge-yue-du.md) |
 | 甜与权力 | 西敏司 | Sweetness and Power: The Place of Sugar in Modern History | 0 | [世界历史：时间、连接与经验](../topics/shi-jie-li-shi.md) |
 | 统计的艺术 | 戴维·施皮格尔霍尔特 | The Art of Statistics | 0 | [如何判断论证、数据与证据](../topics/zheng-ju-pan-duan.md) |
+| 图像中国建筑史 | 梁思成 | A Pictorial History of Chinese Architecture | 0 | [怎样读懂一座建筑](../topics/jian-zhu-yue-du.md) |
 | 退出、呼吁与忠诚 | 阿尔伯特·赫希曼 | Exit, Voice, and Loyalty | 0 | [制度、公共权力与纠错](../topics/zhi-du-quan-li.md) |
+| 瓦解 | 钦努阿·阿契贝 | Things Fall Apart | 0 | [时代怎样改变小说人物的选择](../topics/xiao-shuo-ming-yun-ren-xing.md) |
 | 维米尔的帽子 | 卜正民 | Vermeer's Hat: The Seventeenth Century and the Dawn of the Global World | 0 | [世界历史：时间、连接与经验](../topics/shi-jie-li-shi.md) |
 | 文化的解释 | 克利福德·格尔茨 | The Interpretation of Cultures | 0 | [从田野进入人类学](../topics/ren-lei-xue-yu-tian-ye.md) |
 | 卧底经济学4：世界经济运行的真相 | 蒂姆·哈福德 | The Undercover Economist Strikes Back: How to Run or Ruin an Economy | 0 | [理解经济怎样运行](../topics/jing-ji-yun-xing.md) |
@@ -103,25 +144,33 @@
 | 无政府、国家和乌托邦 | 罗伯特·诺奇克 | Anarchy, State, and Utopia | 0 | [公平与正义：不同原则怎样争论](../topics/gong-ping-zheng-yi.md) |
 | 西太平洋上的航海者 | 布罗尼斯拉夫·马林诺夫斯基 | Argonauts of the Western Pacific | 0 | [从田野进入人类学](../topics/ren-lei-xue-yu-tian-ye.md) |
 | 西西弗神话 | 阿尔贝·加缪 | Le Mythe de Sisyphe | 0 | [面对痛苦、限制与意义](../topics/tong-ku-zi-you-yi-yi.md) |
+| 溪山琴况 | 徐上瀛 | — | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
+| 嫌疑人X的献身 | 东野圭吾 | 容疑者Xの献身 | 0 | [推理小说怎样安排线索与真相](../topics/tui-li-xiao-shuo.md) |
 | 信息规则 | 卡尔·夏皮罗,哈尔·瓦里安 | Information Rules | 0 | [平台、网络效应与冷启动](../topics/ping-tai-wang-luo-xiao-ying.md) |
+| 荀子 | 荀况 | — | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
+| 伊凡·杰尼索维奇的一天 | 亚历山大·索尔仁尼琴 | Один день Ивана Денисовича | 0 | [在小说中读权力与日常生活](../topics/quan-li-yu-ri-chang-wen-xue.md) |
 | 因子投资：方法与实践 | 石川,刘洋溢,连祥斌 | — | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
-| 音乐的故事 | 霍华德·古多尔 | The Story of Music | 0 | [怎样更细致地听音乐](../topics/yin-yue-qing-ting.md) |
 | 银行的秘密 | 加里·B. 戈顿 | Slapped by the Invisible Hand: The Panic of 2007 | 0 | [信用、银行与金融危机的历史](../topics/jin-rong-shi.md) |
 | 英国工人阶级状况 | 弗里德里希·恩格斯 | Die Lage der arbeitenden Klasse in England | 0 | [工业化怎样改变普通人的生活](../topics/jing-ji-shi.md) |
 | 由内而外的教养 | 丹尼尔·西格尔,玛丽·哈策尔 | Parenting from the Inside Out | 0 | [做足够好的父母](../topics/zu-gou-hao-de-fu-mu.md) |
+| 游叙弗伦 | 柏拉图 | Εὐθύφρων | 0 | [从问题进入西方哲学](../topics/xi-fang-zhe-xue-ru-men.md) |
 | 与青春期和解 | 劳伦斯·斯坦伯格 | Age of Opportunity | 0 | [陪伴青春期的成长](../topics/qing-shao-nian-cheng-zhang.md) |
 | 预期收益 | 安蒂·伊尔马宁 | Expected Returns | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 怎样解题 | 乔治·波利亚 | How to Solve It | 0 | [数学怎样帮助理解问题](../topics/shu-xue-si-wei.md) |
 | 照护 | 凯博文 | The Soul of Care | 0 | [面对衰老与长期照护](../topics/shuai-lao-ji-bing-zhao-hu.md) |
+| 哲学的慰藉 | 波爱修斯 | De consolatione philosophiae | 0 | [面对痛苦、限制与意义](../topics/tong-ku-zi-you-yi-yi.md) |
 | 这个世界运作的真相 | 瓦茨拉夫·史密尔 | How the World Really Works | 0 | [技术背后的材料、工程与能源](../topics/wu-zhi-ji-shu.md) |
 | 正义的理念 | 阿马蒂亚·森 | The Idea of Justice | 0 | [公平与正义：不同原则怎样争论](../topics/gong-ping-zheng-yi.md) |
 | 职场妈妈不下班 | 阿莉·拉塞尔·霍克希尔德,安妮·马查格 | The Second Shift | 0 | [性别如何进入社会结构](../topics/xing-bie-she-hui-jie-gou.md) |
 | 至关重要的关系 | 里德·霍夫曼,本·卡斯诺瓦 | The Start-up of You | 0 | [让能力转化为职业机会](../topics/zhi-ye-zi-ben.md) |
+| 致美诺伊克斯书 | 伊壁鸠鲁 | Ἐπιστολὴ πρὸς Μενοικέα | 0 | [什么样的一生算过得好](../topics/ren-sheng-zhe-xue.md) |
 | 中国国家治理的制度逻辑 | 周雪光 | — | 0 | [理解现代中国的社会与治理](../topics/zhong-guo-xian-dai-zhuan-xing.md) |
+| 中国哲学简史 | 冯友兰 | A Short History of Chinese Philosophy | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
 | 主动投资组合管理 | 理查德·C.格林诺德,罗纳德·N.卡恩 | Active Portfolio Management | 0 | [量化投资与系统化交易](../topics/liang-hua-tou-zi.md) |
 | 转型中的地方政府：官员激励与治理 | 周黎安 | — | 0 | [理解现代中国的社会与治理](../topics/zhong-guo-xian-dai-zhuan-xing.md) |
-| 宗教的七种理论 | 包尔丹 | Seven Theories of Religion | 0 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
-| 宗教生活的基本形式 | 埃米尔·涂尔干 | The Elementary Forms of Religious Life | 0 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
+| 庄子 | 庄周及后学 | — | 0 | [中国思想传统怎样争论](../topics/zhong-guo-si-xiang-chuan-tong.md) |
+| 宗教生活的基本形式 | 埃米尔·涂尔干 | Les formes élémentaires de la vie religieuse | 0 | [理解宗教、经验与共同生活](../topics/zong-jiao-jing-yan.md) |
+| 最蓝的眼睛 | 托妮·莫里森 | The Bluest Eye | 0 | [身体、身份与他人的目光](../topics/shen-ti-shen-fen-wen-xue.md) |
 | Childhood and Child Labour in the British Industrial Revolution | 简·汉弗莱斯 | Childhood and Child Labour in the British Industrial Revolution | 0 | [工业化怎样改变普通人的生活](../topics/jing-ji-shi.md) |
 | Eat, Drink, and Be Healthy | 沃尔特·威利特,帕特里克·斯凯雷特 | Eat, Drink, and Be Healthy | 0 | [饮食与代谢：怎样判断建议](../topics/yin-shi-dai-xie.md) |
 | Get Your Loved One Sober | 罗伯特·迈耶斯,布伦达·沃尔夫 | Get Your Loved One Sober | 0 | [理解成瘾与恢复](../topics/cheng-yin-shi-kong-hui-fu.md) |
