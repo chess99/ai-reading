@@ -24,7 +24,7 @@
     "slug": "cong-0-dao-1-zuo-chan-pin",
     "title": "产品从 0 到 1",
     "targets": [
-      "chan-pin-0-dao-1"
+      "chan-pin-fa-xian"
     ]
   },
   {
@@ -38,7 +38,7 @@
     "slug": "ru-he-yan-zheng-chan-pin-ji-hui",
     "title": "如何验证产品机会",
     "targets": [
-      "chan-pin-0-dao-1"
+      "chan-pin-fa-xian"
     ]
   },
   {
@@ -511,7 +511,7 @@
     "slug": "chan-pin-ji-hui",
     "title": "如何验证产品机会",
     "targets": [
-      "chan-pin-0-dao-1"
+      "chan-pin-fa-xian"
     ]
   },
   {
@@ -581,6 +581,13 @@
       "ke-huan-si-xiang-shi-yan",
       "tui-li-xiao-shuo",
       "qi-huan-shi-jie"
+    ]
+  },
+  {
+    "slug": "chan-pin-0-dao-1",
+    "title": "产品从 0 到 1",
+    "targets": [
+      "chan-pin-fa-xian"
     ]
   }
 ]
