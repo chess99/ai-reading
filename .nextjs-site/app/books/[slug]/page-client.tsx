@@ -20,14 +20,15 @@ interface BookPageClientProps {
   bookTags: string[];
   categoryPath: string[];
   shelfCount: number;
-  bookShareDescription?: string;
-  pageUrl?: string;
+  bookShareTitle: string;
+  bookShareDescription: string;
+  pageUrl: string;
   wereadUrl?: string | null;
   relatedTopicCount?: number;
   relatedTopics?: React.ReactNode;
 }
 
-export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, categoryPath, shelfCount, bookShareDescription, pageUrl, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
+export default function BookPageClient({ children, bookSlug, bookTitle, bookAuthor, bookTags, categoryPath, shelfCount, bookShareTitle, bookShareDescription, pageUrl, wereadUrl, relatedTopicCount = 0, relatedTopics }: BookPageClientProps) {
   const [localTocOpen, setLocalTocOpen] = useState(false);
   const shelfLinkRef = useRef<HTMLAnchorElement>(null);
   useEffect(() => {
@@ -79,7 +80,14 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                 <h1 data-pagefind-meta="title" data-pagefind-weight="5" className="page-title break-words">{bookTitle}</h1>
                 <span data-pagefind-ignore className="hidden shrink-0 md:inline-flex">
                   <ShareButton
-                    shareConfig={{ title: bookTitle, text: bookShareDescription, url: pageUrl, eventAction: 'share_book', eventLabel: bookTitle }}
+                    shareConfig={{
+                      title: bookShareTitle,
+                      text: bookShareDescription,
+                      url: pageUrl,
+                      includeTitleInText: true,
+                      eventAction: 'share_book',
+                      eventLabel: bookTitle,
+                    }}
                     className="inline-flex h-10 items-center gap-2 rounded-lg border border-(--color-border) px-3 text-sm font-semibold text-stone-700 transition-colors hover:border-brand/40 hover:text-brand"
                     iconClassName="h-4 w-4"
                     showLabel

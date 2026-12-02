@@ -39,11 +39,19 @@ export default function LayoutClient({ children }: LayoutClientProps) {
   const isUtilityPage = ['/search', '/about', '/listen', '/request-book'].includes(pathname.replace(/\/$/, ''));
   const showBackHeader = isBookPage || isTopicPage || isUtilityPage;
   const shareConfig = isBookPage
-    ? {
-        title: detailTitle,
-        text: detailDescription || undefined,
-        eventAction: 'share_book',
-        eventLabel: detailTitle,
+    ? () => {
+        const url = document.querySelector<HTMLMetaElement>('meta[property="og:url"]')?.content;
+        const title = document.querySelector<HTMLMetaElement>('meta[property="og:title"]')?.content;
+        if (!url || !title || new URL(url).pathname !== pathname) return;
+
+        return {
+          title,
+          text: document.querySelector<HTMLMetaElement>('meta[property="og:description"]')?.content,
+          url,
+          includeTitleInText: true,
+          eventAction: 'share_book',
+          eventLabel: mainRef.current?.querySelector('h1')?.textContent?.trim(),
+        };
       }
     : isTopicPage
       ? {
