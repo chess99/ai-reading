@@ -8,12 +8,15 @@ export interface ShareConfig {
   title?: string;
   text?: string;
   url?: string;
+  includeTitleInText?: boolean;
   eventAction: string;
   eventLabel?: string;
 }
 
+export type ShareConfigSource = ShareConfig | (() => ShareConfig | undefined);
+
 interface ShareButtonProps {
-  shareConfig: ShareConfig;
+  shareConfig: ShareConfigSource;
   className?: string;
   iconClassName?: string;
   label?: string;
@@ -27,15 +30,19 @@ export default function ShareButton({
   label = '分享',
   showLabel = false,
 }: ShareButtonProps) {
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<string | null>(null);
 
   const handleShare = async () => {
-    if (typeof window === 'undefined') return;
+    const config = typeof shareConfig === 'function' ? shareConfig() : shareConfig;
+    if (!config) return;
 
-    const url = shareConfig.url || window.location.href;
+    const url = config.url || window.location.href;
+    const text = config.includeTitleInText
+      ? [config.title, config.text].filter(Boolean).join('\n')
+      : config.text;
     const shareData = {
-      title: shareConfig.title,
-      text: shareConfig.text,
+      title: config.title,
+      text,
       url,
     };
 
@@ -43,11 +50,11 @@ export default function ShareButton({
       if (typeof navigator !== 'undefined' && navigator.share) {
         await navigator.share(shareData);
       } else if (typeof navigator !== 'undefined' && navigator.clipboard) {
-        await navigator.clipboard.writeText(url);
-        setCopied(true);
-        window.setTimeout(() => setCopied(false), 1800);
+        await navigator.clipboard.writeText(config.includeTitleInText ? [text, url].filter(Boolean).join('\n') : url);
+        setCopied(config.includeTitleInText ? '分享内容已复制' : '链接已复制');
+        window.setTimeout(() => setCopied(null), 1800);
       }
-      trackEvent('share', shareConfig.eventAction, shareConfig.eventLabel || shareConfig.title);
+      trackEvent('share', config.eventAction, config.eventLabel || config.title);
     } catch {
       // User cancelled the native share sheet or clipboard was unavailable.
     }
@@ -61,7 +68,7 @@ export default function ShareButton({
       </button>
       {copied && (
         <span className="absolute right-0 top-full mt-2 whitespace-nowrap rounded-md border border-stone-200 bg-(--color-surface) px-2.5 py-1.5 text-xs font-semibold text-stone-700 shadow-sm">
-          链接已复制
+          {copied}
         </span>
       )}
     </span>

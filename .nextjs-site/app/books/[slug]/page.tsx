@@ -51,6 +51,10 @@ function getBookShareDescription(book: BookDetail): string {
   return ['书籍解读', category, ...tags].filter(Boolean).join(' · ');
 }
 
+function getBookShareTitle(book: BookDetail): string {
+  return book.author ? `${book.title} · ${book.author}` : book.title;
+}
+
 // Generate metadata for SEO and sharing
 export async function generateMetadata({ params }: BookPageProps) {
   const { slug } = await params;
@@ -64,7 +68,7 @@ export async function generateMetadata({ params }: BookPageProps) {
 
   const pageUrl = `${BASE_URL}/books/${slug}/`;
   const description = getBookShareDescription(book);
-  const shareTitle = book.author ? `${book.title} · ${book.author}` : book.title;
+  const shareTitle = getBookShareTitle(book);
 
   return {
     title: `《${book.title}》书籍解读：核心观点与读书笔记 | ${BRAND_NAME}`,
@@ -191,6 +195,7 @@ export default async function BookPage({ params }: BookPageProps) {
           bookTags={book.tags}
           categoryPath={book.categoryPath}
           shelfCount={getBooksByCategory(book.category).length}
+          bookShareTitle={getBookShareTitle(book)}
           bookShareDescription={getBookShareDescription(book)}
           pageUrl={pageUrl}
           wereadUrl={wereadUrl}

@@ -6,13 +6,13 @@ import { navigationCurrent } from '@/lib/navigation-section';
 import { usePathname, useRouter } from 'next/navigation';
 import { getStoredPreviousPath } from '@/lib/navigation-history';
 import { SearchIcon, SettingsIcon, SidebarIcon, TocIcon } from '@/components/Icons';
-import ShareButton, { ShareConfig } from '@/components/ShareButton';
+import ShareButton, { type ShareConfigSource } from '@/components/ShareButton';
 import { BRAND_NAME } from '@/lib/brand';
 
 interface HeaderProps {
   mode?: 'home' | 'book';
   bookTitle?: string;
-  shareConfig?: ShareConfig;
+  shareConfig?: ShareConfigSource;
   onTocClick?: () => void;
   tocExpanded?: boolean;
   onMenuClick?: () => void;
