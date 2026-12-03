@@ -16,7 +16,7 @@ export default function BookRelatedTopics({ topics }: { topics: readonly BookTop
               className="group -mx-2 flex min-h-11 items-start gap-3 rounded-lg px-2 py-4 transition-colors hover:bg-brand/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
               <div className="min-w-0 flex-1">
                 <h3 className="text-base font-bold leading-6 text-stone-900 group-hover:text-brand">{topic.title}</h3>
-                <p className="mt-1 text-sm leading-6 text-stone-600">{topic.reason}</p>
+                <p className="mt-1 text-sm leading-6 text-stone-600">{topic.description}</p>
               </div>
               <ChevronRightIcon className="mt-1 h-4 w-4 flex-shrink-0 text-brand" />
             </Link>

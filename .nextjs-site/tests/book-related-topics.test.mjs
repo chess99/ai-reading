@@ -8,7 +8,7 @@ const recommendation = (overrides = {}) => ({
   title: '对赌', slug: 'decision', status: 'in_library', reading: 'next', reason: '本书对当前问题的贡献', ...overrides,
 });
 const topic = (slug, reading = 'next', overrides = {}) => ({
-  slug, title: slug, domains: ['思维'], books: [recommendation({ reading })], ...overrides,
+  slug, title: slug, description: '介绍这个主题要回答的问题', domains: ['思维'], books: [recommendation({ reading })], ...overrides,
 });
 const links = topics => buildBookTopicIndex(topics, known).get('decision') || [];
 const hash = topics => bookPageHash('book-source-hash', links(topics));
@@ -38,7 +38,9 @@ test('rank uses reading purpose, stable domain/title order and no duplicate topi
   assert.equal(links([topic('duplicate', 'next', { books: [recommendation(), recommendation()] })]).length, 1);
   const domains = [topic('z', 'next', { domains: ['A'] }), topic('a', 'next', { domains: ['B'] })];
   assert.deepEqual(links(domains).map(t => t.slug), ['z', 'a']);
-  assert.deepEqual(Object.keys(links(topics)[0]), ['slug', 'title', 'reason']);
+  assert.deepEqual(links(topics)[0], {
+    slug: 'start', title: 'start', description: '介绍这个主题要回答的问题',
+  });
 });
 
 test('book page hash changes for association additions, removals and visible edits', () => {
@@ -48,7 +50,7 @@ test('book page hash changes for association additions, removals and visible edi
   assert.notEqual(hash([original, topic('added')]), hash([original]));
   assert.notEqual(hash([original]), hash([{ ...original, title: '改名' }]));
   assert.notEqual(hash([original]), hash([{ ...original, slug: 'new-url' }]));
-  assert.notEqual(hash([original]), hash([{ ...original, books: [recommendation({ reason: '新的推荐理由' })] }]));
+  assert.notEqual(hash([original]), hash([{ ...original, description: '主题的新简介' }]));
   assert.notEqual(hash([original]), bookPageHash('changed-book-source', links([original])));
 });
 
@@ -56,7 +58,8 @@ test('hash follows displayed order but ignores edits that cannot change the modu
   const original = [topic('a'), topic('z')];
   assert.notEqual(hash(original), hash([topic('a'), topic('z', 'start')]));
   assert.equal(hash(original), hash([...original].reverse()));
-  assert.equal(hash(original), hash(original.map(t => ({ ...t, description: '主题的新简介', content: '新的正文', date: '2030-01-01' }))));
+  assert.equal(hash(original), hash(original.map(t => ({ ...t, content: '新的正文', date: '2030-01-01' }))));
+  assert.equal(hash([topic('a')]), hash([topic('a', 'next', { books: [recommendation({ reason: '新的推荐理由' })] })]));
   assert.equal(hash(original), hash([...original, topic('unrelated', 'start', { books: [recommendation({ slug: 'other' })] })]));
   assert.equal(hash([topic('a')]), hash([topic('a', 'compare')]));
 });
@@ -74,6 +77,7 @@ test('server-rendered related topics are placed outside article headings and bef
   assert.match(server, /relatedTopics=\{<BookRelatedTopics topics=\{relatedTopics\} \/>\}/);
   assert.doesNotMatch(client, /getTopicsForBook|buildBookTopicIndex|allTopics/);
   assert.match(component, /if \(topics.length === 0\) return null/);
+  assert.match(component, /<p[^>]*>\{topic\.description\}<\/p>/);
   assert.doesNotMatch(component, /use client|fetch\(|target="_blank"/);
   assert.match(manifest, /buildBookTopicIndex\(details, new Set\(Object.keys\(books\)\)\)/);
   assert.match(manifest, /info.hash = bookPageHash\(info.hash, bookTopics.get\(slug\) \|\| \[\]\)/);

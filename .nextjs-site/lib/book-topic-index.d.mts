@@ -1,12 +1,13 @@
 export interface BookTopicLink {
   slug: string;
   title: string;
-  reason: string;
+  description: string;
 }
 
 interface TopicInput {
   slug: string;
   title: string;
+  description: string;
   domain?: string;
   domains?: readonly string[];
   books?: readonly {
@@ -14,7 +15,6 @@ interface TopicInput {
     slug?: string;
     status: string;
     reading: string;
-    reason: string;
   }[];
 }
 
