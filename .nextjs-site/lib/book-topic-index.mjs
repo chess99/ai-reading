@@ -18,7 +18,7 @@ export function buildBookTopicIndex(topics, knownBookSlugs) {
       associations.push({
         slug: topic.slug,
         title: topic.title,
-        reason: book.reason,
+        description: topic.description,
         domain: topic.domains?.[0] || topic.domain || '',
         priority: readingPriority[book.reading] ?? 2,
       });
@@ -29,7 +29,7 @@ export function buildBookTopicIndex(topics, knownBookSlugs) {
     associations.sort((a, b) => a.priority - b.priority ||
       a.domain.localeCompare(b.domain, 'zh-CN') ||
       a.title.localeCompare(b.title, 'zh-CN') || a.slug.localeCompare(b.slug));
-    index.set(slug, associations.map(({ slug, title, reason }) => ({ slug, title, reason })));
+    index.set(slug, associations.map(({ slug, title, description }) => ({ slug, title, description })));
   }
   return index;
 }
