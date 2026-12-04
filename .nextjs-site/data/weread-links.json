@@ -117,6 +117,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《白板》／[美]史蒂芬·平克，与站内《白板》对应同一作品"
   },
+  "bai-wan-fu-weng-kuai-che-dao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/718323107209303d7180890",
+    "checkedAt": "2026-12-05",
+    "note": "核对微信读书书名和作者，中文中信版与入库所用 Viperion 英文版为同一作品"
+  },
   "bao-jin-wo": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/63732280811e1c521g017743",
