@@ -75,6 +75,10 @@ shareDescription: "<一句书籍分享简介，可选>"
 # 从零到一
 ```
 
+## 正文写作与质量评分
+
+- 正文体裁组织、篇幅取舍与 5 维度 100 分制质量评分标准见 [.nextjs-site/docs/book-format.md](.nextjs-site/docs/book-format.md)。
+
 ## 重复书籍处理
 
 同一本书只保留一份提炼，保留内容质量更好的版本。
