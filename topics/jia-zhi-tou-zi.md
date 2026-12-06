@@ -75,7 +75,7 @@ books:
     role: 盈利异常的核查
     reason: 遇到利润、回款和应收款走向不一致时，按收入确认、现金流分类或并购会计回查附注。
   - title: 证券分析
-    author: 本杰明·格雷厄姆
+    author: 本杰明·格雷厄姆、戴维·多德
     slug: zheng-quan-fen-xi
     path: books/金钱投资/价值投资/本杰明·格雷厄姆-证券分析.md
     status: in_library
