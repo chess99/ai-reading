@@ -1761,8 +1761,8 @@
   },
   "mba-yi-ri-tong": {
     "status": "not_found",
-    "checkedAt": "2026-07-03",
-    "note": "manual-audit: no reliable WeRead match after title and author searches"
+    "checkedAt": "2026-12-08",
+    "note": "manual-audit: no reliable WeRead match for 1st-ed MBA一日通 / 史蒂文·斯特尔泽"
   },
   "mei-de-li-cheng": {
     "status": "found",
@@ -3516,6 +3516,12 @@
     "checkedAt": "2026-10-26",
     "note": "人工核验：《伊藤润二的漫画术：恐怖诞生的地方》/ [日]伊藤润二，书名主体、副题、作者与本次原书精确匹配"
   },
+  "yi-zhi-niao-jie-zhe-yi-zhi-niao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f0e32c60813ab7e29g01307d",
+    "checkedAt": "2026-12-08",
+    "note": "一只鸟接着一只鸟：关于写作与人生的建议 / 安·拉莫特 / score 110"
+  },
   "yin-bao-dian": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/8bf3223071f9ad278bfa5dc",
@@ -4086,11 +4092,6 @@
     "url": "https://weread.qq.com/web/bookDetail/f7a32b70718032d9f7a4c60",
     "checkedAt": "2026-11-21",
     "note": "复核：《自愈力的真相》／乔·马钱特"
-  },
-  "zi-zi-zhu-ji": {
-    "status": "not_found",
-    "checkedAt": "2026-07-03",
-    "note": "manual-audit: no reliable WeRead match after title and author searches"
   },
   "zi-zun": {
     "status": "found",
