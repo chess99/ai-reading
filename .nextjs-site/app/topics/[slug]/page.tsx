@@ -3,7 +3,6 @@ import type { ComponentProps } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import rehypeRaw from 'rehype-raw';
 import rehypeSanitize from 'rehype-sanitize';
@@ -14,6 +13,7 @@ import TopicBookCard from '@/components/TopicBookCard';
 import TopicCard from '@/components/TopicCard';
 import { BRAND_NAME } from '@/lib/brand';
 import { BASE_URL } from '@/lib/config';
+import { readingRemarkPlugins } from '@/lib/markdown.mjs';
 import { TOPIC_MODE_LABELS } from '@/lib/topic-discovery';
 import { remarkTopicBookLinks } from '@/lib/topic-book-links';
 import { rehypeSearchAnchors } from '@/lib/search-anchors.mjs';
@@ -60,8 +60,8 @@ export default async function TopicPage({ params }: TopicPageProps) {
   const hasMath = content.includes('$');
   const hasCodeBlock = content.includes('```') || content.includes('~~~');
   const remarkPlugins: ComponentProps<typeof ReactMarkdown>['remarkPlugins'] = hasMath
-    ? [remarkGfm, remarkMath, [remarkTopicBookLinks, topic.books]]
-    : [remarkGfm, [remarkTopicBookLinks, topic.books]];
+    ? [...readingRemarkPlugins, remarkMath, [remarkTopicBookLinks, topic.books]]
+    : [...readingRemarkPlugins, [remarkTopicBookLinks, topic.books]];
   const rehypePlugins: ComponentProps<typeof ReactMarkdown>['rehypePlugins'] = [
     rehypeRaw,
     rehypeSanitize,

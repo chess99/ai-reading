@@ -7,10 +7,10 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import ReactMarkdown from 'react-markdown';
 import matter from 'gray-matter';
-import remarkGfm from 'remark-gfm';
 import rehypeRaw from 'rehype-raw';
 import rehypeSanitize from 'rehype-sanitize';
 import { pinyin } from 'pinyin-pro';
+import { readingRemarkPlugins } from '../lib/markdown.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -88,7 +88,7 @@ export function markdownToFeedHtml(markdown, { siteUrl = DEFAULT_SITE_URL } = {}
     React.createElement(
       ReactMarkdown,
       {
-        remarkPlugins: [remarkGfm],
+        remarkPlugins: readingRemarkPlugins,
         rehypePlugins: [rehypeRaw, rehypeSanitize],
         urlTransform: url => toAbsoluteUrl(url, siteUrl),
       },
