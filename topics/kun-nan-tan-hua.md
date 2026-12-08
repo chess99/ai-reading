@@ -27,7 +27,7 @@ books:
     role: 谈前准备与开场
     reason: 把发生了什么、双方的感受和身份受到的挑战分开，从双方都认得出的分歧开始谈。
   - title: 关键对话
-    author: 科里·帕特森
+    author: 科里·帕特森,约瑟夫·格雷尼,罗恩·麦克米兰,艾尔·史威茨勒
     slug: guan-jian-dui-hua
     path: books/关系家庭/沟通冲突/科里·帕特森-关键对话.md
     status: in_library
