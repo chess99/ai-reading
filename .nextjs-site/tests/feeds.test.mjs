@@ -36,6 +36,26 @@ test('markdownToFeedHtml removes duplicated H1 and keeps full readable HTML', ()
   assert.match(html, /<table>/);
 });
 
+test('markdownToFeedHtml handles CJK punctuation next to emphasis markers', () => {
+  const html = markdownToFeedHtml([
+    '填补大脑中的**“心智工具间隙”**（认知科学家大卫·帕金斯提出）。',
+    '',
+    '读完**《巴菲特之道》**之后，回看**价值投资**的定义。',
+    '',
+    '`示例**“术语”**文本`',
+    '',
+    '\\*\\*“术语”\\*\\*',
+    '',
+    'a**“quote”**b',
+  ].join('\n'));
+
+  assert.match(html, /大脑中的<strong>“心智工具间隙”<\/strong>（/);
+  assert.match(html, /读完<strong>《巴菲特之道》<\/strong>之后，回看<strong>价值投资<\/strong>的定义/);
+  assert.match(html, /<code>示例\*\*“术语”\*\*文本<\/code>/);
+  assert.match(html, /<p>\*\*“术语”\*\*<\/p>/);
+  assert.match(html, /<p>a\*\*“quote”\*\*b<\/p>/);
+});
+
 test('generateFeeds creates full-text RSS, category archives and OPML', () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'ai-reading-feeds-'));
   const booksDir = path.join(root, 'books');

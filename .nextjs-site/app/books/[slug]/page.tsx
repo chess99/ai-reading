@@ -2,7 +2,6 @@ import type { ComponentProps } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
 import rehypeRaw from 'rehype-raw';
 import rehypeSanitize from 'rehype-sanitize';
@@ -17,6 +16,7 @@ import { BRAND_NAME } from '@/lib/brand';
 import { getWereadUrlForBook } from '@/lib/external-links';
 import { getTopicsForBook } from '@/lib/topics';
 import BookRelatedTopics from '@/components/BookRelatedTopics';
+import { readingRemarkPlugins } from '@/lib/markdown.mjs';
 import { rehypeSearchAnchors } from '@/lib/search-anchors.mjs';
 import { getContentVersion } from '@/lib/build-info';
 
@@ -114,8 +114,8 @@ export default async function BookPage({ params }: BookPageProps) {
   const hasMath = displayContent.includes('$');
   const hasCodeBlock = displayContent.includes('```') || displayContent.includes('~~~');
   const remarkPlugins: ComponentProps<typeof ReactMarkdown>['remarkPlugins'] = hasMath
-    ? [remarkGfm, remarkMath]
-    : [remarkGfm];
+    ? [...readingRemarkPlugins, remarkMath]
+    : readingRemarkPlugins;
   const rehypePlugins: ComponentProps<typeof ReactMarkdown>['rehypePlugins'] = [
     rehypeRaw,
     rehypeSanitize,
