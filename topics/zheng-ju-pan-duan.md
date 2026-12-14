@@ -30,7 +30,9 @@ books:
   - title: 统计的艺术
     author: 戴维·施皮格尔霍尔特
     originalTitle: The Art of Statistics
-    status: planned
+    status: in_library
+    slug: tong-ji-de-yi-shu
+    path: books/思维科学/概率风险/戴维·施皮格尔霍尔特-统计的艺术.md
     reading: next
     role: 读懂数据与误差
     reason: 沿着真实问题追查人怎样进入样本、数字怎样汇总，以及观测差异有多大的不确定性。
@@ -45,7 +47,9 @@ books:
   - title: 治疗的真相
     author: 伊莫金·埃文斯,黑兹尔·桑顿,伊恩·查默斯,保罗·格拉席欧
     originalTitle: 'Testing Treatments: Better Research for Better Healthcare'
-    status: planned
+    status: in_library
+    slug: zhi-liao-de-zhen-xiang
+    path: "books/健康身体/医学生理/伊莫金·埃文斯,黑兹尔·桑顿,伊恩·查默斯,保罗·格拉席欧-治疗的真相.md"
     reading: next
     role: 公平比较与证据汇总
     reason: 借疗效争论检验两组人能否公平比较、观察指标是否切中患者利益，以及单项试验怎样放回全部研究中。

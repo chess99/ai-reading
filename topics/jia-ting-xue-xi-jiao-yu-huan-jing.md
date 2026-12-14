@@ -22,7 +22,9 @@ books:
   - title: 说来听听
     author: 艾登·钱伯斯
     originalTitle: 'Tell Me: Children, Reading & Talk'
-    status: planned
+    status: in_library
+    slug: shuo-lai-ting-ting
+    path: books/关系家庭/家庭教育/艾登·钱伯斯-说来听听.md
     reading: start
     role: 共读后的谈话
     reason: 从孩子喜欢、困惑或发现重复的地方开始交谈，让不同理解有机会回到故事细节中核对。

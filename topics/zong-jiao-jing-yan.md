@@ -22,7 +22,9 @@ books:
   - title: 忏悔录
     author: 奥古斯丁
     originalTitle: Confessiones
-    status: planned
+    status: in_library
+    slug: chan-hui-lu
+    path: books/人文艺术/人生哲学/奥古斯丁-忏悔录.md
     reading: start
     role: 皈依者的第一人称
     reason: 卷八的花园场景让读者接触一次被事后写下、向上帝讲述的转变。
@@ -37,21 +39,27 @@ books:
   - title: 神堂记忆
     author: 景军
     originalTitle: 'The Temple of Memories: History, Power, and Morality in a Chinese Village'
-    status: planned
+    status: in_library
+    slug: shen-tang-ji-yi
+    path: books/社会公共/社会理论/景军-神堂记忆.md
     reading: start
     role: 从共同生活进入
     reason: 跟着大川村孔庙的重建，观察谁记得礼仪、谁有资格讲述往事、年轻人怎样学会参与。
   - title: 宗教生活的基本形式
     author: 埃米尔·涂尔干
     originalTitle: Les formes élémentaires de la vie religieuse
-    status: planned
+    status: in_library
+    slug: zong-jiao-sheng-huo-de-ji-ben-xing-shi
+    path: books/社会公共/社会理论/埃米尔·涂尔干-宗教生活的基本形式.md
     reading: compare
     role: 神圣与仪式
     reason: 以作者使用的澳大利亚民族志材料为线索，看共同的分类、禁忌和集会怎样维系群体。
   - title: 人的宗教
     author: 休斯顿·史密斯
     originalTitle: "The World's Religions"
-    status: planned
+    status: in_library
+    slug: ren-de-zong-jiao
+    path: books/社会公共/社会理论/休斯顿·史密斯-人的宗教.md
     reading: reference
     role: 传统与修行的背景
     reason: 读具体案例遇到陌生概念时，按传统查阅作者对教义和修行的概述。

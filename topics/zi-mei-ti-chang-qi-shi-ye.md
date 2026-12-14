@@ -23,7 +23,9 @@ books:
   - title: The Business of Being a Writer
     author: 简·弗里德曼
     originalTitle: The Business of Being a Writer
-    status: planned
+    status: in_library
+    slug: the-business-of-being-a-writer
+    path: books/人文艺术/写作技艺/简·弗里德曼-The Business of Being a Writer.md
     reading: start
     role: 看懂创作收入的组成
     reason: 从职业写作者的稿酬、出版、读者渠道和衍生收入入手，判断哪类工作能够持续承担生活开支。
@@ -38,7 +40,9 @@ books:
   - title: 请求的艺术
     author: 阿曼达·帕尔默
     originalTitle: The Art of Asking
-    status: planned
+    status: in_library
+    slug: qing-qiu-de-yi-shu
+    path: books/自我管理/表达输出/阿曼达·帕尔默-请求的艺术.md
     reading: compare
     role: 读者与听众直接支持
     reason: 从音乐人的现场关系和众筹经历，看支持者为何愿意预付，以及创作者对支持者承担了哪些交付和沟通责任。
@@ -53,7 +57,9 @@ books:
   - title: Wanghong as Social Media Entertainment in China
     author: David Craig,Jian Lin,Stuart Cunningham
     originalTitle: Wanghong as Social Media Entertainment in China
-    status: planned
+    status: in_library
+    slug: wanghong-as-social-media-entertainment-in-china
+    path: "books/社会公共/媒介传播/David Craig,Jian Lin,Stuart Cunningham-Wanghong as Social Media Entertainment in China.md"
     reading: compare
     role: 中国平台与机构分工
     reason: 从中国直播、电商与经纪机构的连接方式，看谁掌握交易入口、谁组织内容劳动、创作者依赖谁结算。

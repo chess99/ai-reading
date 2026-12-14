@@ -22,21 +22,27 @@ books:
   - title: 压力之下，择要事为之
     author: 世界卫生组织
     originalTitle: Doing What Matters in Times of Stress
-    status: planned
+    status: in_library
+    slug: ya-li-zhi-xia-ze-yao-shi-wei-zhi
+    path: books/健康身体/睡眠恢复/世界卫生组织-压力之下，择要事为之.md
     reading: start
     role: 当下可做的练习
     reason: 用插图带读者留意身体与周围环境，识别被忧虑勾住的时刻，再把注意力带回正在做的事。
   - title: 斑马为什么不得胃溃疡
     author: 罗伯特·萨波尔斯基
     originalTitle: "Why Zebras Don't Get Ulcers"
-    status: planned
+    status: in_library
+    slug: ban-ma-wei-shen-me-bu-de-wei-kui-yang
+    path: books/健康身体/睡眠恢复/罗伯特·萨波尔斯基-斑马为什么不得胃溃疡.md
     reading: next
     role: 急性应激与反复动员
     reason: 把短时应激的用途与长期反复应激的代价连起来，也解释可预测性和控制感为什么重要。
   - title: The Burnout Challenge
     author: Christina Maslach,Michael P. Leiter
     originalTitle: The Burnout Challenge
-    status: planned
+    status: in_library
+    slug: the-burnout-challenge
+    path: "books/健康身体/睡眠恢复/Christina Maslach,Michael P. Leiter-The Burnout Challenge.md"
     reading: compare
     role: 工作条件与耗竭
     reason: 用工作量、控制权、公平和价值冲突等维度，找出需要同主管或团队一起改变的压力源。
@@ -51,7 +57,9 @@ books:
   - title: 睡出好情绪
     author: 科琳·卡尼,雷切尔·曼博
     originalTitle: Quiet Your Mind and Get to Sleep
-    status: planned
+    status: in_library
+    slug: shui-chu-hao-qing-xu
+    path: "books/心理修复/情绪内耗/科琳·卡尼,雷切尔·曼博-睡出好情绪.md"
     reading: optional
     role: 持续失眠与睡眠日志
     reason: 用失眠认知行为疗法工作表记录卧床、清醒与白天感受，辨认越担心睡不好就越清醒的循环。

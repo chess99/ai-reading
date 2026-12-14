@@ -20,7 +20,9 @@ books:
   - title: 转行
     author: 埃米尼亚·伊瓦拉
     originalTitle: 'Working Identity: Unconventional Strategies for Reinventing Your Career'
-    status: planned
+    status: in_library
+    slug: zhuan-xing
+    path: books/自我管理/职业发展/埃米尼亚·伊瓦拉-转行.md
     reading: start
     role: 试做一种可能的身份
     reason: 从转型者尝试新任务、接触新同事和重新讲述经历的过程，看行动怎样改变原先设想的选项。

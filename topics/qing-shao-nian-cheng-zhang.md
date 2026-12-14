@@ -54,21 +54,27 @@ books:
   - title: It’s Complicated
     author: 达娜·博伊德
     originalTitle: "It's Complicated: The Social Lives of Networked Teens"
-    status: planned
+    status: in_library
+    slug: it-s-complicated
+    path: books/关系家庭/儿童发展/达娜·博伊德-It’s Complicated.md
     reading: compare
     role: 青少年的网络生活田野
     reason: 从美国青少年的叙述理解，他们怎样在线上维持友谊、区分听众，并在成人看得见的空间里争取隐私。
   - title: 如何说青少年才会听，怎么听青少年才肯说
     author: 阿黛尔·法伯,伊莱恩·玛兹丽施
     originalTitle: 'How to Talk So Teens Will Listen & Listen So Teens Will Talk'
-    status: planned
+    status: in_library
+    slug: ru-he-shuo-qing-shao-nian-cai-hui-ting-zen-me-ting-qing-shao
+    path: "books/关系家庭/家庭教育/阿黛尔·法伯,伊莱恩·玛兹丽施-如何说青少年才会听，怎么听青少年才肯说.md"
     reading: optional
     role: 青春期亲子谈话
     reason: 用青少年与父母的对话练习，处理隐私、意见分歧和家规，让双方都能说出自己在担心什么。
   - title: 不是青春惹的祸
     author: 劳伦斯·斯坦伯格
     originalTitle: Age of Opportunity
-    status: planned
+    status: in_library
+    slug: bu-shi-qing-chun-re-de-huo
+    path: books/关系家庭/儿童发展/劳伦斯·斯坦伯格-不是青春惹的祸.md
     reading: reference
     role: 可塑性与成长环境
     reason: 从青春期可塑性追问，家庭和学校怎样给少年练习判断、承担责任和尝试新事物的机会。

@@ -37,14 +37,18 @@ books:
   - title: 力量训练基础
     author: 马克·瑞比托
     originalTitle: 'Starting Strength: Basic Barbell Training'
-    status: planned
+    status: in_library
+    slug: li-liang-xun-lian-ji-chu
+    path: books/健康身体/运动训练/马克·瑞比托-力量训练基础.md
     reading: optional
     role: 杠铃动作与渐进负荷
     reason: 从深蹲、推举和硬拉的杠铃路径入手，把动作学习和初学者逐步加重联系起来。
   - title: 丹尼尔斯经典跑步训练法
     author: 杰克·丹尼尔斯
     originalTitle: "Daniels' Running Formula"
-    status: planned
+    status: in_library
+    slug: dan-ni-er-si-jing-dian-pao-bu-xun-lian-fa
+    path: books/健康身体/运动训练/杰克·丹尼尔斯-丹尼尔斯经典跑步训练法.md
     reading: optional
     role: 跑步强度与课次目的
     reason: 用轻松跑、阈值跑和间歇跑解释一周内各次训练的目的，让跑者知道哪天应当跑轻松。

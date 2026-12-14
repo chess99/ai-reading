@@ -22,35 +22,45 @@ books:
   - title: 突破天性
     author: 布赖恩·利特尔
     originalTitle: 'Me, Myself, and Us'
-    status: planned
+    status: in_library
+    slug: tu-po-tian-xing
+    path: books/心理修复/心理通论/布赖恩·利特尔-突破天性.md
     reading: start
     role: 日常表现与个人目标
     reason: 从人为重要目标暂时表现得有别于惯常性情讲起，解释一个偏爱独处的人为何也会主动登台。
   - title: 人格
     author: 丹尼尔·内特尔
     originalTitle: 'Personality: What Makes You the Way You Are'
-    status: planned
+    status: in_library
+    slug: ren-ge
+    path: books/心理修复/心理通论/丹尼尔·内特尔-人格.md
     reading: next
     role: 大五特质与个体差异
     reason: 以五条连续维度描述人群差异，同时讨论同一种倾向在不同生活条件下可能带来的收益与代价。
   - title: Personality and Assessment
     author: Walter Mischel
     originalTitle: Personality and Assessment
-    status: planned
+    status: in_library
+    slug: personality-and-assessment
+    path: books/心理修复/心理通论/Walter Mischel-Personality and Assessment.md
     reading: compare
     role: 跨情境预测的争论
     reason: 追问从一个场合观察到的行为，究竟能在多大程度上预测另一个场合，迫使读者说清预测对象与条件。
   - title: The Stories We Live By
     author: Dan P. McAdams
     originalTitle: 'The Stories We Live By: Personal Myths and the Making of the Self'
-    status: planned
+    status: in_library
+    slug: the-stories-we-live-by
+    path: books/心理修复/心理通论/Dan P. McAdams-The Stories We Live By.md
     reading: optional
     role: 叙事身份
     reason: 观察人怎样挑选转折点、串起经历、解释承诺，补上特质分数无法回答的“这件事对我有什么意义”。
   - title: 人格心理学：人与人有何不同
     author: 大卫·范德
     originalTitle: The Personality Puzzle
-    status: planned
+    status: in_library
+    slug: ren-ge-xin-li-xue
+    path: books/心理修复/心理通论/大卫·范德-人格心理学.md
     reading: reference
     role: 测量与人格判断
     reason: 按问题查自评、他评、行为资料及人格判断的准确性，回头检验一次测试或一次观察究竟提供了什么信息。

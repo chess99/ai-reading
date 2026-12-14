@@ -51,10 +51,12 @@ books:
     reading: next
     role: 留存利润与每股价值
     reason: 把回购、并购和保留盈余放在股东一侧比较，追问管理层留下的一元利润最终给每股创造了什么。
-  - title: 投资中最重要的事
+  - title: Accounting for Value
     author: 斯蒂芬·佩因曼
     originalTitle: Accounting for Value
-    status: planned
+    status: in_library
+    slug: accounting-for-value
+    path: books/商业产品/经营财务/斯蒂芬·佩因曼-Accounting for Value.md
     reading: compare
     role: 用账面价值与盈利反推增长
     reason: 以已有账面价值和盈利为起点，拆出报价中需要未来超额盈利支撑的部分，与现金流估值对读。

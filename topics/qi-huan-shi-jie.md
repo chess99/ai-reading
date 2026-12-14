@@ -21,7 +21,9 @@ books:
   - title: 地海巫师
     author: 厄休拉·勒古恩
     originalTitle: A Wizard of Earthsea
-    status: planned
+    status: in_library
+    slug: di-hai-wu-shi
+    path: books/人文艺术/文学阅读/厄休拉·勒古恩-地海巫师.md
     reading: start
     role: 真名、信任与施法的代价
     reason: 从格得获得真名读起，留意谁知道这个名字、他愿意告诉谁。读到一次逞强施法，前面关于力量与克制的教导就有了后果。
@@ -36,14 +38,18 @@ books:
   - title: 魔戒
     author: J. R. R. 托尔金
     originalTitle: The Lord of the Rings
-    status: planned
+    status: in_library
+    slug: mo-jie
+    path: books/人文艺术/文学阅读/J. R. R. 托尔金-魔戒.md
     reading: next
     role: 地名与传说留下的历史层次
     reason: 从夏尔走到风云顶，先让荒废的建筑和旅途中的歌进入故事，到瑞文戴尔再听各方讲述旧事。同一条路于是有了几代人的记忆。
   - title: 皮拉内西
     author: 苏珊娜·克拉克
     originalTitle: Piranesi
-    status: planned
+    status: in_library
+    slug: pi-la-nei-xi
+    path: books/人文艺术/文学阅读/苏珊娜·克拉克-皮拉内西.md
     reading: compare
     role: 由居住者写出的空间
     reason: 主人公为厅堂编号、观察潮水、记录雕像。跟着他的笔记找一次路，就会发现这座大宅对居住者和对初来者意味着不同的东西。

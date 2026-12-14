@@ -38,7 +38,9 @@ books:
   - title: Overcoming Depression One Step at a Time
     author: Michael E. Addis,Christopher R. Martell
     originalTitle: Overcoming Depression One Step at a Time
-    status: planned
+    status: in_library
+    slug: overcoming-depression-one-step-at-a-time
+    path: "books/心理修复/情绪内耗/Michael E. Addis,Christopher R. Martell-Overcoming Depression One Step at a Time.md"
     reading: next
     role: 行为激活
     reason: 借活动记录查看退缩、短暂轻松与长期失去联系的关系，找出一件可以重新接起的小事。
@@ -53,7 +55,9 @@ books:
   - title: 焦虑症与恐惧症手册
     author: 艾德蒙·伯恩
     originalTitle: The Anxiety and Phobia Workbook
-    status: planned
+    status: in_library
+    slug: jiao-l-zheng-yu-kong-ju-zheng-shou-ce
+    path: books/心理修复/情绪内耗/艾德蒙·伯恩-焦虑症与恐惧症手册.md
     reading: reference
     role: 按困扰查阅
     reason: 遇到惊恐、特定恐惧或持续回避时，可按相应章节查术语、记录方式及专业治疗中可能谈到的练习。

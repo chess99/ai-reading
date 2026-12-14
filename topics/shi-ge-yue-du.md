@@ -19,25 +19,33 @@ date: '2026-12-01'
 books:
   - title: 唐诗三百首
     author: 蘅塘退士编
-    status: planned
+    status: in_library
+    slug: tang-shi-san-bai-shou
+    path: books/人文艺术/文学阅读/蘅塘退士编-唐诗三百首.md
     reading: start
     role: 从四句开始
     reason: 读王维〈鹿柴〉，圈出听见与看见的先后，四行就足以做一次细读。
   - title: 给孩子的诗
     author: 北岛编
-    status: planned
+    status: in_library
+    slug: gei-hai-zi-de-shi
+    path: books/人文艺术/文学阅读/北岛编-给孩子的诗.md
     reading: start
     role: 新诗与译诗入口
     reason: 选一首短诗按原分行朗读，再连成散文读，比较哪个停顿改变了下一行的意思。
   - title: 漱玉词
     author: 李清照
-    status: planned
+    status: in_library
+    slug: shu-yu-ci
+    path: books/人文艺术/文学阅读/李清照-漱玉词.md
     reading: next
     role: 词中的对话
     reason: 读〈如梦令·昨夜雨疏风骤〉，分清问话人、答话人和最后的反问，再听“知否”的重复。
   - title: 诗的八堂课
     author: 江弱水
-    status: planned
+    status: in_library
+    slug: shi-de-ba-tang-ke
+    path: books/人文艺术/文学阅读/江弱水-诗的八堂课.md
     reading: optional
     role: 给读出的差异命名
     reason: 先挑“声文”“肌理”，带着刚读过的一行回看声音、用字和句法怎样共同起作用。

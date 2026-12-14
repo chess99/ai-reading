@@ -28,7 +28,9 @@ books:
   - title: 强大内心的自我对话
     author: 伊桑·克罗斯
     originalTitle: Chatter
-    status: planned
+    status: in_library
+    slug: qiang-da-nei-xin-de-zi-wo-dui-hua
+    path: books/心理修复/情绪内耗/伊桑·克罗斯-强大内心的自我对话.md
     reading: next
     role: 反刍与心理距离
     reason: 比较沉浸式重播与拉开距离的自我对话，也解释为什么有些倾诉越说越气，有些能帮人看见下一步。
@@ -43,14 +45,18 @@ books:
   - title: 心理学家的面相术
     author: 保罗·艾克曼
     originalTitle: Emotions Revealed
-    status: planned
+    status: in_library
+    slug: xin-li-xue-jia-de-mian-xiang-shu
+    path: books/心理修复/情绪内耗/保罗·艾克曼-心理学家的面相术.md
     reading: compare
     role: 表情与基本情绪
     reason: 从面部动作、情绪触发和跨文化识别研究切入，提出某些情绪表达具有可辨认的共同形式。
   - title: 情绪
     author: 莉莎·费德曼·巴瑞特
     originalTitle: How Emotions Are Made
-    status: planned
+    status: in_library
+    slug: qing-xu
+    path: books/心理修复/情绪内耗/莉莎·费德曼·巴瑞特-情绪.md
     reading: compare
     role: 情绪建构论
     reason: 解释身体感觉、既有概念与处境如何共同参与辨认情绪，也解释同一张脸为什么会被读出不同含义。

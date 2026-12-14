@@ -22,7 +22,9 @@ books:
   - title: 安全圈教养
     author: 肯特·霍夫曼,葛伦·库珀,伯特·鲍威尔
     originalTitle: Raising a Secure Child
-    status: planned
+    status: in_library
+    slug: an-quan-quan-jiao-yang
+    path: "books/关系家庭/家庭教育/肯特·霍夫曼,葛伦·库珀,伯特·鲍威尔-安全圈教养.md"
     reading: start
     role: 观察探索与返回
     reason: 用孩子走出去探索、再回来寻求安慰的往返过程，帮助照料者看见同一个孩子在几分钟内怎样改变需要。
@@ -45,14 +47,18 @@ books:
   - title: Patterns of Attachment
     author: 玛丽·安斯沃思,玛丽·布莱哈尔,埃弗里特·沃特斯,萨莉·沃尔
     originalTitle: 'Patterns of Attachment: A Psychological Study of the Strange Situation'
-    status: planned
+    status: in_library
+    slug: patterns-of-attachment
+    path: "books/关系家庭/儿童发展/玛丽·安斯沃思,玛丽·布莱哈尔,埃弗里特·沃特斯,萨莉·沃尔-Patterns of Attachment.md"
     reading: reference
     role: 分离与重聚的研究方法
     reason: 选读陌生情境的观察程序，看研究者怎样把探索、分离、重聚和安抚后的行为放在一起解释。
   - title: 伯克毕生发展心理学
     author: 劳拉·伯克
     originalTitle: Development Through the Lifespan
-    status: planned
+    status: in_library
+    slug: bo-ke-bi-sheng-fa-zhan-xin-li-xue
+    path: books/关系家庭/儿童发展/劳拉·伯克-伯克毕生发展心理学.md
     reading: reference
     role: 按发展领域查阅
     reason: 按年龄查动作、语言、认知或社会情绪章节，给一项具体变化找到发展背景与个体差异的参照。

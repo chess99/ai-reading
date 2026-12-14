@@ -29,7 +29,9 @@ books:
   - title: 为什么相信达尔文
     author: 杰里·A.科因
     originalTitle: Why Evolution Is True
-    status: planned
+    status: in_library
+    slug: wei-shen-me-xiang-xin-da-er-wen
+    path: books/思维科学/证据科学/杰里·A.科因-为什么相信达尔文.md
     reading: next
     role: 共同祖先的多路证据
     reason: 用化石先后、退化结构与岛屿物种分布相互核对，解释共同祖先学说怎样约束我们预期会发现什么。
@@ -60,7 +62,9 @@ books:
   - title: 生物共生的行星
     author: 林恩·马古利斯
     originalTitle: 'Symbiotic Planet: A New Look at Evolution'
-    status: planned
+    status: in_library
+    slug: sheng-wu-gong-sheng-de-xing-xing
+    path: books/思维科学/证据科学/林恩·马古利斯-生物共生的行星.md
     reading: next
     role: 内共生与细胞演化
     reason: 以线粒体和叶绿体的细菌起源解释，原来分属不同谱系的生命怎样形成可以跨代延续的细胞结构。
@@ -75,7 +79,9 @@ books:
   - title: Evolution
     author: 道格拉斯·J.富图马,马克·柯克帕特里克
     originalTitle: Evolution
-    status: planned
+    status: in_library
+    slug: evolution
+    path: "books/思维科学/证据科学/道格拉斯·J.富图马,马克·柯克帕特里克-Evolution.md"
     reading: reference
     role: 种群变化与物种形成
     reason: 读到频率改变时查遗传漂变，读到岛屿分化时查基因流和生殖隔离，便于比较同一观察的几种可能机制。

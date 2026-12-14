@@ -38,14 +38,18 @@ books:
   - title: 被操弄的真实
     author: 泰娜·布策
     originalTitle: 'If...Then: Algorithmic Power and Politics'
-    status: planned
+    status: in_library
+    slug: bei-cao-nong-de-zhen-shi
+    path: books/科技媒介/平台算法/泰娜·布策-被操弄的真实.md
     reading: compare
     role: 用户怎样感知排序
     reason: 借 Facebook 研究考察人们怎样猜测自己何时会被看见，以及这种猜测怎样反过来影响发帖。
   - title: Custodians of the Internet
     author: Tarleton Gillespie
     originalTitle: 'Custodians of the Internet: Platforms, Content Moderation, and the Hidden Decisions That Shape Social Media'
-    status: planned
+    status: in_library
+    slug: custodians-of-the-internet
+    path: books/科技媒介/平台算法/Tarleton Gillespie-Custodians of the Internet.md
     reading: next
     role: 内容审核与可见资格
     reason: 追踪规则制定、举报与审核劳动，解释一条内容进入推荐排序前已经历过哪些取舍。

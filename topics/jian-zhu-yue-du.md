@@ -20,34 +20,44 @@ books:
   - title: 建筑体验
     author: 斯蒂恩·艾勒·拉斯姆森
     originalTitle: Om at opleve arkitektur
-    status: planned
+    status: in_library
+    slug: jian-zhu-ti-yan
+    path: books/人文艺术/设计视觉/斯蒂恩·艾勒·拉斯姆森-建筑体验.md
     reading: start
     role: 从身体感受进入
     reason: 选日光、尺度或声音一章，沿着门外到室内的一段路找出感受变化的位置。
   - title: 建筑：形式、空间和秩序
     author: 程大锦
     originalTitle: 'Architecture: Form, Space, and Order'
-    status: planned
+    status: in_library
+    slug: jian-zhu
+    path: books/人文艺术/设计视觉/程大锦-建筑.md
     reading: reference
     role: 把走过的空间画出来
     reason: 需要说明轴线、入口、围合、路径与房间的关系时，按图例查。
   - title: 图像中国建筑史
     author: 梁思成
     originalTitle: A Pictorial History of Chinese Architecture
-    status: planned
+    status: in_library
+    slug: tu-xiang-zhong-guo-jian-zhu-shi
+    path: books/人文艺术/设计视觉/梁思成-图像中国建筑史.md
     reading: next
     role: 从外观读到构造
     reason: 对照建筑照片、平立剖面和构件图，跟着柱网与梁架辨认屋顶的重量传向哪里。
   - title: 苏州古典园林
     author: 刘敦桢主编
-    status: planned
+    status: in_library
+    slug: su-zhou-gu-dian-yuan-lin
+    path: books/人文艺术/设计视觉/刘敦桢主编-苏州古典园林.md
     reading: optional
     role: 读一座园子的路线
     reason: 把网师园的平面与实景对读，找出水面何时显露、何处又被建筑挡住。
   - title: 建筑养成记
     author: 斯图尔特·布兰德
     originalTitle: "How Buildings Learn: What Happens After They're Built"
-    status: planned
+    status: in_library
+    slug: jian-zhu-yang-cheng-ji
+    path: books/人文艺术/设计视觉/斯图尔特·布兰德-建筑养成记.md
     reading: compare
     role: 使用者与时间
     reason: 借增建、隔断和设备更新的案例，辨认建筑哪些部分常变、哪些部分制约下一次改造。

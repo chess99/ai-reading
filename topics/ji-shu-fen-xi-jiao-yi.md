@@ -37,7 +37,9 @@ books:
   - title: 实证技术分析
     author: 戴维·阿伦森
     originalTitle: Evidence-Based Technical Analysis
-    status: planned
+    status: in_library
+    slug: shi-zheng-ji-shu-fen-xi
+    path: books/金钱投资/交易系统/戴维·阿伦森-实证技术分析.md
     reading: compare
     role: 大量试验后的偶然赢家
     reason: 用标普指数技术规则案例检验，从许多候选中挑出的最佳成绩，有多少可能来自筛选本身。

@@ -28,14 +28,18 @@ books:
   - title: 决策的艺术
     author: 约翰·哈蒙德,拉夫·基尼,霍华德·雷法
     originalTitle: 'Smart Choices: A Practical Guide to Making Better Decisions'
-    status: planned
+    status: in_library
+    slug: jue-ce-de-yi-shu
+    path: "books/思维科学/决策判断/约翰·哈蒙德,拉夫·基尼,霍华德·雷法-决策的艺术.md"
     reading: next
     role: 多目标取舍
     reason: 把每个选项在各个目标上的后果列成表，剔除处处吃亏的方案，再明确为改善一项目标愿意放弃多少。
   - title: 对赌
     author: 安妮·杜克
     originalTitle: Thinking in Bets
-    status: planned
+    status: in_library
+    slug: dui-du
+    path: books/思维科学/决策判断/安妮·杜克-对赌.md
     reading: next
     role: 事前判断与事后复盘
     reason: 将决定当时知道的事实、信念和不确定性留在纸上，结果揭晓后才能分辨判断失误与偶然失利。

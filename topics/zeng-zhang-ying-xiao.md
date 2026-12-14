@@ -20,7 +20,9 @@ books:
   - title: 非传统营销
     author: 拜伦·夏普
     originalTitle: How Brands Grow
-    status: planned
+    status: in_library
+    slug: fei-chuan-tong-ying-xiao
+    path: books/商业产品/市场增长/拜伦·夏普-非传统营销.md
     reading: start
     role: 找到没有买过的人
     reason: 从购买面板里的渗透率、轻度买家和重复购买规律，追问品牌在哪些购买场景缺席。

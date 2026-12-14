@@ -38,21 +38,27 @@ books:
   - title: 个人形成论
     author: 卡尔·罗杰斯
     originalTitle: On Becoming a Person
-    status: planned
+    status: in_library
+    slug: ge-ren-xing-cheng-lun
+    path: books/心理修复/心理通论/卡尔·罗杰斯-个人形成论.md
     reading: compare
     role: 来访者中心取向
     reason: 选读助益关系部分，看共情、真诚与接纳怎样让原本说不出口的经验进入谈话。
   - title: 认知行为疗法：基础与应用
     author: 朱迪丝·S.贝克
     originalTitle: 'Cognitive Behavior Therapy: Basics and Beyond'
-    status: planned
+    status: in_library
+    slug: ren-zhi-xing-wei-liao-fa
+    path: books/心理修复/心理通论/朱迪丝·S.贝克-认知行为疗法.md
     reading: compare
     role: 共同制定与检验会谈任务
     reason: 选读会谈结构、目标与反馈，理解治疗师为何会和来访者约定议程、设计练习，并在下一次回顾结果。
   - title: 心理治疗大辩论
     author: Bruce E. Wampold,Zac E. Imel
     originalTitle: 'The Great Psychotherapy Debate: The Evidence for What Makes Psychotherapy Work'
-    status: planned
+    status: in_library
+    slug: xin-li-zhi-liao-da-bian-lun
+    path: "books/心理修复/心理通论/Bruce E. Wampold,Zac E. Imel-心理治疗大辩论.md"
     reading: reference
     role: 疗效证据与共同因素
     reason: 区分个案叙述与跨研究比较，考察治疗关系、可信的解释、共同参与的任务在疗效争论中各占什么位置。

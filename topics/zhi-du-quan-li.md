@@ -30,7 +30,9 @@ books:
   - title: 退出、呼吁与忠诚
     author: 阿尔伯特·赫希曼
     originalTitle: 'Exit, Voice, and Loyalty'
-    status: planned
+    status: in_library
+    slug: tui-chu-hu-yu-yu-zhong-cheng
+    path: books/社会公共/政治制度/阿尔伯特·赫希曼-退出、呼吁与忠诚.md
     reading: next
     role: 组织失灵时的反馈渠道
     reason: 对照离开、留下发声和暂缓退出，解释为什么成员已经不满，组织却可能很晚才听见。
@@ -45,14 +47,18 @@ books:
   - title: 公共事物的治理之道
     author: 埃莉诺·奥斯特罗姆
     originalTitle: 'Governing the Commons: The Evolution of Institutions for Collective Action'
-    status: planned
+    status: in_library
+    slug: gong-gong-shi-wu-de-zhi-li-zhi-dao
+    path: books/社会公共/政治制度/埃莉诺·奥斯特罗姆-公共事物的治理之道.md
     reading: compare
     role: 使用者制定、监督与修改规则
     reason: 比较灌溉、草场等资源的治理案例，考察参与定规、监督、制裁和解决争端怎样影响合作。
   - title: 政治秩序与政治衰败
     author: 弗朗西斯·福山
     originalTitle: Political Order and Political Decay
-    status: planned
+    status: in_library
+    slug: zheng-zhi-zhi-xu-yu-zheng-zhi-shuai-bai
+    path: books/社会公共/政治制度/弗朗西斯·福山-政治秩序与政治衰败.md
     reading: compare
     role: 国家能力、法治与问责的历史次序
     reason: 比较官僚体系形成与政治参与扩大的先后，解释相似制度安排为何会遇到不同的执行和改革阻力。

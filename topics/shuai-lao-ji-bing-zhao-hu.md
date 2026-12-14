@@ -38,14 +38,18 @@ books:
   - title: 照护
     author: 凯博文
     originalTitle: The Soul of Care
-    status: planned
+    status: in_library
+    slug: zhao-hu
+    path: books/健康身体/衰老照护/凯博文-照护.md
     reading: compare
     role: 配偶的照护劳动
     reason: 照料失智妻子的日常让人看见，陪伴既包含亲密，也包含每天重复、必须有人接手的劳动。
   - title: 失智与痴呆老人家庭照护手册
     author: 南希·梅丝,彼得·拉宾斯
     originalTitle: The 36-Hour Day
-    status: planned
+    status: in_library
+    slug: shi-zhi-yu-chi-dai-lao-ren-jia-ting-zhao-hu-shou-ce
+    path: "books/健康身体/衰老照护/南希·梅丝,彼得·拉宾斯-失智与痴呆老人家庭照护手册.md"
     reading: reference
     role: 失智家庭的现场难题
     reason: 可按重复提问、洗澡抗拒、走失顾虑或照护者疲惫查阅，让家人围绕眼前的一件事商量做法。

@@ -39,19 +39,25 @@ books:
     reason: 回看工业化、资源配置和中央地方权力收放的历史选择，辨认改革时哪些组织和分配办法已经存在。
   - title: 转型中的地方政府：官员激励与治理
     author: 周黎安
-    status: planned
+    status: in_library
+    slug: zhuan-xing-zhong-de-di-fang-zheng-fu
+    path: books/社会公共/政治制度/周黎安-转型中的地方政府.md
     reading: compare
     role: 辖区竞争与干部激励
     reason: 考察上级怎样评价地方表现、辖区之间怎样竞争，解释在某些考核和财税条件下，地方干部为什么愿意集中资源招商。
   - title: 中国国家治理的制度逻辑
     author: 周雪光
-    status: planned
+    status: in_library
+    slug: zhong-guo-guo-jia-zhi-li-de-zhi-du-luo-ji
+    path: books/社会公共/政治制度/周雪光-中国国家治理的制度逻辑.md
     reading: compare
     role: 官僚组织如何执行统一要求
     reason: 从上下级的信息差和执行压力解释选择性落实、基层共谋与集中动员，为同一份考核文件在各层级的不同用法提供解释。
   - title: 大河移民上访的故事
     author: 应星
-    status: planned
+    status: in_library
+    slug: da-he-yi-min-shang-fang-de-gu-shi
+    path: books/社会公共/政治制度/应星-大河移民上访的故事.md
     reading: next
     role: 移民诉求如何穿过行政层级
     reason: 跟随水库移民的长期上访，观察安置中的生活困难怎样被写成申诉、由干部归类，再作为行政答复回到移民手中。

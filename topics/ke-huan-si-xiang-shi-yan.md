@@ -30,14 +30,18 @@ books:
   - title: 你一生的故事
     author: 特德·姜
     originalTitle: Stories of Your Life and Others
-    status: planned
+    status: in_library
+    slug: ni-yi-sheng-de-gu-shi
+    path: books/人文艺术/文学阅读/特德·姜-你一生的故事.md
     reading: next
     role: 语言假设进入叙事时间
     reason: 选同名篇。语言学家学习外星文字的段落，与她向女儿说话的段落交替出现；前一种学习逐渐改变了后一种叙述的时间含义。
   - title: 黑暗的左手
     author: 厄休拉·勒古恩
     originalTitle: The Left Hand of Darkness
-    status: planned
+    status: in_library
+    slug: hei-an-de-zuo-shou
+    path: books/人文艺术/文学阅读/厄休拉·勒古恩-黑暗的左手.md
     reading: compare
     role: 身体周期与外交误读
     reason: 使者带着恒定性别的经验抵达格森，把自己的判断与当地人的记录、传说和旅途经验并读，才能发现哪些政治误判来自他自己的分类习惯。
@@ -52,7 +56,9 @@ books:
   - title: 索拉里斯星
     author: 斯坦尼斯瓦夫·莱姆
     originalTitle: Solaris
-    status: planned
+    status: in_library
+    slug: suo-la-li-si-xing
+    path: books/人文艺术/文学阅读/斯坦尼斯瓦夫·莱姆-索拉里斯星.md
     reading: compare
     role: 有回应却难以确认其含义
     reason: 研究者积累了关于大洋的学说，空间站又出现与私人记忆相关的来客。人物越想把它理解成一次交流，就越难说明自己凭什么认出了对方的意图。

@@ -22,28 +22,36 @@ books:
   - title: 长大后，交朋友怎么那么难？
     author: 玛丽莎·G·弗兰科
     originalTitle: Platonic
-    status: planned
+    status: in_library
+    slug: zhang-da-hou-jiao-peng-you-zen-me-na-me-nan
+    path: books/社会公共/社会理论/玛丽莎·G·弗兰科-长大后，交朋友怎么那么难？.md
     reading: start
     role: 从认识到再次邀约
     reason: 写成年人怎样主动联系、表达欣赏、处理友谊中的摩擦，适合刚认识人却迟迟约不出第二次的读者。
   - title: Friendship
     author: 莉迪娅·丹沃思
     originalTitle: Friendship
-    status: planned
+    status: in_library
+    slug: friendship
+    path: books/社会公共/社会理论/莉迪娅·丹沃思-Friendship.md
     reading: next
     role: 友谊研究
     reason: 沿着动物行为观察与人类友谊研究，区分同处一群、偏爱某个伙伴和能够持续相互支持。
   - title: 当我们一起
     author: 维伟克·莫西
     originalTitle: Together
-    status: planned
+    status: in_library
+    slug: dang-wo-men-yi-qi
+    path: books/社会公共/社会理论/维伟克·莫西-当我们一起.md
     reading: compare
     role: 孤独与求助
     reason: 从公共卫生和当事人叙述看孤独如何伴随羞耻，使最需要联系时开口邀约反而格外困难。
   - title: 没有人是一座孤岛
     author: 埃里克·克林南伯格
     originalTitle: Palaces for the People
-    status: planned
+    status: in_library
+    slug: mei-you-ren-shi-yi-zuo-gu-dao
+    path: books/人文艺术/人生哲学/埃里克·克林南伯格-没有人是一座孤岛.md
     reading: compare
     role: 反复见面的场所
     reason: 通过图书馆、公园等公共场所，解释普通人怎样在多次低压力的碰面中逐渐认识、相互照应。

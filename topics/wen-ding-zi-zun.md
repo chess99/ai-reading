@@ -28,7 +28,9 @@ books:
   - title: 自我关怀的力量
     author: 克里斯廷·内夫
     originalTitle: Self-Compassion
-    status: planned
+    status: in_library
+    slug: zi-wo-guan-huai-de-li-liang
+    path: books/心理修复/自尊成长/克里斯廷·内夫-自我关怀的力量.md
     reading: next
     role: 失手时怎样对待自己
     reason: 从自我善意、共同人性与觉察切入，处理“错误确实是我犯的，我接下来怎样对待自己”这个难题。

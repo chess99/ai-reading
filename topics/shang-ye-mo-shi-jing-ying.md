@@ -52,7 +52,9 @@ books:
   - title: 目标
     author: 艾利·高德拉特,杰夫·科克斯
     originalTitle: The Goal
-    status: planned
+    status: in_library
+    slug: mu-biao
+    path: "books/职业组织/运营流程/艾利·高德拉特,杰夫·科克斯-目标.md"
     reading: compare
     role: 工厂有效产出
     reason: 用工厂小说说明非瓶颈工位多做出来的半成品怎样占用资金，以及改善哪道工序才能增加整厂可售产出。

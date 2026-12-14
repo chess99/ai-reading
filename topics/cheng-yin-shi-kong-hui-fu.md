@@ -22,14 +22,18 @@ books:
   - title: 我们为什么上瘾
     author: 迈雅·萨拉维茨
     originalTitle: Unbroken Brain
-    status: planned
+    status: in_library
+    slug: wo-men-wei-shen-me-shang-yin
+    path: books/心理修复/成瘾自控/迈雅·萨拉维茨-我们为什么上瘾.md
     reading: start
     role: 学习史与发展经历
     reason: 把个人经历与发展研究结合，追踪某种行为怎样逐渐承担缓解痛苦、获得归属或熬过一天的作用。
   - title: Get Your Loved One Sober
     author: Robert J. Meyers,Brenda L. Wolfe
     originalTitle: Get Your Loved One Sober
-    status: planned
+    status: in_library
+    slug: get-your-loved-one-sober
+    path: "books/心理修复/成瘾自控/Robert J. Meyers,Brenda L. Wolfe-Get Your Loved One Sober.md"
     reading: start
     role: 亲友的独立入口
     reason: 用家庭训练方法 CRAFT 讨论怎样表达关切、支持有益变化、照顾自己的生活，并寻找提出求助的时机。
@@ -42,16 +46,20 @@ books:
     role: 渴求与短暂缓解
     reason: 通过临床叙述和苦乐跷跷板比喻，描写享受变少以后，人为什么仍会重复同一行为。
   - title: 酩酊
-    author: Caroline Knapp
+    author: 卡罗琳·纳普
     originalTitle: 'Drinking: A Love Story'
-    status: planned
+    status: in_library
+    slug: ming-ding
+    path: books/心理修复/成瘾自控/卡罗琳·纳普-酩酊.md
     reading: next
     role: 隐蔽饮酒的第一人称经验
     reason: 写出一个仍能上班、维持社交的人怎样盘算下一杯，以及放下酒以后需要重新面对哪些关系。
   - title: Relapse Prevention
     author: G. Alan Marlatt,Dennis M. Donovan编
     originalTitle: 'Relapse Prevention: Maintenance Strategies in the Treatment of Addictive Behaviors'
-    status: planned
+    status: in_library
+    slug: relapse-prevention
+    path: "books/心理修复/成瘾自控/G. Alan Marlatt,Dennis M. Donovan编-Relapse Prevention.md"
     reading: reference
     role: 高风险情境与复发预防
     reason: 在临床文集中按需查阅高风险情境、应对资源与失手后的反应，理解治疗中怎样讨论维持改变。

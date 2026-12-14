@@ -30,21 +30,27 @@ books:
   - title: How Large Language Models Work
     author: Edward Raff,Drew Farris,Stella Biderman
     originalTitle: How Large Language Models Work
-    status: planned
+    status: in_library
+    slug: how-large-language-models-work
+    path: "books/科技媒介/AI变革/Edward Raff,Drew Farris,Stella Biderman-How Large Language Models Work.md"
     reading: next
     role: 语言模型怎样生成回答
     reason: 选读分词、上下文与生成机制，解释模型为什么能接住语意，也会给缺失的信息补出流畅细节。
   - title: AI万金油
     author: 阿尔文德·纳拉亚南,萨亚什·卡普尔
     originalTitle: "AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference"
-    status: planned
+    status: in_library
+    slug: ai-wan-jin-you
+    path: "books/科技媒介/AI变革/阿尔文德·纳拉亚南,萨亚什·卡普尔-AI万金油.md"
     reading: compare
     role: 生成文本与预测社会结果
     reason: 把生成一段文字和预测一个人未来的工作表现并排考察，追问后者的标签、基准和验证数据从哪里来。
   - title: 权力与预测
     author: 阿杰伊·阿格拉沃尔,乔舒亚·甘斯,阿维·戈德法布
     originalTitle: 'Power and Prediction: The Disruptive Economics of Artificial Intelligence'
-    status: planned
+    status: in_library
+    slug: quan-li-yu-yu-ce
+    path: "books/科技媒介/AI变革/阿杰伊·阿格拉沃尔,乔舒亚·甘斯,阿维·戈德法布-权力与预测.md"
     reading: next
     role: 一项能力怎样改变工作流程
     reason: 区分预测、判断和行动，解释一个环节变便宜以后，企业为何还得调整决策权和相邻工序才可能获得收益。

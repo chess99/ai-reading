@@ -20,27 +20,35 @@ books:
   - title: 如何听懂音乐
     author: 艾伦·科普兰
     originalTitle: What to Listen for in Music
-    status: planned
+    status: in_library
+    slug: ru-he-ting-dong-yin-yue
+    path: books/人文艺术/艺术美学/艾伦·科普兰-如何听懂音乐.md
     reading: start
     role: 听见主题回来
     reason: 用同一段录音轮流注意音色、情绪和音乐材料的变化，熟悉三种可以同时发生的聆听。
   - title: 如何聆听爵士乐
     author: 特德·焦亚
     originalTitle: How to Listen to Jazz
-    status: planned
+    status: in_library
+    slug: ru-he-ling-ting-jue-shi-yue
+    path: books/人文艺术/艺术美学/特德·焦亚-如何聆听爵士乐.md
     reading: next
     role: 听见乐手的选择
     reason: 跟住拍点、乐句和音色，比较两段演奏怎样把同一旋律提前、拖后或留空。
   - title: 溪山琴况
     author: 徐上瀛
-    status: planned
+    status: in_library
+    slug: xi-shan-qin-kuang
+    path: books/人文艺术/艺术美学/徐上瀛-溪山琴况.md
     reading: compare
     role: 一声之内的变化
     reason: 选读“清”“远”“迟”，配合琴曲听拨弦以后声音如何延续、移动和消退。
   - title: 聆听音乐
     author: 克雷格·莱特
     originalTitle: Listening to Music
-    status: planned
+    status: in_library
+    slug: ling-ting-yin-yue
+    path: books/人文艺术/艺术美学/克雷格·莱特-聆听音乐.md
     reading: reference
     role: 曲式与聆听图
     reason: 遇到复调、回旋或奏鸣曲式时，按手中版本的配套曲目找一次可听见的实例。

@@ -37,28 +37,36 @@ books:
   - title: 哥伦布大交换
     author: 艾尔弗雷德·W. 克罗斯比
     originalTitle: 'The Columbian Exchange: Biological and Cultural Consequences of 1492'
-    status: planned
+    status: in_library
+    slug: ge-lun-bu-da-jiao-huan
+    path: books/历史世界/世界历史/艾尔弗雷德·W. 克罗斯比-哥伦布大交换.md
     reading: next
     role: 跨大西洋生态交换
     reason: 并读作物、牲畜和疾病的传播，可以看见同一批航线为何既改变食物供给，也给美洲原住民带来人口灾难。
   - title: 维米尔的帽子
     author: 卜正民
     originalTitle: "Vermeer's Hat: The Seventeenth Century and the Dawn of the Global World"
-    status: planned
+    status: in_library
+    slug: wei-mi-er-de-mao-zi
+    path: books/历史世界/世界历史/卜正民-维米尔的帽子.md
     reading: next
     role: 由器物追索贸易
     reason: 从荷兰画中的毡帽和瓷器追出北美皮毛与亚洲贸易，使一间屋里的陈设成为查找远方生产者的起点。
   - title: 大西洋世界形成中的非洲和非洲人
     author: 约翰·桑顿
     originalTitle: 'Africa and Africans in the Making of the Atlantic World, 1400–1800'
-    status: planned
+    status: in_library
+    slug: da-xi-yang-shi-jie-xing-cheng-zhong-de-fei-zhou-he-fei-zhou-
+    path: books/历史世界/世界历史/约翰·桑顿-大西洋世界形成中的非洲和非洲人.md
     reading: compare
     role: 非洲政权与跨洋移民
     reason: 分开考察非洲统治者、商人和被贩运者，追问谁能决定交易条件，以及被强迫渡海的人怎样在美洲重建社群。
   - title: 甜与权力
     author: 西敏司
     originalTitle: 'Sweetness and Power: The Place of Sugar in Modern History'
-    status: planned
+    status: in_library
+    slug: tian-yu-quan-li
+    path: books/历史世界/世界历史/西敏司-甜与权力.md
     reading: next
     role: 种植园劳动与日常消费
     reason: 把加勒比种植园的强制劳动与英国工人喝甜茶的习惯放在同一条商品链上，解释糖怎样从奢侈品变成日用品。

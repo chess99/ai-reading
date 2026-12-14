@@ -40,7 +40,9 @@ books:
   - title: Studies of Independence and Conformity
     author: Solomon E. Asch
     originalTitle: 'Studies of Independence and Conformity: I. A Minority of One Against a Unanimous Majority'
-    status: planned
+    status: in_library
+    slug: studies-of-independence-and-conformity
+    path: books/思维科学/行为经济/Solomon E. Asch-Studies of Independence and Conformity.md
     reading: compare
     role: 多数意见的实验原典
     reason: 这篇单行研究专论从线段判断入手，同时记录跟随多数与坚持己见，让读者看到同一个实验中出现的两类行为。
@@ -55,7 +57,9 @@ books:
   - title: Behind the Shock Machine
     author: Gina Perry
     originalTitle: Behind the Shock Machine
-    status: planned
+    status: in_library
+    slug: behind-the-shock-machine
+    path: books/思维科学/行为经济/Gina Perry-Behind the Shock Machine.md
     reading: compare
     role: 录音、档案与回访
     reason: 重访参与者并复查实验记录，考察他们相信了什么、现场怎样催促，以及这些差异怎样影响原书的解释。

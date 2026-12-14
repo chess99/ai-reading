@@ -31,28 +31,36 @@ books:
   - title: Know Your Chances
     author: Steven Woloshin,Lisa M. Schwartz,H. Gilbert Welch
     originalTitle: 'Know Your Chances: Understanding Health Statistics'
-    status: planned
+    status: in_library
+    slug: know-your-chances
+    path: "books/健康身体/医学生理/Steven Woloshin,Lisa M. Schwartz,H. Gilbert Welch-Know Your Chances.md"
     reading: next
     role: 读懂风险数字
     reason: 把相对变化换成同一时间内、同样人数中会发生多少次，才能比较治疗前后的获益与伤害。
   - title: 过度诊断
     author: H. Gilbert Welch,Lisa M. Schwartz,Steven Woloshin
     originalTitle: 'Overdiagnosed: Making People Sick in the Pursuit of Health'
-    status: planned
+    status: in_library
+    slug: guo-du-zhen-duan
+    path: "books/健康身体/医学生理/H. Gilbert Welch,Lisa M. Schwartz,Steven Woloshin-过度诊断.md"
     reading: compare
     role: 筛查与偶然发现
     reason: 用影像发现和诊断阈值的案例，解释多检出一些异常，为什么还要追问它们原本会不会影响一生。
   - title: 最好的抉择
     author: 杰尔姆·格罗普曼,帕米拉·哈茨班德
     originalTitle: Your Medical Mind
-    status: planned
+    status: in_library
+    slug: zui-hao-de-jue-ze
+    path: "books/健康身体/医学生理/杰尔姆·格罗普曼,帕米拉·哈茨班德-最好的抉择.md"
     reading: next
     role: 患者偏好与共同决策
     reason: 追踪面对相近选择却作出不同决定的患者，看副作用、既往经历与对未来生活的期待怎样改变取舍。
-  - title: 验证疗效的科学试验
-    author: Imogen Evans,Hazel Thornton,Iain Chalmers,Paul Glasziou
+  - title: 治疗的真相
+    author: "伊莫金·埃文斯,黑兹尔·桑顿,伊恩·查默斯,保罗·格拉席欧"
     originalTitle: 'Testing Treatments: Better Research for Better Healthcare'
-    status: planned
+    status: in_library
+    slug: zhi-liao-de-zhen-xiang
+    path: "books/健康身体/医学生理/伊莫金·埃文斯,黑兹尔·桑顿,伊恩·查默斯,保罗·格拉席欧-治疗的真相.md"
     reading: reference
     role: 治疗效果怎样比较
     reason: 用公平比较、对照和患者关心的结局，检验“治疗后好转”与“治疗带来了多少好处”之间的距离。

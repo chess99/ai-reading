@@ -22,7 +22,9 @@ books:
   - title: 这是不是个人
     author: 普里莫·莱维
     originalTitle: Se questo è un uomo
-    status: planned
+    status: in_library
+    slug: zhe-shi-bu-shi-ge-ren
+    path: books/历史世界/世界历史/普里莫·莱维-这是不是个人.md
     reading: start
     role: 受限处境的见证
     reason: 从点名、劳动、饥饿和语言隔阂读起，具体看见囚犯一天之内还能做什么。
@@ -45,14 +47,18 @@ books:
   - title: 哲学的慰藉
     author: 波爱修斯
     originalTitle: De consolatione philosophiae
-    status: planned
+    status: in_library
+    slug: zhe-xue-de-wei-jie
+    path: books/人文艺术/人生哲学/波爱修斯-哲学的慰藉.md
     reading: compare
     role: 命运与善
     reason: 狱中人同“哲学女士”交谈，由命运之轮追问财富、地位和真正的善能否被夺走。
   - title: 西西弗神话
     author: 阿尔贝·加缪
     originalTitle: Le Mythe de Sisyphe
-    status: planned
+    status: in_library
+    slug: xi-xi-fu-shen-hua
+    path: books/人文艺术/人生哲学/阿尔贝·加缪-西西弗神话.md
     reading: compare
     role: 荒诞与反抗
     reason: 从人要求解释、世界保持沉默的冲突出发，读懂西西弗下山时为何如此重要。

@@ -29,21 +29,27 @@ books:
     reason: 用“一英寸画框”缩小眼前要写的范围，让人物、动作和细节先落纸，给修改留下材料。
   - title: 作文七巧
     author: 王鼎钧
-    status: planned
+    status: in_library
+    slug: zuo-wen-qi-qiao
+    path: books/人文艺术/写作技艺/王鼎钧-作文七巧.md
     reading: next
     role: 中文叙述次序
     reason: 用直叙、倒叙和描写等写法重排同一件事，比较读者在哪一句知道了什么。
   - title: 写作法宝
     author: 威廉·津瑟
     originalTitle: 'On Writing Well: The Classic Guide to Writing Nonfiction'
-    status: planned
+    status: in_library
+    slug: xie-zuo-fa-bao
+    path: books/人文艺术/写作技艺/威廉·津瑟-写作法宝.md
     reading: next
     role: 非虚构的删改
     reason: 从冗词、口吻和篇章统一性下手，辨认哪些句子在解释题材，哪些只是在替作者绕圈。
   - title: 写作这门手艺
     author: 约翰·麦克菲
     originalTitle: 'Draft No. 4: On the Writing Process'
-    status: planned
+    status: in_library
+    slug: xie-zuo-zhe-men-shou-yi
+    path: books/人文艺术/写作技艺/约翰·麦克菲-写作这门手艺.md
     reading: optional
     role: 长篇非虚构结构
     reason: 通过报道的实际编排，看采访顺序、事件发生顺序和最后的叙述顺序怎样各自服务不同目的。

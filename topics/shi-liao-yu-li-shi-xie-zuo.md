@@ -22,35 +22,45 @@ date: '2026-12-01'
 books:
   - title: 漫长的余生
     author: 罗新
-    status: planned
+    status: in_library
+    slug: man-chang-de-yu-sheng
+    path: books/历史世界/中国历史/罗新-漫长的余生.md
     reading: start
     role: 从一方墓志重建生命史
     reason: 从北魏宫女王钟儿的墓志出发，区分铭文记下的身份与经历，以及借同时代政治、宫廷和宗教材料才能理解的处境。
   - title: 历史学家的技艺
     author: 马克·布洛赫
     originalTitle: Apologie pour l’histoire ou Métier d’historien
-    status: planned
+    status: in_library
+    slug: li-shi-xue-jia-de-ji-yi
+    path: books/历史世界/世界历史/马克·布洛赫-历史学家的技艺.md
     reading: reference
     role: 证言批判的方法
     reason: 遇到两条记载相合时，回读证言批判部分，先查两位记录者是否独立，再判断相合能增加多少可信度。
   - title: 档案之魅
     author: 阿莱特·法尔热
     originalTitle: Le Goût de l’archive
-    status: planned
+    status: in_library
+    slug: dang-an-zhi-mei
+    path: books/历史世界/世界历史/阿莱特·法尔热-档案之魅.md
     reading: next
     role: 司法记录怎样产生
     reason: 从18世纪巴黎的警察与司法档案追问，普通人为什么会留下这句话，办案人又为何以这种形式把它写下来。
   - title: 奶酪与蛆虫
     author: 卡洛·金茨堡
     originalTitle: 'Il formaggio e i vermi: Il cosmo di un mugnaio del ’500'
-    status: planned
+    status: in_library
+    slug: nai-lao-yu-qu-chong
+    path: books/历史世界/世界历史/卡洛·金茨堡-奶酪与蛆虫.md
     reading: next
     role: 审讯笔录与阅读痕迹
     reason: 将磨坊主在宗教裁判所的答话同他读过的书并置，辨认哪些说法可以追到书页，哪些来自他自己的改写。
   - title: 马丁·盖尔归来
     author: 娜塔莉·泽蒙·戴维斯
     originalTitle: The Return of Martin Guerre
-    status: planned
+    status: in_library
+    slug: ma-ding-gai-er-gui-lai
+    path: books/历史世界/世界历史/娜塔莉·泽蒙·戴维斯-马丁·盖尔归来.md
     reading: compare
     role: 案件叙事中的推断
     reason: 在冒名案中追问妻子贝特朗德何时可能有所察觉，比较法官留下的叙述、乡村婚姻习俗与作者提出的几种解释。

@@ -22,7 +22,9 @@ books:
   - title: 做新闻
     author: 盖伊·塔奇曼
     originalTitle: 'Making News: A Study in the Construction of Reality'
-    status: planned
+    status: in_library
+    slug: zuo-xin-wen
+    path: books/社会公共/媒介传播/盖伊·塔奇曼-做新闻.md
     reading: start
     role: 编辑部怎样选取消息
     reason: 从记者跑口、截稿时间和固定消息来源，看哪些事件容易被采到，哪些人的说法能赶上当天报道。
@@ -53,21 +55,27 @@ books:
   - title: 打破社交媒体棱镜
     author: 克里斯·贝尔
     originalTitle: 'Breaking the Social Media Prism: How to Make Our Platforms Less Polarizing'
-    status: planned
+    status: in_library
+    slug: da-po-she-jiao-mei-ti-leng-jing
+    path: books/社会公共/媒介传播/克里斯·贝尔-打破社交媒体棱镜.md
     reading: compare
     role: 接触异见后的身份反应
     reason: 用美国社交媒体实验和访谈考察接触对立意见后的反应，以及少数活跃发言者如何影响人们对另一阵营的估计。
   - title: 公众舆论
     author: 沃尔特·李普曼
     originalTitle: Public Opinion
-    status: planned
+    status: in_library
+    slug: gong-zhong-yu-lun
+    path: books/社会公共/媒介传播/沃尔特·李普曼-公众舆论.md
     reading: compare
     role: 间接经验与拟态环境
     reason: 从人们头脑中的世界图景出发，追问依赖新闻理解远方事件时，分类习惯和消息渠道怎样限制判断。
   - title: 公众及其问题
     author: 约翰·杜威
     originalTitle: The Public and Its Problems
-    status: planned
+    status: in_library
+    slug: gong-zhong-ji-qi-wen-ti
+    path: books/社会公共/媒介传播/约翰·杜威-公众及其问题.md
     reading: compare
     role: 受影响者如何成为公众
     reason: 从行动的间接后果辨认公众，再问分散的受影响者怎样通过调查和交流理解共同处境。

@@ -28,9 +28,11 @@ books:
     role: 安全、记忆与重新连接
     reason: 把战争与家庭暴力经验放在一起，解释现实安全、叙述的主动权和重新与人建立联系为何紧密相关。
   - title: 我的骨头知晓一切
-    author: Stephanie Foo
+    author: 斯蒂芬妮·福
     originalTitle: What My Bones Know
-    status: planned
+    status: in_library
+    slug: wo-de-gu-tou-zhi-xiao-yi-qie
+    path: books/心理修复/创伤修复/斯蒂芬妮·福-我的骨头知晓一切.md
     reading: next
     role: 幸存者的调查与回忆
     reason: 作者从成年后的冲突与求助经历回访家人和故地，写出个人记忆、移民家庭史与治疗经验如何交织。
@@ -53,7 +55,9 @@ books:
   - title: 真相与修复
     author: 朱迪思·赫尔曼
     originalTitle: Truth and Repair
-    status: planned
+    status: in_library
+    slug: zhen-xiang-yu-xiu-fu
+    path: books/心理修复/创伤修复/朱迪思·赫尔曼-真相与修复.md
     reading: next
     role: 承认伤害与幸存者的正义
     reason: 直接问幸存者怎样理解公正，把公开承认、责任承担与共同体回应带回复原问题。

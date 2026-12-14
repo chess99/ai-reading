@@ -21,21 +21,27 @@ books:
   - title: 魔鬼数学
     author: 乔丹·艾伦伯格
     originalTitle: 'How Not to Be Wrong: The Power of Mathematical Thinking'
-    status: planned
+    status: in_library
+    slug: mo-gui-shu-xue
+    path: books/思维科学/证据科学/乔丹·艾伦伯格-魔鬼数学.md
     reading: start
     role: 从日常判断建立模型
     reason: 从线性外推和幸存者偏差入手，看回答一个数量问题之前，分母、样本与模型要怎样选。
   - title: 怎样解题
     author: 乔治·波利亚
     originalTitle: How to Solve It
-    status: planned
+    status: in_library
+    slug: zen-yang-jie-ti
+    path: books/思维科学/证据科学/乔治·波利亚-怎样解题.md
     reading: start
     role: 陌生题的第一步
     reason: 把未知量画出来、改做一个简单情形、从结论倒推，让读者在卡住的地方有具体动作可试。
   - title: Book of Proof
     author: Richard Hammack
     originalTitle: Book of Proof
-    status: planned
+    status: in_library
+    slug: book-of-proof
+    path: books/思维科学/概率风险/Richard Hammack-Book of Proof.md
     reading: next
     role: 从猜想到证明
     reason: 用短题分别练直接证明、逆否证明和反证，要求把每一步所依赖的定义与条件写清。
@@ -63,10 +69,12 @@ books:
     reading: optional
     role: 用截面想象高维
     reason: 跟着方形先生观察球体穿过平面时留下的圆，借连续变化的低维截面推想看不见的整体。
-  - title: 数学是什么
+  - title: 什么是数学
     author: 理查德·柯朗,赫伯特·罗宾
     originalTitle: 'What Is Mathematics? An Elementary Approach to Ideas and Methods'
-    status: planned
+    status: in_library
+    slug: shen-me-shi-shu-xue
+    path: "books/思维科学/证据科学/理查德·柯朗,赫伯特·罗宾-什么是数学.md"
     reading: reference
     role: 概念与论证的经典底本
     reason: 想把直觉推进一步时，可按整数、几何、极限或微积分回查完整问题及其论证。

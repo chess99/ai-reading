@@ -23,7 +23,9 @@ books:
   - title: 气候变迁：亟待解决的人类共同问题
     author: 马克·马斯林
     originalTitle: 'Climate Change: A Very Short Introduction'
-    status: planned
+    status: in_library
+    slug: qi-hou-bian-qian
+    path: books/社会公共/城市环境/马克·马斯林-气候变迁.md
     reading: start
     role: 气候机制与证据入门
     reason: 从温室效应、古气候记录及现代观测讲起，为判断变暖原因和影响建立共同背景。
@@ -62,7 +64,9 @@ books:
   - title: 公共事物的治理之道
     author: 埃莉诺·奥斯特罗姆
     originalTitle: 'Governing the Commons: The Evolution of Institutions for Collective Action'
-    status: planned
+    status: in_library
+    slug: gong-gong-shi-wu-de-zhi-li-zhi-dao
+    path: books/社会公共/政治制度/埃莉诺·奥斯特罗姆-公共事物的治理之道.md
     reading: compare
     role: 使用权、监督与共同治理
     reason: 以灌溉系统等共有资源为例，比较使用者如何划边界、定规矩、分摊维护成本，并使协议持续有效。

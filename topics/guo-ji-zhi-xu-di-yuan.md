@@ -31,28 +31,36 @@ books:
   - title: 大国政治的悲剧
     author: 约翰·米尔斯海默
     originalTitle: The Tragedy of Great Power Politics
-    status: planned
+    status: in_library
+    slug: da-guo-zheng-zhi-de-bei-ju
+    path: books/历史世界/国际秩序/约翰·米尔斯海默-大国政治的悲剧.md
     reading: compare
     role: 大国对相对实力的顾虑
     reason: 从国家无法确定他国未来意图这一前提出发，推演为什么一项令双方获益的安排仍可能使一方感到不安全。
   - title: 霸权之后
     author: 罗伯特·基欧汉
     originalTitle: 'After Hegemony: Cooperation and Discord in the World Political Economy'
-    status: planned
+    status: in_library
+    slug: ba-quan-zhi-hou
+    path: books/历史世界/国际秩序/罗伯特·基欧汉-霸权之后.md
     reading: compare
     role: 国际经济合作何以持续
     reason: 从战后国际政治经济入手，解释已有机制怎样提供信息、降低谈判成本，使有共同利益的国家更容易继续合作。
   - title: 国际政治中的知觉与错误知觉
     author: 罗伯特·杰维斯
     originalTitle: Perception and Misperception in International Politics
-    status: planned
+    status: in_library
+    slug: guo-ji-zheng-zhi-zhong-de-zhi-jue-yu-cuo-wu-zhi-jue
+    path: books/历史世界/国际秩序/罗伯特·杰维斯-国际政治中的知觉与错误知觉.md
     reading: compare
     role: 威慑与螺旋的不同判断
     reason: 比较两种诊断：让步可能被视为软弱，加压也可能加深对方的恐惧。决策者对对手意图的判断会改变同一信号的含义。
   - title: Whose Ideas Matter?
     author: 阿米塔·阿查亚
     originalTitle: 'Whose Ideas Matter? Agency and Power in Asian Regionalism'
-    status: planned
+    status: in_library
+    slug: whose-ideas-matter
+    path: books/历史世界/国际秩序/阿米塔·阿查亚-Whose Ideas Matter.md
     reading: next
     role: 东南亚国家怎样改写区域规则
     reason: 追踪东盟成员如何选择、调整外来安全观念，解释为什么进入亚洲区域合作安排的规则带有本地参与者的取舍。

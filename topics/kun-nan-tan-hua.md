@@ -45,7 +45,9 @@ books:
   - title: 谢谢你的指教
     author: 道格拉斯·斯通,希拉·汉
     originalTitle: Thanks for the Feedback
-    status: planned
+    status: in_library
+    slug: xie-xie-ni-de-zhi-jiao
+    path: "books/关系家庭/沟通冲突/道格拉斯·斯通,希拉·汉-谢谢你的指教.md"
     reading: optional
     role: 接到批评的一方
     reason: 区分肯定、指导和评价，辨认自己对反馈内容、说话的人或自我形象起了哪一种反应。

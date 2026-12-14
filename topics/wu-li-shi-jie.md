@@ -21,7 +21,9 @@ books:
   - title: 物理定律的本性
     author: 理查德·费曼
     originalTitle: The Character of Physical Law
-    status: planned
+    status: in_library
+    slug: wu-li-ding-l-de-ben-xing
+    path: books/思维科学/证据科学/理查德·费曼-物理定律的本性.md
     reading: start
     role: 从引力读懂定律
     reason: 从行星引力讲到守恒、对称与时间方向，展示物理学家怎样从许多运动中找出共同约束。
@@ -36,7 +38,9 @@ books:
   - title: 狭义与广义相对论浅说
     author: 阿尔伯特·爱因斯坦
     originalTitle: Über die spezielle und die allgemeine Relativitätstheorie (gemeinverständlich)
-    status: planned
+    status: in_library
+    slug: xia-yi-yu-guang-yi-xiang-dui-lun-qian-shuo
+    path: books/思维科学/证据科学/阿尔伯特·爱因斯坦-狭义与广义相对论浅说.md
     reading: next
     role: 参考系与同时性
     reason: 借列车、路基、光信号和钟，让读者跟随一次测量程序，推导相隔两地的事件为何会有不同的同时性判断。
@@ -51,7 +55,9 @@ books:
   - title: QED：光和物质的奇妙理论
     author: 理查德·费曼
     originalTitle: 'QED: The Strange Theory of Light and Matter'
-    status: planned
+    status: in_library
+    slug: qed
+    path: books/思维科学/证据科学/理查德·费曼-QED.md
     reading: next
     role: 用振幅计算反射概率
     reason: 用有方向的小箭头表示振幅，从玻璃表面的部分反射算起，看不同可能过程如何增强或抵消。

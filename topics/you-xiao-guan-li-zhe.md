@@ -20,14 +20,18 @@ books:
   - title: 上任第一年
     author: 琳达·希尔
     originalTitle: 'Becoming a Manager: How New Managers Master the Challenges of Leadership'
-    status: planned
+    status: in_library
+    slug: shang-ren-di-yi-nian
+    path: books/职业组织/组织领导/琳达·希尔-上任第一年.md
     reading: start
     role: 第一次带人的角色转变
     reason: 跟踪新经理上任后的经历，看他们怎样发现，正式任命给了自己责任，取得同事信任还需要时间。
   - title: 格鲁夫给经理人的第一课
     author: 安迪·格鲁夫
     originalTitle: High Output Management
-    status: planned
+    status: in_library
+    slug: ge-lu-fu-gei-jing-li-ren-de-di-yi-ke
+    path: books/职业组织/组织领导/安迪·格鲁夫-格鲁夫给经理人的第一课.md
     reading: next
     role: 授权与检查点
     reason: 用团队产出衡量经理的工作，再按下属对某项任务的熟悉程度，决定示范、跟进和放手的尺度。
