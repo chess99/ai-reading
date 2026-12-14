@@ -1,7 +1,7 @@
 ---
 slug: cao-zuo-xi-tong-dao-lun
 title: 操作系统导论
-author: "Remzi H. Arpaci-Dusseau,Andrea C. Arpaci-Dusseau"
+author: "雷姆兹·H. 阿帕希-杜塞尔,安德莉亚·C. 阿帕希-杜塞尔"
 tags: [操作系统, 虚拟化, 并发, 持久性, 分布式系统, 计算机系统]
 date: "2026-12-12"
 shareDescription: 程序看见的地址全是假的，软硬件怎样靠间接层与锁管住整台机器。

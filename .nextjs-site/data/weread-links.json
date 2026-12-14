@@ -3080,11 +3080,6 @@
     "checkedAt": "2026-09-03",
     "note": "如何快速了解一个行业 / 肖璟 / score 130"
   },
-  "ru-he-ling-ting-jue-shi-yue": {
-    "status": "not_found",
-    "checkedAt": "2026-12-14",
-    "note": "按作品及原名查询，未定位可核对的原作条目"
-  },
   "ru-he-rang-ni-ai-de-ren-ai-shang-ni": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/df032310715aa36edf07717",
@@ -5634,5 +5629,11 @@
     "status": "not_found",
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「做自己，最好卖？」、「艾蜜莉·洪德」，未找到可靠的同书条目"
+  },
+  "ru-he-ting-jue-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/fb23213071c41e2bfb25081",
+    "checkedAt": "2026-12-15",
+    "note": "如何听爵士 / 特德·焦亚"
   }
 }
