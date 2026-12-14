@@ -21,7 +21,9 @@ date: '2026-12-01'
 books:
   - title: 彷徨
     author: 鲁迅
-    status: planned
+    status: in_library
+    slug: pang-huang
+    path: books/人文艺术/文学阅读/鲁迅-彷徨.md
     reading: start
     role: 祭桌旁执行的礼俗
     reason: 选《祝福》。祥林嫂捐过门槛，再伸手去拿祭器时，四婶的一声制止让读者看见谁有资格判定她是否“干净”。
@@ -36,14 +38,18 @@ books:
   - title: 审判
     author: 弗兰茨·卡夫卡
     originalTitle: Der Process
-    status: planned
+    status: in_library
+    slug: shen-pan
+    path: books/人文艺术/文学阅读/弗兰茨·卡夫卡-审判.md
     reading: compare
     role: 被程序占走的私人时间
     reason: 约瑟夫·K.仍去银行上班，却开始为摸不清的案件寻找法庭、律师和中间人。跟着他的日程就能看见，指控还未说清，生活已经被重新安排。
   - title: 伊凡·杰尼索维奇的一天
     author: 亚历山大·索尔仁尼琴
     originalTitle: Один день Ивана Денисовича
-    status: planned
+    status: in_library
+    slug: yi-fan-jie-ni-suo-wei-qi-de-yi-tian
+    path: books/人文艺术/文学阅读/亚历山大·索尔仁尼琴-伊凡·杰尼索维奇的一天.md
     reading: compare
     role: 配给与劳动时间
     reason: 舒霍夫怎样留面包、赶点名、同工友砌好一堵墙，让读者看清劳动营如何占有一天，以及他还珍惜哪一小段时间。

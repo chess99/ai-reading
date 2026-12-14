@@ -36,14 +36,18 @@ books:
   - title: 用数据讲故事
     author: Cole Nussbaumer Knaflic
     originalTitle: 'Storytelling with Data: A Data Visualization Guide for Business Professionals'
-    status: planned
+    status: in_library
+    slug: yong-shu-ju-jiang-gu-shi
+    path: books/自我管理/表达输出/Cole Nussbaumer Knaflic-用数据讲故事.md
     reading: optional
     role: 让听众读懂一张图
     reason: 先说清听众要比较什么，再选择图形、删减干扰并标出需要观察的差异。
   - title: The Craft of Scientific Presentations
     author: Michael Alley
     originalTitle: The Craft of Scientific Presentations
-    status: planned
+    status: in_library
+    slug: the-craft-of-scientific-presentations
+    path: books/自我管理/表达输出/Michael Alley-The Craft of Scientific Presentations.md
     reading: reference
     role: 技术报告的主张与证据
     reason: 将技术幻灯片的标题写成一句可检验的判断，在页面主体用图像、示意图或数据支持它。

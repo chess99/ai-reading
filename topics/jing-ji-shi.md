@@ -23,28 +23,36 @@ books:
   - title: 工业革命
     author: 罗伯特·C. 艾伦
     originalTitle: 'The Industrial Revolution: A Very Short Introduction'
-    status: planned
+    status: in_library
+    slug: gong-ye-ge-ming
+    path: books/历史世界/世界历史/罗伯特·C. 艾伦-工业革命.md
     reading: start
     role: 工资、能源与机械化入门
     reason: 把英国的工资、能源成本与使用机器的收益联系起来，再追问产出增长后，劳动者的实际工资何时开始改善。
   - title: 英国工人阶级状况
     author: 弗里德里希·恩格斯
     originalTitle: Die Lage der arbeitenden Klasse in England
-    status: planned
+    status: in_library
+    slug: ying-guo-gong-ren-jie-ji-zhuang-kuang
+    path: books/历史世界/世界历史/弗里德里希·恩格斯-英国工人阶级状况.md
     reading: next
     role: 工业城市的同时代调查
     reason: 从曼彻斯特街区的住房、卫生与劳动条件入手，读出一户人家取得工资时也要承担的居住和健康成本。
   - title: Liberty’s Dawn
     author: 艾玛·格里芬
     originalTitle: "Liberty's Dawn: A People's History of the Industrial Revolution"
-    status: planned
+    status: in_library
+    slug: liberty-s-dawn
+    path: books/历史世界/世界历史/艾玛·格里芬-Liberty’s Dawn.md
     reading: compare
     role: 工人回忆中的收入与自主
     reason: 从劳动者自传中找出稳定收入怎样让部分人有条件成家、阅读或参加公共活动，与城市贫困调查对读。
   - title: Childhood and Child Labour in the British Industrial Revolution
     author: 简·汉弗莱斯
     originalTitle: Childhood and Child Labour in the British Industrial Revolution
-    status: planned
+    status: in_library
+    slug: childhood-and-child-labour-in-the-british-industrial-revolut
+    path: books/历史世界/世界历史/简·汉弗莱斯-Childhood and Child Labour in the British Industrial Revolution.md
     reading: compare
     role: 首次就业年龄与家庭生计
     reason: 用男性工人的自传重建童年，追查失去主要供养者、家中子女众多等处境怎样影响孩子何时开始挣钱。
@@ -59,7 +67,9 @@ books:
   - title: 姐妹们与陌生人
     author: 艾米莉·洪尼格
     originalTitle: 'Sisters and Strangers: Women in the Shanghai Cotton Mills, 1919–1949'
-    status: planned
+    status: in_library
+    slug: jie-mei-men-yu-mo-sheng-ren
+    path: books/历史世界/世界历史/艾米莉·洪尼格-姐妹们与陌生人.md
     reading: compare
     role: 上海棉纱厂的女性劳动
     reason: 从招工途径、籍贯和女工之间的互助关系，追问在同一行业工作的人为什么获得不同岗位，又在什么条件下能够共同行动。

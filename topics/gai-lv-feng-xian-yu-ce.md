@@ -21,7 +21,9 @@ books:
   - title: 风险认知
     author: 格尔德·吉仁泽
     originalTitle: Risk Savvy
-    status: planned
+    status: in_library
+    slug: feng-xian-ren-zhi
+    path: books/思维科学/概率风险/格尔德·吉仁泽-风险认知.md
     reading: start
     role: 找对分母
     reason: 把患病比例、检出率和误报率放回同一群人的人数表，直接算出收到阳性结果的人中有多少真患者。

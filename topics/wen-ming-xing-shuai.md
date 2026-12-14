@@ -47,7 +47,9 @@ books:
   - title: 大分流
     author: 彭慕兰
     originalTitle: 'The Great Divergence: China, Europe, and the Making of the Modern World Economy'
-    status: planned
+    status: in_library
+    slug: da-fen-liu
+    path: books/历史世界/世界历史/彭慕兰-大分流.md
     reading: compare
     role: 英格兰与江南的区域比较
     reason: 比较欧亚发达地区遇到的土地与能源约束，提出可用煤源和美洲资源怎样扩大英国工业增长的空间。
@@ -70,7 +72,9 @@ books:
   - title: 政治秩序与政治衰败
     author: 弗朗西斯·福山
     originalTitle: 'Political Order and Political Decay: From the Industrial Revolution to the Globalization of Democracy'
-    status: planned
+    status: in_library
+    slug: zheng-zhi-zhi-xu-yu-zheng-zhi-shuai-bai
+    path: books/社会公共/政治制度/弗朗西斯·福山-政治秩序与政治衰败.md
     reading: compare
     role: 国家能力与制度僵化
     reason: 区分官僚执行能力、法治与问责，解释有些政体保留了正式规则，公共机构却逐渐被特定利益占用。

@@ -31,7 +31,9 @@ books:
   - title: 为什么学生不喜欢上学？
     author: 丹尼尔·威林厄姆
     originalTitle: "Why Don't Students Like School?"
-    status: planned
+    status: in_library
+    slug: wei-shen-me-xue-sheng-bu-xi-huan-shang-xue
+    path: books/自我管理/学习练习/丹尼尔·威林厄姆-为什么学生不喜欢上学？.md
     reading: next
     role: 理解所需的背景知识
     reason: 解释已有知识怎样帮助人读懂一句话、看出题目里的关系，识别继续刷题前需要补上的概念。
@@ -54,7 +56,9 @@ books:
   - title: 人是如何学习的
     author: 美国国家研究委员会
     originalTitle: 'How People Learn: Brain, Mind, Experience, and School'
-    status: planned
+    status: in_library
+    slug: ren-shi-ru-he-xue-xi-de
+    path: books/自我管理/学习练习/美国国家研究委员会-人是如何学习的.md
     reading: reference
     role: 知识迁移
     reason: 第三章比较学习情境、理解深度与迁移表现，适合查“原题会做，换个场景为什么认不出来”。

@@ -1,15 +1,21 @@
 {
+  "1984": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/aba32c80813abad58g0189a1",
+    "checkedAt": "2026-11-21",
+    "note": "复核：《1984》／[英]乔治·奥威尔，与站内《1984》对应同一作品"
+  },
   "10-bei-bi-liang-bei-geng-rong-yi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/32732670813abb39ag011d6c",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
   },
-  "1984": {
+  "15-shi-ji-yi-da-li-de-hui-hua-yu-jing-yan": {
     "status": "found",
-    "url": "https://weread.qq.com/web/bookDetail/aba32c80813abad58g0189a1",
-    "checkedAt": "2026-11-21",
-    "note": "复核：《1984》／[英]乔治·奥威尔，与站内《1984》对应同一作品"
+    "url": "https://weread.qq.com/web/bookDetail/13732710811e7e321g012d44",
+    "checkedAt": "2026-12-12",
+    "note": "15世纪意大利的绘画与经验 / [英]迈克尔·巴克桑德尔"
   },
   "2050-mai-xiang-feng-yu-zhi-lu": {
     "status": "not_found",
@@ -27,11 +33,23 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
   },
+  "accounting-for-value": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/90832bd0811e1cb1ag016c72",
+    "checkedAt": "2026-12-14",
+    "note": "Accounting for Value / Penman  Stephen"
+  },
   "ai-de-yi-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/d7d32d70722dd429d7d723d",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
+  },
+  "ai-wan-jin-you": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/3d432ed0813aba8edg010eaf",
+    "checkedAt": "2026-12-14",
+    "note": "AI万金油：商业幻想与科技狂潮 / [美]阿尔文德·纳拉亚南  [美]萨亚什·卡普尔"
   },
   "ai-wei-lai-jin-xing-shi": {
     "status": "found",
@@ -66,6 +84,11 @@
     "url": "https://weread.qq.com/web/bookDetail/bca32990811e90c66g0129df",
     "checkedAt": "2026-07-03",
     "note": "安全边际 / 塞思·卡拉曼 / score 130"
+  },
+  "an-quan-quan-jiao-yang": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "an-shi-zhi-luan": {
     "status": "not_found",
@@ -106,6 +129,12 @@
     "checkedAt": "2026-07-03",
     "note": "巴菲特致股东的信（修订版） / 沃伦·巴菲特 查理·芒格 / score 130"
   },
+  "ba-quan-zhi-hou": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5e432280813ab6fb1g019ba0",
+    "checkedAt": "2026-12-12",
+    "note": "霸权之后 / 罗伯特·基欧汉"
+  },
   "bad-influence": {
     "status": "not_found",
     "checkedAt": "2026-09-01",
@@ -123,6 +152,18 @@
     "checkedAt": "2026-12-05",
     "note": "核对微信读书书名和作者，中文中信版与入库所用 Viperion 英文版为同一作品"
   },
+  "ban-ma-wei-shen-me-bu-de-wei-kui-yang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/47b32cb0811e1c455g010871",
+    "checkedAt": "2026-12-12",
+    "note": "斑马为什么不得胃溃疡 / 萨波斯"
+  },
+  "bao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b6332a80813ab7cd7g010b73",
+    "checkedAt": "2026-12-12",
+    "note": "豹：一个意大利家族的时代挽歌（影视剧《豹》原著） / 朱塞佩·托马西·迪·兰佩杜萨"
+  },
   "bao-jin-wo": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/63732280811e1c521g017743",
@@ -135,11 +176,27 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《剥开鸟蛋的秘密(自然文库)》／Tim Birkhead，与站内《剥开鸟蛋的秘密》对应同一作品"
   },
+  "bao-pi-qi-xiao-hai": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e3832c5071b136bfe38a83d",
+    "checkedAt": "2026-12-12",
+    "note": "暴脾气小孩 / 罗斯·格林"
+  },
+  "behind-the-shock-machine": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "bei-bai-huai-de-xue-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/c20320e0813abbeabg012cea",
     "checkedAt": "2026-11-21",
     "note": "复核：《被败坏的学术：科研中的造假、偏见、疏忽与炒作》／[英]斯图尔特·里奇，与站内《被败坏的学术》对应同一作品"
+  },
+  "bei-cao-nong-de-zhen-shi": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "bei-su-zao-de-nv-xing": {
     "status": "found",
@@ -189,11 +246,23 @@
     "checkedAt": "2026-07-03",
     "note": "变革之心（珍藏版） / [美]约翰·科特丹·科恩 / score 130"
   },
+  "bian-ma": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/64e32bf071fd5a9164ece6b",
+    "checkedAt": "2026-12-12",
+    "note": "编码：隐匿在计算机软硬件背后的语言 / 查尔斯.佩措尔德"
+  },
   "bian-xing-ji": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f0d32d10726a6742f0da6c5",
     "checkedAt": "2026-11-24",
     "note": "人工核验：《变形记：卡夫卡中短篇小说全集（译文40）》／[奥]卡夫卡（张荣昌译，上海译文出版社），收录《变形记》经典译本"
+  },
+  "biao-zheng-yu-gan-yu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2ea32d80811e1e6dbg018c6b",
+    "checkedAt": "2026-12-12",
+    "note": "表征与干预 / 伊恩·哈金"
   },
   "bie-dou-le-fei-man-xian-sheng": {
     "status": "found",
@@ -213,6 +282,23 @@
     "checkedAt": "2026-07-03",
     "note": "伯恩斯新情绪疗法（最新修订版） / [美]伯恩斯 / score 130"
   },
+  "bo-feng-yu-bo-gu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/46932d8071879f12469519c",
+    "checkedAt": "2026-12-12",
+    "note": "波峰与波谷：秦汉魏晋南北朝的政治文明（第二版） / 阎步克编著"
+  },
+  "bo-ke-bi-sheng-fa-zhan-xin-li-xue": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "book-of-proof": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b6d32530811e64b14g012155",
+    "checkedAt": "2026-12-14",
+    "note": "Book of Proof / Richard H Hammack"
+  },
   "bu-ke-neng-de-liu-jian-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/489326b071f8efcf489f4a2",
@@ -224,6 +310,18 @@
     "url": "https://weread.qq.com/web/bookDetail/8af320e0813abb030g01413c",
     "checkedAt": "2026-11-04",
     "note": "人工核验：《不可能的戏剧：洛尔迦先锋戏剧三种》/ [西]费德里科·加西亚·洛尔迦，书名主体、作者与本次入库版本精确匹配"
+  },
+  "bu-ping-deng-de-tong-nian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ef332860811e1a4e4g019faf",
+    "checkedAt": "2026-12-12",
+    "note": "不平等的童年 / [美] 安妮特·拉鲁"
+  },
+  "bu-shi-qing-chun-re-de-huo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/3fa32ad0811e68d64g018957",
+    "checkedAt": "2026-12-12",
+    "note": "不是青春惹的禍 / 羅倫思．史坦伯"
   },
   "bu-yuan-liang-ye-mei-guan-xi": {
     "status": "found",
@@ -243,6 +341,18 @@
     "checkedAt": "2026-07-03",
     "note": "财务智慧 / 卡伦.伯曼 / score 130"
   },
+  "cai-xiang-yu-fan-bo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/72732d70719d6c707276cd3",
+    "checkedAt": "2026-12-12",
+    "note": "猜想与反驳 / 卡尔·波普尔"
+  },
+  "cao-zuo-xi-tong-dao-lun": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/db8329d071cc7f70db8a479",
+    "checkedAt": "2026-12-12",
+    "note": "操作系统导论 / 雷姆兹·H.阿帕希杜塞尔 安德莉亚·C.阿帕希杜塞尔"
+  },
   "carry-me-home": {
     "status": "not_found",
     "checkedAt": "2026-09-02",
@@ -253,6 +363,12 @@
     "url": "https://weread.qq.com/web/bookDetail/66032040716ac50b660b6c7",
     "checkedAt": "2026-07-03",
     "note": "曾国藩传（张宏杰全新增补版） / 张宏杰 / score 130"
+  },
+  "chan-hui-lu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f683243052cf01f687e8868",
+    "checkedAt": "2026-12-12",
+    "note": "忏悔录 / 奥古斯丁"
   },
   "chan-pin-jing-li-shou-ce": {
     "status": "found",
@@ -325,6 +441,12 @@
     "checkedAt": "2026-07-03",
     "note": "城市的胜利 / 爱德华·格莱泽 / score 130"
   },
+  "cheng-shi-xiao-kong-jian-de-she-hui-sheng-huo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/73a32990813abac4cg0108f1",
+    "checkedAt": "2026-12-12",
+    "note": "城市小空间的社会生活（译文经典） / [美]威廉·H.怀特"
+  },
   "cheng-wei-zuo-jia": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/b2d32980813ab8189g011698",
@@ -336,6 +458,22 @@
     "url": "https://weread.qq.com/web/bookDetail/7dc32220813ab885dg013f54",
     "checkedAt": "2026-11-21",
     "note": "复核：《赤裸裸的统计学：除去大数据的枯燥外衣，呈现真实的数字之美》／[美]查尔斯·惠伦，与站内《赤裸裸的统计学》对应同一作品"
+  },
+  "chi-xu-fa-xian": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "chi-xu-jiao-fu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/44232e40717db787442af8a",
+    "checkedAt": "2026-12-12",
+    "note": "持续交付：发布可靠软件的系统方法 / Jez Humble  David Farley"
+  },
+  "childhood-and-child-labour-in-the-british-industrial-revolut": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "chong-su-di-qiu": {
     "status": "not_found",
@@ -365,6 +503,12 @@
     "url": "https://weread.qq.com/web/bookDetail/e3a32190813aba27eg015a8a",
     "checkedAt": "2026-10-27",
     "note": "人工核验：《穿墙透壁：剖视中国经典古建筑（增订版）》/ 李乾朗，书名主体、作者、增订版及中国古建筑主题均精确匹配"
+  },
+  "chuan-xi-lu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c3332e60813ab847cg0114f8",
+    "checkedAt": "2026-12-12",
+    "note": "传习录 / [明]王守仁"
   },
   "chuang-shang-yu-fu-yuan": {
     "status": "found",
@@ -420,6 +564,11 @@
     "checkedAt": "2026-08-26",
     "note": "人工核验：《刺猬与狐狸》/ 以赛亚·伯林，书名与作者均精确匹配"
   },
+  "coercive-control": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "common-ground": {
     "status": "not_found",
     "checkedAt": "2026-09-01",
@@ -449,6 +598,11 @@
     "checkedAt": "2026-07-03",
     "note": "“错误”的行为：行为经济学的形成 / 理查德·塞勒 / score 110"
   },
+  "custodians-of-the-internet": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "da-dao": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/320322b0811e81ff6g011037",
@@ -461,11 +615,35 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《达尔文的危险思想》／丹尼尔·丹尼特"
   },
+  "da-fen-liu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/dd1329d0724b5450dd1a35b",
+    "checkedAt": "2026-12-12",
+    "note": "大分流 / 彭慕兰"
+  },
   "da-guo-de-xing-shuai": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/a81326a0811e7fa38g015629",
     "checkedAt": "2026-07-03",
     "note": "大国的兴衰 / [英]保罗·肯尼迪 / score 130"
+  },
+  "da-guo-zheng-zhi-de-bei-ju": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/651321307225317c6513c51",
+    "checkedAt": "2026-12-12",
+    "note": "大国政治的悲剧（修订版） / 约翰·米尔斯海默"
+  },
+  "da-he-yi-min-shang-fang-de-gu-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/3bc32c40811e1af1cg018969",
+    "checkedAt": "2026-12-12",
+    "note": "大河移民上访的故事 / 应星"
+  },
+  "da-kai-liang-hua-tou-zi-de-hei-xiang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e82327f0813abbb2dg018175",
+    "checkedAt": "2026-12-12",
+    "note": "打开量化投资的黑箱（原书第3版） / [美]里什·K.纳兰"
   },
   "da-mie-jue-shi-dai": {
     "status": "found",
@@ -473,10 +651,27 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《第六次大灭绝》／Elizabeth Kolbert 伊丽莎白寇伯特，与站内《大灭绝时代》对应同一作品"
   },
+  "da-po-she-jiao-mei-ti-leng-jing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/0d3324f0813ab9398g016e83",
+    "checkedAt": "2026-12-12",
+    "note": "打破社交媒体棱镜：探寻网络政治极化的根源 / [美]克里斯·贝尔"
+  },
   "da-wei-zhuang-zhe": {
     "status": "not_found",
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「大伪装者」、「苏珊娜·卡哈兰」，未找到可靠的同书条目"
+  },
+  "da-xi-yang-shi-jie-xing-cheng-zhong-de-fei-zhou-he-fei-zhou-": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "da-xue-sheng-ru-he-xie-bi-ye-lun-wen": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/74032800811e1bc3bg01192e",
+    "checkedAt": "2026-12-12",
+    "note": "大学生如何写毕业论文 / 埃科"
   },
   "da-zao-di-er-da-nao": {
     "status": "found",
@@ -489,6 +684,18 @@
     "url": "https://weread.qq.com/web/bookDetail/98932f30813ab7f59g017f05",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
+  },
+  "dan-ni-er-si-jing-dian-pao-bu-xun-lian-fa": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c8332ec05ae2b7c83a3ddcd",
+    "checkedAt": "2026-12-12",
+    "note": "丹尼尔斯经典跑步训练法 / [美]杰克·丹尼尔斯"
+  },
+  "dang-an-zhi-mei": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/08232da0811e4ead6g017f99",
+    "checkedAt": "2026-12-12",
+    "note": "档案之魅(新史学译丛) / 阿莱特·法尔热"
   },
   "dang-dai-mei-guo-de-zui-yu-fa": {
     "status": "found",
@@ -508,6 +715,11 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《当呼吸化为空气（修订版）》／[美]保罗·卡拉尼什，与站内《当呼吸化为空气》对应同一作品"
   },
+  "dang-wo-men-yi-qi": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "dang-xia-de-li-liang": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/5b932bd05cf3215b92b7cd5",
@@ -519,6 +731,22 @@
     "url": "https://weread.qq.com/web/bookDetail/6c332a30813ab908dg017b75",
     "checkedAt": "2026-07-03",
     "note": "道德经 / [春秋]老子 / score 130"
+  },
+  "dao-de-jing-ji-xue": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "dao-de-xing-er-shang-xue-dian-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d2132df072739471d21e40a",
+    "checkedAt": "2026-12-12",
+    "note": "道德形而上学的奠基（注释本） / 康德"
+  },
+  "dao-yan": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "de-le-zi-lun-dian-ying": {
     "status": "found",
@@ -556,6 +784,12 @@
     "note": "复核：《Imperial Reckoning》／Caroline Elkins，与站内《帝国的清算》为同一作品",
     "checkedAt": "2026-11-21"
   },
+  "di-hai-wu-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/15d325f05b6a3a15d4edf0f",
+    "checkedAt": "2026-12-12",
+    "note": "地海传奇：地海巫师 / 厄休拉·勒古恩"
+  },
   "di-qiu-de-jin-tou": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/0a032630813abb516g011d35",
@@ -574,11 +808,35 @@
     "checkedAt": "2026-07-03",
     "note": "第五项修炼：学习型组织的艺术与实践 / 彼得·圣吉 / score 110"
   },
+  "di-yi-zhe-xue-chen-si-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d2c32a90813ab71bbg0159d9",
+    "checkedAt": "2026-12-12",
+    "note": "第一哲学沉思集 / [法]勒内·笛卡尔"
+  },
   "di-yu-de-nan-ti": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/e3c32370811e2967dg017994",
     "checkedAt": "2026-11-21",
     "note": "复核：《A Problem from Hell》／Samantha Power，与站内《地狱的难题》对应同一作品"
+  },
+  "dian-ying-shi-shen-me": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d643204071fbc0f6d648717",
+    "checkedAt": "2026-12-12",
+    "note": "电影是什么？ / 安德烈·巴赞"
+  },
+  "dian-ying-yi-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e01320e0811e510cdg016056",
+    "checkedAt": "2026-12-12",
+    "note": "电影艺术：形式与风格（第5版） / 波德维尔 [美]汤普森"
+  },
+  "dian-yu-xian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ed632880813ab9043g019980",
+    "checkedAt": "2026-12-12",
+    "note": "点与线 / [日]松本清张"
   },
   "ding-jia-zhi-sheng": {
     "status": "found",
@@ -620,11 +878,23 @@
     "checkedAt": "2026-07-03",
     "note": "洞穴奇案 / [美]彼得·萨伯 / score 130"
   },
+  "dou-bo-lin-ren": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c0932440813ab769cg016c7e",
+    "checkedAt": "2026-12-12",
+    "note": "都柏林人 / [爱尔兰]詹姆斯·乔伊斯"
+  },
   "dou-hun": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/b1632ef07258ea7eb165711",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
+  },
+  "du-shi-cai-fu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/7aa32f50811e3dab3g01439a",
+    "checkedAt": "2026-12-12",
+    "note": "都市财富——空间的政治经济学 / 约翰·R.洛根 哈维·L.莫洛奇 陈那波"
   },
   "duan-she-li": {
     "status": "found",
@@ -634,9 +904,9 @@
   },
   "dui-du": {
     "status": "found",
-    "url": "https://weread.qq.com/web/bookDetail/e3d322b0813ab90f2g010d71",
-    "checkedAt": "2026-07-03",
-    "note": "对赌（全新修订20万册纪念版） / 陈楫宝 / score 130"
+    "url": "https://weread.qq.com/web/bookDetail/bcd32780716aecfebcd2b7b",
+    "checkedAt": "2026-12-12",
+    "note": "对赌：信息不足时如何做出高明决策 / 安妮·杜克"
   },
   "dui-gong-zuo-shuo-bu": {
     "status": "found",
@@ -660,6 +930,11 @@
     "checkedAt": "2026-09-14",
     "note": "人工核验：按 Every Last Fish / Rose George、作者及可能中文译名扩展搜索，未发现书名与作者可靠匹配的微信读书版本；排除无关英文小说"
   },
+  "evolution": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "fa-guo-ge-ming-lun": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/51b3289072051b6151b6b94",
@@ -678,6 +953,11 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《Facebook效应》／大卫·柯克帕特里克"
   },
+  "fairness-and-machine-learning": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "fan-cui-ruo": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/0633241059b4260632af2bf",
@@ -695,6 +975,12 @@
     "url": "https://weread.qq.com/web/bookDetail/b7d32470813ab7e0eg015e3f",
     "checkedAt": "2026-07-03",
     "note": "非暴力沟通（修订版） / 马歇尔·卢森堡 / score 130"
+  },
+  "fei-chuan-tong-ying-xiao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2e332a00811e1a7e1g013867",
+    "checkedAt": "2026-12-12",
+    "note": "非传统营销:营销专家不知道的品牌成长定律 / 拜伦·夏普"
   },
   "fei-fan-de-cheng-gong": {
     "status": "found",
@@ -726,6 +1012,12 @@
     "checkedAt": "2026-07-03",
     "note": "风格感觉：21世纪写作指南 / [美]史蒂芬·平克 / score 110"
   },
+  "feng-kuang-jing-kong-he-beng-kui": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/72a324d0811e383a9g0150c4",
+    "checkedAt": "2026-12-14",
+    "note": "疯狂、惊恐和崩溃：金融危机史（第七版） / 查尔斯·P.金德尔伯格 罗伯特·Z.阿利伯"
+  },
   "feng-tian-zhi-dao": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
@@ -737,16 +1029,33 @@
     "checkedAt": "2026-07-03",
     "note": "风险、不确定性与利润（汉译世界学术名著丛书） / 奈特 / score 130"
   },
+  "feng-xian-ren-zhi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/de932ce071846c6fde9f6f5",
+    "checkedAt": "2026-12-12",
+    "note": "风险认知：如何精准决策 / 格尔德·吉仁泽"
+  },
   "feng-yu-she-hui": {
     "status": "not_found",
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「丰裕社会」、「约翰·肯尼思·加尔布雷思」，未找到可靠的同书条目"
+  },
+  "friendship": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "fu-ba-ba-qiong-ba-ba": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/ada325807168230aada7458",
     "checkedAt": "2026-07-03",
     "note": "富爸爸穷爸爸 / 罗伯特·清崎 / score 130"
+  },
+  "fu-er-mo-si-mao-xian-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/81332450813ab90a3g012482",
+    "checkedAt": "2026-12-12",
+    "note": "福尔摩斯探案全集2：福尔摩斯冒险史（双语经典） / [英]阿瑟·柯南·道尔"
   },
   "fu-ge-xing-wei-mo-xing": {
     "status": "found",
@@ -855,11 +1164,35 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《格兰特将军回忆录》／[美]格兰特，与站内《格兰特将军回忆录》对应同一作品"
   },
+  "ge-lu-fu-gei-jing-li-ren-de-di-yi-ke": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b3b320a05df481b3bea6e62",
+    "checkedAt": "2026-12-14",
+    "note": "格鲁夫给经理人的第一课（畅销版） / 安迪·格鲁夫"
+  },
+  "ge-lun-bu-da-jiao-huan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/fef32fd071543bf9fef3eb5",
+    "checkedAt": "2026-12-14",
+    "note": "哥伦布大交换：1492年以后的生物影响和文化冲击 / 艾尔弗雷德·W. 克罗斯比"
+  },
+  "ge-ren-xing-cheng-lun": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cb432380811e7de35g011ed1",
+    "checkedAt": "2026-12-14",
+    "note": "个人形成论 / 卡尔・R・罗杰斯"
+  },
   "ge-wai-de-huo-fa": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/77032840811e81ee1g0177cb",
     "checkedAt": "2026-09-02",
     "note": "格外的活法 / [日]吉井忍 / score 130"
+  },
+  "gei-hai-zi-de-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/bc9324a0813ab8eacg010f6a",
+    "checkedAt": "2026-12-12",
+    "note": "給孩子的詩 / 北島 選編"
   },
   "gei-hai-zi-yi-sheng-de-an-quan-gan": {
     "status": "found",
@@ -867,11 +1200,34 @@
     "checkedAt": "2026-07-03",
     "note": "给孩子一生的安全感 / 林紫 / score 130"
   },
+  "get-your-loved-one-sober": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "gong-gong-shi-wu-de-zhi-li-zhi-dao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/66532d50811e1b7eag0128ad",
+    "checkedAt": "2026-12-12",
+    "note": "公共事物的治理之道 / 埃莉诺·奥斯特罗姆"
+  },
+  "gong-li-zhu-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/42e32130813ab8695g019446",
+    "checkedAt": "2026-12-12",
+    "note": "功利主义（果麦经典） / [英]约翰·穆勒"
+  },
   "gong-tong-ji-jin-chang-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/7d632970716980587d6d025",
     "checkedAt": "2026-07-03",
     "note": "共同基金常识（10周年纪念版） / 约翰·博格 / score 130"
+  },
+  "gong-ye-ge-ming": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/77d323b0813ab7fc9g0173f4",
+    "checkedAt": "2026-12-12",
+    "note": "牛津通识读本：工业革命（中文版） / 罗伯特•C.艾伦"
   },
   "gong-zheng": {
     "status": "found",
@@ -884,6 +1240,17 @@
     "url": "https://weread.qq.com/web/bookDetail/a4832270811e81fa6g015d15",
     "checkedAt": "2026-11-21",
     "note": "复核：《共智时代》／[美]伊桑·莫里克，与站内《共智时代》对应同一作品"
+  },
+  "gong-zhong-ji-qi-wen-ti": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/216323907163c4a7216b013",
+    "checkedAt": "2026-12-14",
+    "note": "公众及其问题 / [美]约翰·杜威"
+  },
+  "gong-zhong-yu-lun": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "gong-zuo-xiao-fei-zhu-yi-he-xin-qiong-ren": {
     "status": "found",
@@ -939,11 +1306,22 @@
     "checkedAt": "2026-07-03",
     "note": "怪诞行为学（全四册）（新版） / 丹·艾瑞里 / score 130"
   },
+  "guan-jian-die-dai": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "guan-jian-dui-hua": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/3c632c10813ab7afbg016b8f",
     "checkedAt": "2026-07-03",
     "note": "关键对话：如何高效能沟通 / [美]约瑟夫·格雷尼 [美]科里·帕特森 [美]罗恩·麦克米兰 [美]艾尔·史威茨勒 [美]埃米莉·格雷戈里 / score 110"
+  },
+  "guan-kan-zhi-dao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/7a532b1071a626ee7a507f3",
+    "checkedAt": "2026-12-14",
+    "note": "观看之道 / [英]约翰·伯格"
   },
   "guan-li-de-shi-jian": {
     "status": "found",
@@ -981,11 +1359,23 @@
     "checkedAt": "2026-07-03",
     "note": "规模 / 杰弗里·韦斯特 / score 130"
   },
+  "guo-du-zhen-duan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/77c32ae0811e64719g018fd2",
+    "checkedAt": "2026-12-14",
+    "note": "Overdiagnosed: Making People Sick in the Pursuit of Health / H. Gilbert Welch Lisa Schwartz"
+  },
   "guo-fu-lun": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/6c4324d059eee96c43a4b3e",
     "checkedAt": "2026-07-03",
     "note": "国富论 / 亚当·斯密 / score 130"
+  },
+  "guo-ji-zheng-zhi-zhong-de-zhi-jue-yu-cuo-wu-zhi-jue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/7c132c60813ab7cb5g019607",
+    "checkedAt": "2026-12-14",
+    "note": "国际政治中的知觉与错误知觉（增订版） / 罗伯特·杰维斯"
   },
   "guo-jia-wei-shen-me-hui-po-chan": {
     "status": "found",
@@ -1053,6 +1443,12 @@
     "checkedAt": "2026-08-26",
     "note": "人工核验：《和约的经济后果》/ 约翰·梅纳德·凯恩斯，书名与作者均精确匹配"
   },
+  "hei-an-de-zuo-shou": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e2f32f30813ab9404g014f83",
+    "checkedAt": "2026-12-14",
+    "note": "黑暗的左手（ “雌雄同体”科幻神作！载入史册的性别实验！  ） / [美]厄休拉·勒古恩"
+  },
   "hei-hai-zi": {
     "status": "not_found",
     "checkedAt": "2026-11-21",
@@ -1080,6 +1476,17 @@
     "status": "not_found",
     "checkedAt": "2026-09-01",
     "note": "人工核验：按英文书名、法文原名 Les cellules buissonnières 与作者 Lise Barnéoud 搜索，未发现原书或可靠中文版本；已排除唯一返回的无关技术书"
+  },
+  "how-large-language-models-work": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "hu-bi-lie-de-tiao-zhan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/61732ec0811e1a64bg015626",
+    "checkedAt": "2026-12-14",
+    "note": "忽必烈的挑战 / 杉山正明"
   },
   "hu-xi-ge-ming": {
     "status": "found",
@@ -1146,6 +1553,18 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
   },
+  "huo-bi-jin-rong-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e9f32200811e368d8g015ff5",
+    "checkedAt": "2026-12-14",
+    "note": "货币金融学（第十一版）（经济科学译丛） / 弗雷德里克·S·米什金"
+  },
+  "huo-bi-jue-qi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b0632070813ab83f9g013a9c",
+    "checkedAt": "2026-12-12",
+    "note": "货币崛起 / 尼尔·弗格森"
+  },
   "huo-chu-sheng-ming-de-yi-yi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f9b32d30813ab82d5g015c99",
@@ -1175,11 +1594,23 @@
     "checkedAt": "2026-10-16",
     "note": "人工核验：按 Is There No Place on Earth for Me?、Susan Sheehan、苏珊·希恩、精神分裂症以及“世界/地球上没有我的容身之处”等译名组合搜索，未找到书名与作者可靠匹配的微信读书版本"
   },
+  "it-s-complicated": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/85732120811e232dbg013228",
+    "checkedAt": "2026-12-14",
+    "note": "It's Complicated / danah boyd"
+  },
   "ji-bei-sen-lin": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/d1e323d0811e81ec9g01698e",
     "checkedAt": "2026-10-18",
     "note": "人工核验：《极北森林》/ [英]本·罗伦斯，书名精确匹配，作者为 Ben Rawlence 的通行中文译名；排除无关同名候选"
+  },
+  "ji-chu-cai-liao-yu-xian-dai-wen-ming-de-chu-xian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c4f32ac0813abbc5fg019353",
+    "checkedAt": "2026-12-14",
+    "note": "基础材料与现代文明的出现 / [英]埃德·康威"
   },
   "ji-du-shan-bo-jue": {
     "status": "found",
@@ -1210,6 +1641,11 @@
     "url": "https://weread.qq.com/web/bookDetail/4d83260071c034e34d8523f",
     "checkedAt": "2026-07-03",
     "note": "技术的本质（经典版） / 布莱恩·阿瑟 / score 130"
+  },
+  "ji-shu-de-she-hui-xing-cheng": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "ji-shu-jiao-yi-xi-tong-xin-gai-nian": {
     "status": "found",
@@ -1251,6 +1687,11 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《基因传》／悉达多·穆克吉"
   },
+  "jia-su": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "jia-ting-jiao-yu": {
     "status": "not_found",
     "note": "复核：搜索「家庭教育」、「Household Education」、「哈丽雅特·马蒂诺」，未找到可靠的同书条目",
@@ -1284,17 +1725,47 @@
     "checkedAt": "2026-08-18",
     "note": "见树又见林 / 艾伦·G·约翰逊 艾伦·G.约翰逊 / score 130"
   },
+  "jian-zhu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/38732d90811e35111g0156fe",
+    "checkedAt": "2026-12-14",
+    "note": "建筑：形式、空间和秩序（第四版） / 程大锦"
+  },
+  "jian-zhu-ti-yan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/33f320c0811e74218g015d88",
+    "checkedAt": "2026-12-12",
+    "note": "建筑体验 / [丹]拉斯姆森"
+  },
+  "jian-zhu-yang-cheng-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/83032740811e39519g01003a",
+    "checkedAt": "2026-12-14",
+    "note": "建筑养成记：建成后纪实 / [美]斯图尔特·布兰德"
+  },
   "jiang-cheng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/0e8325d05e1d650e86e99c7",
     "checkedAt": "2026-11-21",
     "note": "复核：《江城》／彼得·海斯勒，与站内《江城》对应同一作品"
   },
+  "jiang-cun-jing-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cb53230059f07acb56659a5",
+    "checkedAt": "2026-12-12",
+    "note": "江村经济（未名社科·大学经典） / 费孝通"
+  },
   "jiao-hun": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/675326e0813ab6ffcg019c10",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from broader title and author search"
+  },
+  "jiao-l-zheng-yu-kong-ju-zheng-shou-ce": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/53e32c10813ab6fd1g010b9e",
+    "checkedAt": "2026-12-14",
+    "note": "焦虑症与恐惧症手册(原书第6版) / 艾德蒙·伯恩"
   },
   "jiao-xing-qiu-sheng": {
     "status": "found",
@@ -1308,6 +1779,12 @@
     "checkedAt": "2026-07-03",
     "note": "交易圣经 / [澳]布伦特·奔富 / score 130"
   },
+  "jiao-yi-yu-jiao-yi-suo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/12532bb0811e75107g017de4",
+    "checkedAt": "2026-12-14",
+    "note": "交易与交易所——从业者市场微观结构指南 / 拉里·哈里斯"
+  },
   "jie-hou-ren-yu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/51a32360811e1dc60g0133eb",
@@ -1319,6 +1796,12 @@
     "url": "https://weread.qq.com/web/bookDetail/da6327f0813ab9153g018459",
     "checkedAt": "2026-11-21",
     "note": "复核：《解码生命：破解遗传密码的竞赛与 20 世纪以来的分子生物学革命》／[英]马修·科布，与站内《解码生命》对应同一作品"
+  },
+  "jie-mei-men-yu-mo-sheng-ren": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c2232150811e775fag0170a3",
+    "checkedAt": "2026-12-14",
+    "note": "海外中国研究系列·姐妹们与陌生人：上海棉纱厂女工1919-1949 / [美]韩起澜"
   },
   "jin-ba-duo-pu-tong-xin-li-xue": {
     "status": "found",
@@ -1349,11 +1832,29 @@
     "checkedAt": "2026-07-03",
     "note": "金融怪杰：交易大作手精华录 / [美]杰克·施瓦格 / score 110"
   },
+  "jin-rong-ji-qi-xue-xi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8dc32350811e750f5g01199b",
+    "checkedAt": "2026-12-14",
+    "note": "金融机器学习 金融领域机器学习算法 / 马科斯·洛佩斯·德普拉多（Marcos López"
+  },
   "jin-rong-lian-jin-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/b83329305e0d73b83076d07",
     "checkedAt": "2026-07-03",
     "note": "金融炼金术（令全球投资者醍醐灌顶的著作） / 乔治·索罗斯 / score 130"
+  },
+  "jin-rong-zhi-wang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/7e032bd0721cd85a7e0ead7",
+    "checkedAt": "2026-12-14",
+    "note": "金融之王：毁了世界的银行家 / 利雅卡特·艾哈迈德"
+  },
+  "jin-si-lu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8cd327d071c69d318cd7c3d",
+    "checkedAt": "2026-12-14",
+    "note": "近思录 / [宋]朱熹 [宋]吕祖谦  叶采等注 程水龙整理"
   },
   "jin-zi-ta-yuan-li": {
     "status": "found",
@@ -1401,6 +1902,11 @@
     "checkedAt": "2026-07-03",
     "note": "精益创业（全新修订版） / [美]埃里克·莱斯 / score 130"
   },
+  "jing-yi-guan-li-de-ao-miao": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "jing-yi-si-wei": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
@@ -1445,6 +1951,12 @@
     "status": "not_found",
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「聚众商机」、「贝莉·理查森」，未找到可靠的同书条目"
+  },
+  "jue-ce-de-yi-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cdb32ee0813ab985ag0160df",
+    "checkedAt": "2026-12-14",
+    "note": "决策的艺术 / [美]约翰 S.哈蒙德 [美]拉尔夫 L.基尼 [美]霍华德·雷法"
   },
   "jue-duan-li": {
     "status": "found",
@@ -1500,6 +2012,12 @@
     "checkedAt": "2026-07-03",
     "note": "看得见的正义(第二版) / 陈瑞华 / score 130"
   },
+  "ke-ceng-xian-xiang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/52332610811e1d4aag01835d",
+    "checkedAt": "2026-12-14",
+    "note": "科层现象 / 米歇尔 克罗齐埃"
+  },
   "ke-chi-xu-neng-yuan": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/54532c80811e3e074g0177ea",
@@ -1540,6 +2058,11 @@
     "url": "https://weread.qq.com/web/bookDetail/2e932c005cdec82e9a0e3e8",
     "checkedAt": "2026-07-03",
     "note": "刻意练习：如何从新手到大师 / [美]安德斯·艾利克森 [英]罗伯特·普尔 / score 110"
+  },
+  "know-your-chances": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "kong-zhi-lun-yu-ke-xue-fang-fa-lun": {
     "status": "found",
@@ -1594,6 +2117,18 @@
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「老化可以改变吗？」、「文基·拉马克里希南」，未找到可靠的同书条目"
   },
+  "lao-ke-ji-de-quan-qiu-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/71a320807191875d71af69a",
+    "checkedAt": "2026-12-12",
+    "note": "老科技的全球史 / 大卫·艾杰顿"
+  },
+  "leng-qi-dong": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/70432970813ab88c0g018558",
+    "checkedAt": "2026-12-14",
+    "note": "冷启动 / [美]安德鲁·陈"
+  },
   "li-dan-gong-zuo-shou-ce": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/17e324b07268888017e4c11",
@@ -1612,11 +2147,23 @@
     "checkedAt": "2026-10-30",
     "note": "人工核验：《莉莉亚娜不可战胜的夏天》/ [墨]克里斯蒂娜·里韦拉·加尔萨；中文书名精确匹配，作者为 Cristina Rivera Garza 的通行中文译名"
   },
+  "li-liang-xun-lian-ji-chu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f7732e0071cc8a26f773065",
+    "checkedAt": "2026-12-14",
+    "note": "力量训练基础 / 马克·瑞比托"
+  },
   "li-shi-shen-chu-de-you-lv": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/b8a320d071f1909cb8a36bc",
     "checkedAt": "2026-08-27",
     "note": "人工核验：《历史深处的忧虑：近距离看美国之一》 / 林达，书名与作者均精确匹配"
+  },
+  "li-shi-xue-jia-de-ji-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/98a32070811e3dedcg018c14",
+    "checkedAt": "2026-12-14",
+    "note": "历史学家的技艺 / [法]马克·布洛赫"
   },
   "li-si-ben-wei-cheng-ji": {
     "status": "found",
@@ -1624,11 +2171,23 @@
     "checkedAt": "2026-11-01",
     "note": "人工核验：《里斯本围城记》/ [葡]若泽·萨拉马戈，书名精确匹配，作者为 José Saramago 的通行中文译名"
   },
+  "li-wu-de-liu-dong": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/52432780716e81ce524af7b",
+    "checkedAt": "2026-12-12",
+    "note": "礼物的流动：一个中国村庄中的互惠原则与社会网络 / 阎云翔"
+  },
   "lian-bang-dang-ren-wen-ji": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/2c432fb071f8f0d52c44f19",
     "checkedAt": "2026-08-17",
     "note": "人工核验：书名《联邦党人文集》，作者亚历山大·汉密尔顿、詹姆斯·麦迪逊、约翰·杰伊，排除英文版、导读版与讲稿"
+  },
+  "lian-jie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/83532e60811e36d3fg018a83",
+    "checkedAt": "2026-12-14",
+    "note": "连接 多边平台经济学 / 戴维·埃文斯 理查德·施马兰"
   },
   "liang-ge-pu-tong-nv-ren-de-shi-nian-tong-xin": {
     "status": "found",
@@ -1636,11 +2195,22 @@
     "checkedAt": "2026-11-26",
     "note": "人工核验：《两个普通女人的十年通信》／仙人球爱水、污士奇，与原书书名及作者一致"
   },
+  "liang-hua-jiao-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a7532970813abb4c5g0152ae",
+    "checkedAt": "2026-12-14",
+    "note": "量化交易从入门到精通：如何构建你的算法交易系统 / [加]欧内斯特·陈"
+  },
   "liao-fan-si-xun": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/39c32bc05df50939cb38080",
     "checkedAt": "2026-08-30",
     "note": "人工核验：了凡四训 / [明]袁了凡，书名与作者精确匹配；选用无副标题的原著版本"
+  },
+  "liberty-s-dawn": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "lie-ning-de-fen-mu": {
     "status": "found",
@@ -1671,6 +2241,12 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
   },
+  "ling-ting-yin-yue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/33e32e00811e1a698g016960",
+    "checkedAt": "2026-12-14",
+    "note": "聆听音乐(第5版)(附光盘) / 克雷格莱特    馀志刚   李秀军"
+  },
   "ling-yi-zhong-xuan-ze": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/08a324105dec1c08ae129c0",
@@ -1683,11 +2259,23 @@
     "checkedAt": "2026-08-18",
     "note": "人工核验：《刘擎西方现代思想讲义》 / 刘擎，书名与作者均精确匹配"
   },
+  "liu-zu-tan-jing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c22325105c39c7c224f4954",
+    "checkedAt": "2026-12-14",
+    "note": "六祖坛经 / [唐]慧能"
+  },
   "lu-xi-fa-xiao-ying": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/1c632870811e5a163g016943",
     "checkedAt": "2026-07-03",
     "note": "路西法效应：好人是如何变成恶魔的 / [美]津巴多 / score 110"
+  },
+  "lun-ba-di-jie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/487329a0717c0783487ec01",
+    "checkedAt": "2026-12-14",
+    "note": "伦巴第街 / 沃尔特·白芝浩"
   },
   "lun-ren-lei-bu-ping-deng-de-qi-yuan-he-ji-chu": {
     "status": "found",
@@ -1719,11 +2307,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《论自由》／[英]约翰·穆勒，与站内《论自由》对应同一作品"
   },
+  "luo-jie-yi-an": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2ce329305b1dca2ceb95926",
+    "checkedAt": "2026-12-14",
+    "note": "罗杰疑案 / [英]阿加莎·克里斯蒂"
+  },
   "luo-ti-yi-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/8be32940811e1bcbbg016103",
     "checkedAt": "2026-11-27",
     "note": "人工核验：《裸体艺术》 / 肯尼斯·克拉克（广西师范大学出版社，ISBN 9787500604235），书名与作者精确匹配"
+  },
+  "ma-ding-gai-er-gui-lai": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/18532fc0813ab7b71g0100bf",
+    "checkedAt": "2026-12-14",
+    "note": "马丁·盖尔归来 / 娜塔莉·泽蒙·戴维斯"
   },
   "ma-ma-ce-shi": {
     "status": "not_found",
@@ -1740,6 +2340,12 @@
     "url": "https://weread.qq.com/web/bookDetail/77232330813ab9312g018232",
     "checkedAt": "2026-11-01",
     "note": "人工核验：《漫步华尔街（原书第13版）》/ 伯顿·G.马尔基尔，书名与作者匹配，选择第13版。"
+  },
+  "man-chang-de-yu-sheng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/55b32840813ab71f5g011671",
+    "checkedAt": "2026-12-12",
+    "note": "漫长的余生 / 罗新"
   },
   "man-sheng-chan-li": {
     "status": "found",
@@ -1769,6 +2375,11 @@
     "url": "https://weread.qq.com/web/bookDetail/30d32b10811e7df92g011fd2",
     "checkedAt": "2026-07-03",
     "note": "美的历程 / 李泽厚 / score 130"
+  },
+  "mei-guan-xi-shi-bei-shang-a": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "mei-guo-da-cheng-shi-de-si-yu-sheng": {
     "status": "found",
@@ -1806,11 +2417,22 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《美学与政治》／[德]西奥多·阿多诺   [德]瓦尔特·本雅明   [德]恩斯特·布洛赫，与站内《美学与政治》对应同一作品"
   },
+  "mei-you-ren-shi-yi-zuo-gu-dao": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "mei-zhou-gong-zuo-4-xiao-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/6e332dc0811e1a5eag017be3",
     "checkedAt": "2026-07-03",
     "note": "每周工作4小时 / [美]费里斯 / score 130"
+  },
+  "meng-zi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e7532c805c6f3ce756105eb",
+    "checkedAt": "2026-12-14",
+    "note": "孟子 / [战国]孟轲"
   },
   "mi-bing-shui-mei-ren": {
     "status": "not_found",
@@ -1847,6 +2469,40 @@
     "checkedAt": "2026-07-03",
     "note": "民法典与日常生活 / 彭诚信 主编 陈吉栋 副主编 / score 130"
   },
+  "ming-ding": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "mo-gui-shu-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d39324405cb845d396a84bb",
+    "checkedAt": "2026-12-12",
+    "note": "魔鬼数学：大数据时代，数学思维的力量 / 乔丹·艾伦伯格"
+  },
+  "mo-jie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/47d32bc0813aba1f4g01176a",
+    "checkedAt": "2026-12-14",
+    "note": "The Lord of the Rings Boxed Set 魔戒三部曲（英文版） / [英]J.R.R.托尔金"
+  },
+  "mo-zi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8ac321e0813aba395g014d5f",
+    "checkedAt": "2026-12-14",
+    "note": "墨子 / [战国]墨翟"
+  },
+  "more-work-for-mother": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "mu-biao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/40d324005a024440d8133e4",
+    "checkedAt": "2026-12-12",
+    "note": "目标 / 艾利·高德拉特 杰夫·科克斯"
+  },
   "mu-yu-zhi-wai-de-lv-xing": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/cd232850811e8c640g010577",
@@ -1871,6 +2527,12 @@
     "checkedAt": "2026-07-03",
     "note": "纳瓦尔宝典 / 埃里克·乔根森 / score 130"
   },
+  "nai-lao-yu-qu-chong": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/49b32bb0725743af49bf109",
+    "checkedAt": "2026-12-14",
+    "note": "奶酪与蛆虫 / [意]卡洛·金茨堡"
+  },
   "nan-jing-da-tu-sha": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/ed4325105af547ed45154e5",
@@ -1882,6 +2544,18 @@
     "url": "https://weread.qq.com/web/bookDetail/519324e0813aba5b7g0125bc",
     "checkedAt": "2026-09-25",
     "note": "人工核验：《脑锁：如何摆脱强迫症（修订版）》/ [美]杰弗里·M.施瓦茨 [美]贝弗利·贝耶特，书名与作者均与上传 EPUB 版权页精确匹配；微信读书搜索结果 ID 519324e0813aba5b7g0125bc"
+  },
+  "nao-yu-yi-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/93b327007171e2f993bb1d5",
+    "checkedAt": "2026-12-14",
+    "note": "脑与意识 / [法]斯坦尼斯拉斯·迪昂"
+  },
+  "ni-de-di-yi-ben-zhe-xue-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f21325505ddb4ef21929410",
+    "checkedAt": "2026-12-12",
+    "note": "你的第一本哲学书 / 托马斯·内格尔"
   },
   "ni-de-jiang-luo-san-shi-shen-me-yan-se": {
     "status": "found",
@@ -1905,6 +2579,12 @@
     "url": "https://weread.qq.com/web/bookDetail/f8232b40811e81edbg018d82",
     "checkedAt": "2026-10-30",
     "note": "人工核验：《你为什么不离开我的生活？》/ [美]薇薇安·戈尔尼克；中文书名精确匹配，作者为 Vivian Gornick 的通行中文译名"
+  },
+  "ni-yi-sheng-de-gu-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cef32470719bdd31cef5a8a",
+    "checkedAt": "2026-12-14",
+    "note": "你一生的故事（译林幻系列） / 特德·姜"
   },
   "nian-ling-bu-shi-shu-zi": {
     "status": "not_found",
@@ -1940,11 +2620,32 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《女性的奥秘》／[美]贝蒂·弗里丹，与站内《女性的奥秘》对应同一作品"
   },
+  "overcoming-depression-one-step-at-a-time": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "pang-huang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cae324a072935c3ccaee908",
+    "checkedAt": "2026-12-12",
+    "note": "彷徨（人民文学社版） / 鲁迅"
+  },
   "pao-wai-mai": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/180321a0811e8a9cag0120db",
     "checkedAt": "2026-08-19",
     "note": "manual-audit: exact title and author match, 跑外卖 / 王晚"
+  },
+  "patterns-of-attachment": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "personality-and-assessment": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "pi-fu-de-fei-fan-sheng-ming": {
     "status": "found",
@@ -1952,11 +2653,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《皮肤的非凡生命》／蒙蒂·莱曼"
   },
+  "pi-la-nei-xi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/7a232230811e77ed8g019c81",
+    "checkedAt": "2026-12-14",
+    "note": "皮拉内西 / [英]苏珊娜.克拉克"
+  },
   "pi-pan-xing-si-wei-gong-ju": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/55a325b071a2c84455a5efe",
     "checkedAt": "2026-07-03",
     "note": "批判性思维工具（原书第3版） / [美]理查德·保罗 [美]琳达·埃尔德 / score 130"
+  },
+  "pi-pei": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a36325e0813abac6dg01778d",
+    "checkedAt": "2026-12-14",
+    "note": "匹配：谁能得到什么，以及为什么 / [美]埃尔文·E. 罗斯"
   },
   "pian-jian-de-ben-zhi": {
     "status": "found",
@@ -1994,6 +2707,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《破例者（译文纪实）》／[美]凯特·泽尼克，与站内《破例者》对应同一作品"
   },
+  "qed": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/92a32d2071967f5d92a9871",
+    "checkedAt": "2026-12-14",
+    "note": "QED：光和物质的奇妙理论 / 理查德·费曼"
+  },
   "qi-dian-lin-jin": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/85d326e05c079285d02a273",
@@ -2005,6 +2724,11 @@
     "url": "https://weread.qq.com/web/bookDetail/dc332870813ab8d1ag011a4d",
     "checkedAt": "2026-09-24",
     "note": "人工核验：用户提供微信读书分享页《起号：给自媒体人的60条实操干货》/池骋；分享参数 v=dc332870813ab8d1ag011a4d，书名与作者精确匹配"
+  },
+  "qi-hou-bian-qian": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "qi-hou-jing-ji-yu-ren-lei-wei-lai": {
     "status": "found",
@@ -2047,6 +2771,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《前往阿姆河之乡》／[英]罗伯特·拜伦，与站内《前往阿姆河之乡》对应同一作品"
   },
+  "qiang-da-nei-xin-de-zi-wo-dui-hua": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/6f032160727eb16b6f0f17e",
+    "checkedAt": "2026-12-14",
+    "note": "强大内心的自我对话 / 伊桑·克罗斯"
+  },
   "qiang-pao-bing-jun-yu-gang-tie": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/843329f0728c8ee08434fb1",
@@ -2058,6 +2788,12 @@
     "url": "https://weread.qq.com/web/bookDetail/16832420813ab90f3g019f92",
     "checkedAt": "2026-07-03",
     "note": "亲密关系（第8版） / [美]罗兰·米勒 / score 130"
+  },
+  "qing-cheng-zhi-lian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/3d53237071551cd13d5e2fd",
+    "checkedAt": "2026-12-14",
+    "note": "倾城之恋 / 张爱玲"
   },
   "qing-chun-shi-yan": {
     "status": "not_found",
@@ -2076,11 +2812,23 @@
     "checkedAt": "2026-07-03",
     "note": "清单革命（新版） / 阿图·葛文德 / score 130"
   },
+  "qing-qiu-de-yi-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/dc732470811e37ef3g013763",
+    "checkedAt": "2026-12-14",
+    "note": "请求的艺术 / 阿曼达·帕尔默"
+  },
   "qing-shao-nian-da-nao-shi-yong-shuo-ming-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/acf321e0811e39e91g014de7",
     "checkedAt": "2026-11-21",
     "note": "复核：《青少年大脑使用说明书》／[英]萨拉-杰恩·布莱克莫尔，与站内《青少年大脑使用说明书》对应同一作品"
+  },
+  "qing-xu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9a432ed071726bff9a4f5ab",
+    "checkedAt": "2026-12-14",
+    "note": "情绪 / 莉莎·费德曼·巴瑞特"
   },
   "qing-xu-ji-jiu": {
     "status": "found",
@@ -2093,6 +2841,11 @@
     "url": "https://weread.qq.com/web/bookDetail/12432320811e76723g018b84",
     "checkedAt": "2026-07-03",
     "note": "情绪勒索 / [美]朱迪斯 p.西格尔 / score 130"
+  },
+  "qing-xu-le-suo-fu-wo-de": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "qing-xu-shi-shen-me": {
     "status": "found",
@@ -2129,6 +2882,12 @@
     "checkedAt": "2026-11-27",
     "note": "人工核验：《去而复返》 / [美]金国威（译林出版社 / 江苏凤凰文艺出版社，ISBN 9787559492319），书名与作者精确匹配"
   },
+  "qu-fen": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/44932c60811e1a8e5g019d5f",
+    "checkedAt": "2026-12-14",
+    "note": "区分：判断力的社会批判（套装上下册）/当代法国思想文化译丛 / [法]皮埃尔·布尔迪厄"
+  },
   "quan-li": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/7ea327805b1f307eaa572d9",
@@ -2146,6 +2905,12 @@
     "url": "https://weread.qq.com/web/bookDetail/56732c90813ab985bg0117a8",
     "checkedAt": "2026-07-03",
     "note": "权力与影响力（珍藏版） / [美]约翰 P.科特 / score 130"
+  },
+  "quan-li-yu-yu-ce": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/00832ab0813ab879eg016c29",
+    "checkedAt": "2026-12-14",
+    "note": "权力与预测 / [美]阿杰伊·阿格拉沃尔   [澳]乔舒亚·甘斯   [加]阿维·戈德法布"
   },
   "quan-qiu-shi-ye-xia-de-tou-zi-ji-hui": {
     "status": "found",
@@ -2176,11 +2941,33 @@
     "checkedAt": "2026-10-26",
     "note": "人工核验：《让美寻找美：凯迪克金奖绘本细读》/ 王帅乃，书名主体、副题、作者及凯迪克绘本主题均精确匹配"
   },
+  "relapse-prevention": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "ren-de-jing-kuang": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/07332af071ec990d07362cb",
     "checkedAt": "2026-07-03",
     "note": "人的境况 / 汉娜·阿伦特 / score 130"
+  },
+  "ren-de-zong-jiao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/96432ed07166b2ac9645b9f",
+    "checkedAt": "2026-12-14",
+    "note": "人的宗教 / 休斯顿·史密斯"
+  },
+  "ren-ge": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "ren-ge-xin-li-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/70f32dd0811e3b65ag010a32",
+    "checkedAt": "2026-12-14",
+    "note": "人格心理学：人与人有何不同 / [美]大卫·范德"
   },
   "ren-ji-dui-qi": {
     "status": "found",
@@ -2200,6 +2987,12 @@
     "checkedAt": "2026-07-03",
     "note": "人类简史：从动物到上帝 / 尤瓦尔·赫拉利 / score 110"
   },
+  "ren-lei-li-jie-yan-jiu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/3c932c90813ab9e06g01250d",
+    "checkedAt": "2026-12-14",
+    "note": "人类理解研究 / [英]大卫·休谟"
+  },
   "ren-lei-shi-de-mao-xian": {
     "status": "not_found",
     "checkedAt": "2026-11-21",
@@ -2217,11 +3010,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《忍耐力：关于大脑和身体极限的科学》／亚力克斯·哈钦森，与站内《忍耐力》对应同一作品"
   },
+  "ren-ren-dou-zai-shai-ping-shen-me-ni-chu-cai": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5f032560811e1a721g01789f",
+    "checkedAt": "2026-12-14",
+    "note": "人人都在晒，凭什么你出彩 / 奥斯丁克莱恩"
+  },
   "ren-sheng-de-zhi-hui": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/71632d705a953c7162b85e8",
     "checkedAt": "2026-07-03",
     "note": "人生的智慧 / 叔本华 / score 130"
+  },
+  "ren-shi-ru-he-xue-xi-de": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a67328f0716676f6a677327",
+    "checkedAt": "2026-12-14",
+    "note": "人是如何学习的（扩展版） / 布兰思福特等"
   },
   "ren-xing-zhi-zao": {
     "status": "not_found",
@@ -2240,11 +3045,28 @@
     "checkedAt": "2026-07-03",
     "note": "认知天性：让学习轻而易举的心理学规律 / 彼得·C.布朗 亨利·L.罗迪格三世 马克·A.麦克丹尼尔 / score 110"
   },
+  "ren-zhi-xing-wei-liao-fa": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "ri-ben-la-zhu-tu-ji-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/e9032c1071e8af44e90ae59",
     "checkedAt": "2026-07-03",
     "note": "日本蜡烛图技术：古老东方投资术的现代指南 / 史蒂夫·尼森 / score 110"
+  },
+  "ri-chang-sheng-huo-zhong-de-zi-wo-cheng-xian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/eb232d00811e3e4d8g011ecf",
+    "checkedAt": "2026-12-14",
+    "note": "日常生活中的自我呈现 / [美]欧文·戈夫曼 周怡"
+  },
+  "ri-yong-qi-ju-jin-hua-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c9c327b0811e38484g015912",
+    "checkedAt": "2026-12-14",
+    "note": "日用器具进化史 启真科学译丛 / [美]亨利·波卓斯基"
   },
   "ru-he-cheng-wei-bu-wan-mei-zhu-yi-zhe": {
     "status": "found",
@@ -2258,6 +3080,11 @@
     "checkedAt": "2026-09-03",
     "note": "如何快速了解一个行业 / 肖璟 / score 130"
   },
+  "ru-he-ling-ting-jue-shi-yue": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "ru-he-rang-ni-ai-de-ren-ai-shang-ni": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/df032310715aa36edf07717",
@@ -2269,6 +3096,18 @@
     "url": "https://weread.qq.com/web/bookDetail/33b32450715aa36033b53ae",
     "checkedAt": "2026-07-03",
     "note": "如何说孩子才会听 怎么听孩子才肯说 / 阿黛尔·法伯 伊莱恩·玛兹丽施 / score 130"
+  },
+  "ru-he-shuo-qing-shao-nian-cai-hui-ting-zen-me-ting-qing-shao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/7a532350813ab94bfg0108f1",
+    "checkedAt": "2026-12-14",
+    "note": "如何说少年才会听 怎么听少年才肯说 / [美]阿黛尔·法伯  [美]伊莱恩·玛兹丽施"
+  },
+  "ru-he-ting-dong-yin-yue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ab532100811e1ad75g01092d",
+    "checkedAt": "2026-12-12",
+    "note": "如何听懂音乐 / [美]             艾伦·科普兰"
   },
   "ru-he-yue-du-yi-ben-shu": {
     "status": "found",
@@ -2299,6 +3138,12 @@
     "url": "https://weread.qq.com/web/bookDetail/73c32c5071c790f073c460a",
     "checkedAt": "2026-10-28",
     "note": "人工核验：《三国演义（人民文学版）》/ [明]罗贯中，目录120回至“降孙皓三分归一统”；匹配完整原著，排除白话改写及少儿版。"
+  },
+  "san-kou-guan-cai": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cc232db0717f5412cc23599",
+    "checkedAt": "2026-12-14",
+    "note": "三口棺材 / 约翰·迪克森·卡尔"
   },
   "san-ti-1": {
     "status": "found",
@@ -2346,6 +3191,12 @@
     "url": "https://weread.qq.com/web/bookDetail/bd5320f07186f617bd52222",
     "checkedAt": "2026-11-21",
     "note": "复核：《上帝掷骰子吗？：量子物理史话（升级版）》／曹天元，与站内《上帝掷骰子吗？》对应同一作品"
+  },
+  "shang-ren-di-yi-nian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/4a3325a0813ab98c6g011aba",
+    "checkedAt": "2026-12-12",
+    "note": "上任第一年1：从业务骨干到团队管理者的成功转型（原书第2版） / [美]琳达·希尔"
   },
   "shang-ye-mo-shi-xin-sheng-dai": {
     "status": "found",
@@ -2400,6 +3251,12 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
   },
+  "she-hui-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/26e32e60813ab9479g014dc0",
+    "checkedAt": "2026-12-14",
+    "note": "社会学 / [英]安东尼·吉登斯"
+  },
   "she-hui-xue-de-xiang-xiang-li": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/29432830719204cf2944d83",
@@ -2417,6 +3274,12 @@
     "url": "https://weread.qq.com/web/bookDetail/ad932ca05d1509ad998f4ff",
     "checkedAt": "2026-11-21",
     "note": "复核：《设计心理学（1-4册）》／唐纳德·A·诺曼，与站内《设计心理学》对应同一作品"
+  },
+  "she-ji-zhong-de-she-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/31532460811e3615eg0128e4",
+    "checkedAt": "2026-12-14",
+    "note": "设计中的设计 / [日]原研哉"
   },
   "she-jiao-mei-ti-yu-le": {
     "status": "found",
@@ -2442,11 +3305,28 @@
     "checkedAt": "2026-07-03",
     "note": "深度营养（第2版） / 凯瑟琳·沙纳汉 卢克·沙纳汉 / score 130"
   },
+  "shen-me-shi-shu-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/317323f0811e35ffdg019fc3",
+    "checkedAt": "2026-12-14",
+    "note": "什么是数学：对思想和方法的基本研究（第四版） / "
+  },
   "shen-mi-de-liang-zi-sheng-ming": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/fe232a30813ab843dg0117dc",
     "checkedAt": "2026-11-21",
     "note": "复核：《神秘的量子生命（2023新版）》／吉姆·艾尔-哈利利 约翰乔·麦克法登，与站内《神秘的量子生命》对应同一作品"
+  },
+  "shen-pan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/00632900813ab6a94g012c6c",
+    "checkedAt": "2026-12-14",
+    "note": "审判 / [奥]弗兰茨·卡夫卡"
+  },
+  "shen-tang-ji-yi": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "shen-ti-cong-wei-wang-ji": {
     "status": "found",
@@ -2464,6 +3344,12 @@
     "url": "https://weread.qq.com/web/bookDetail/b09328e0813ab8d91g019676",
     "checkedAt": "2026-10-30",
     "note": "人工核验：《生活的哲学》/ [美]李小龙，书名与作者精确匹配；排除同名近似哲学作品及套装"
+  },
+  "sheng-huo-zhong-de-yi-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f30323c0811e7eeffg013812",
+    "checkedAt": "2026-12-14",
+    "note": "生活中的意义 / 苏珊·沃尔夫"
   },
   "sheng-li-xue": {
     "status": "found",
@@ -2483,11 +3369,23 @@
     "checkedAt": "2026-07-03",
     "note": "生死课（译文纪实） / 袁凌 / score 130"
   },
+  "sheng-wu-gong-sheng-de-xing-xing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/dbe32220811e21f55g018c5e",
+    "checkedAt": "2026-12-14",
+    "note": "生物共生的行星 / 林恩·马古利斯"
+  },
   "shi-chuan-de-qing-ting-yi-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/9fb325b0811e8257bg016cd1",
     "checkedAt": "2026-10-16",
     "note": "人工核验：《失传的倾听艺术》/ [美]迈克尔·P.尼科尔斯、玛莎·B.斯特劳斯，书名与主要作者精确匹配；微信读书版本列出后续版本的共同作者"
+  },
+  "shi-de-ba-tang-ke": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/06e32120717c083c06e2975",
+    "checkedAt": "2026-12-14",
+    "note": "诗的八堂课 / 江弱水"
   },
   "shi-ji": {
     "status": "found",
@@ -2542,6 +3440,12 @@
     "checkedAt": "2026-07-03",
     "note": "事实（比尔·盖茨推荐） / 汉斯·罗斯林 欧拉·罗斯林 安娜·罗斯林·罗朗德 / score 130"
   },
+  "shi-ting": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/0ed32080811e51142g011738",
+    "checkedAt": "2026-12-14",
+    "note": "电影学院060·视听：幻觉的构建（第3版） / [法]米歇尔·希翁"
+  },
   "shi-wa-xin-ge-jian-shen-quan-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/7253294071cc8a5a72594ff",
@@ -2559,6 +3463,18 @@
     "checkedAt": "2026-08-28",
     "note": "始于极限：女性主义往复书简 / [日]上野千鹤子 [日]铃木凉美；书名主体和两位作者均匹配"
   },
+  "shi-zheng-ji-shu-fen-xi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9fc32110811e1dc40g018f22",
+    "checkedAt": "2026-12-14",
+    "note": "实证技术分析 / [美]戴维.阿伦森"
+  },
+  "shi-zhi-yu-chi-dai-lao-ren-jia-ting-zhao-hu-shou-ce": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e9432bb0813ab82feg018773",
+    "checkedAt": "2026-12-14",
+    "note": "失智与痴呆老人家庭照护手册 / 南希·梅丝\n彼得·拉宾斯"
+  },
   "shi-zi-de-yong-tu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/d3c32be071ec9881d3cedab",
@@ -2570,6 +3486,12 @@
     "url": "https://weread.qq.com/web/bookDetail/79c32b30811e3848eg014b87",
     "checkedAt": "2026-10-17",
     "note": "人工核验：《树的秘密生命》/ [德]彼得·渥雷本，中文书名与 Peter Wohlleben 作者译名均精确匹配"
+  },
+  "shu-ju-mi-ji-xing-ying-yong-xi-tong-she-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/28732510811e317fbg011dfc",
+    "checkedAt": "2026-12-14",
+    "note": "数据密集型应用系统设计 / [美]Martin Kleppmann"
   },
   "shu-lan-shi-jie-neng-bu-shi-lan": {
     "status": "found",
@@ -2589,6 +3511,12 @@
     "checkedAt": "2026-11-01",
     "note": "人工核验：《鼠疫》/ [法]阿尔贝·加缪，书名与 Albert Camus 中文译名精确匹配；选择单本无副标题版本，排除法文版、英文版、合集及带导读营销副标题的版本"
   },
+  "shu-yu-ci": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/653326607188d7be6538ce6",
+    "checkedAt": "2026-12-14",
+    "note": "漱玉词 / [宋]李清照"
+  },
   "shu-zen-me-du-dou-you-qu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/c96321f0811e81f97g0175b4",
@@ -2601,6 +3529,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《双螺旋：发现DNA结构的故事（睿文馆）》／詹姆斯·沃森，与站内《双螺旋》对应同一作品"
   },
+  "shui-chu-hao-qing-xu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f5d32700811e30fceg01228d",
+    "checkedAt": "2026-12-14",
+    "note": "睡出好情绪：给焦虑、抑郁、惊恐、高压等人群的高效睡眠书 / [加]科琳·卡尼 雷切尔·曼博"
+  },
   "shui-ren": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/16432d20811e1c0b7g016ba7",
@@ -2612,6 +3546,12 @@
     "url": "https://weread.qq.com/web/bookDetail/78a32b90716aecd178a08c6",
     "checkedAt": "2026-07-03",
     "note": "说服 / [美]诺瓦·戈尔茨坦 [美]史蒂夫·马丁 [美]罗伯特·西奥迪尼 / score 130"
+  },
+  "shuo-lai-ting-ting": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f4b32d80811e1aacbg013132",
+    "checkedAt": "2026-12-12",
+    "note": "说来听听 / 艾登·钱伯斯"
   },
   "shuo-san-fen": {
     "status": "found",
@@ -2637,6 +3577,12 @@
     "checkedAt": "2026-07-03",
     "note": "思考，快与慢（第二版） / [美]丹尼尔·卡尼曼 / score 130"
   },
+  "si-qian-zhou": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a7f32470811e7ddceg019e26",
+    "checkedAt": "2026-12-14",
+    "note": "四千周 / [英]奥利弗·伯克曼"
+  },
   "si-wang-zhi-shou": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/c7832500811e336e3g019279",
@@ -2649,16 +3595,38 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: verified from WeRead search result title and author variant"
   },
+  "sleeping-with-your-smartphone": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "spike": {
     "status": "not_found",
     "checkedAt": "2026-09-13",
     "note": "人工核验：按 Spike / Jeremy Farrar / Anjana Ahuja 搜索，未发现书名与作者可靠匹配的微信读书版本；排除乐高 SPIKE 教程、作者字段误含 Spike 的三国史及其他无关结果"
+  },
+  "studies-of-independence-and-conformity": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "su-fei-de-shi-jie": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/9ef32b805abab59ef601a6c",
     "checkedAt": "2026-07-03",
     "note": "苏菲的世界 / 乔斯坦·贾德 / score 130"
+  },
+  "su-shi-zhe": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2ff32410726da6902ff40f0",
+    "checkedAt": "2026-12-14",
+    "note": "素食者【2024诺贝尔文学奖得主】 / [韩]韩江"
+  },
+  "su-zhou-gu-dian-yuan-lin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f5932770813abc2cdg010a6e",
+    "checkedAt": "2026-12-14",
+    "note": "苏州古典园林 / 刘敦桢"
   },
   "suan-fa-ba-quan": {
     "status": "found",
@@ -2678,10 +3646,22 @@
     "checkedAt": "2026-07-03",
     "note": "随机漫步的傻瓜 / 纳西姆·尼古拉斯·塔勒布 / score 130"
   },
+  "suo-la-li-si-xing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b8232b307266288cb82c4fa",
+    "checkedAt": "2026-12-14",
+    "note": "索拉里斯星（译林幻系列） / [波兰]斯坦尼斯瓦夫·莱姆"
+  },
   "ta-de-ming-zi-shi-qiao-zhi-fu-luo-yi-de": {
     "status": "not_found",
     "note": "复核：搜索「他的名字是乔治·弗洛伊德」、「His Name Is George Floyd」、「罗伯特·塞缪尔斯,托鲁泽·奥洛伦尼帕」，未找到可靠的同书条目",
     "checkedAt": "2026-11-21"
+  },
+  "ta-wei-shen-me-da-wo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/abf32c80728dd5e0abf076b",
+    "checkedAt": "2026-12-12",
+    "note": "他为什么打我：家庭暴力的识别与自救 / 伦迪·班克罗夫特"
   },
   "tai-kong-xian-feng": {
     "status": "found",
@@ -2713,15 +3693,41 @@
     "checkedAt": "2026-11-27",
     "note": "人工核验：《汤姆斯河：一个美国“癌症村”的故事》 / 丹·费金（译林出版社，ISBN 9787532769117），替代原英文条目链接"
   },
+  "tang-shi-san-bai-shou": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/6b5322b0726877d46b5f7da",
+    "checkedAt": "2026-12-12",
+    "note": "唐诗三百首 / [清]蘅塘退士编选 人民文学出版社编辑部注释"
+  },
   "the-age-of-alchemy": {
     "status": "not_found",
     "checkedAt": "2026-09-03",
     "note": "人工核验：按英文书名、Kit Chapman 与炼金术关键词搜索，未找到可靠微信读书版本"
   },
+  "the-burnout-challenge": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "the-business-of-being-a-writer": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "the-craft-of-scientific-presentations": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "the-double-x-economy": {
     "status": "not_found",
     "checkedAt": "2026-08-28",
     "note": "人工核验：英文书名无候选；继续搜索“双X经济”“双重X经济”和 Linda Scott，均无书名与作者可靠匹配"
+  },
+  "the-hidden-cost-of-being-african-american": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "the-last-of-its-kind": {
     "status": "not_found",
@@ -2733,6 +3739,11 @@
     "checkedAt": "2026-10-31",
     "note": "人工核验：按 The Menopause Manifesto、Jen Gunter、珍·冈特/珍妮弗·冈特与‘更年期宣言’扩展搜索，未找到可靠对应版本；《更年期，不是忍忍就好》作者为珍西·唐恩，属于另一部书，《身体的谎言》对应 The Vagina Bible，均已排除"
   },
+  "the-stories-we-live-by": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "tian-long-ba-bu": {
     "status": "not_found",
     "note": "实际搜索书名及书名加金庸，未找到金庸原著；排除同名作者、护法神图书、笔记本、研究与同人。原始结果保存于weread-search。",
@@ -2743,6 +3754,12 @@
     "url": "https://weread.qq.com/web/bookDetail/05d32760813ab81a7g01951b",
     "checkedAt": "2026-10-26",
     "note": "人工核验：《天气的秘密（天际线丛书）》/ 特里斯坦·古利，书名主体精确匹配，作者为 Tristan Gooley 的通行中文译名；排除气象科普同名近似书"
+  },
+  "tian-yu-quan-li": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/49732540813ab83e4g0172a7",
+    "checkedAt": "2026-12-14",
+    "note": "甜与权力——糖在近代历史上的地位 / 西敏司"
   },
   "tian-zhi-zi-li-shi-min": {
     "status": "found",
@@ -2773,6 +3790,12 @@
     "url": "https://weread.qq.com/web/bookDetail/63332500724cc5686333355",
     "checkedAt": "2026-09-02",
     "note": "桶川跟踪狂杀人事件 / 清水洁 / score 130"
+  },
+  "tong-ji-de-yi-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/757321b0811ea80aag01451c",
+    "checkedAt": "2026-12-14",
+    "note": "统计的艺术 / [英]戴维·施皮格尔霍尔特"
   },
   "tong-nian-de-mi-mi": {
     "status": "found",
@@ -2816,11 +3839,29 @@
     "checkedAt": "2026-07-03",
     "note": "投资最重要的事 / 霍华德·马克斯 / score 130"
   },
+  "tu-po-tian-xing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5393282071697feb5396bfb",
+    "checkedAt": "2026-12-12",
+    "note": "突破天性 / 布赖恩·利特尔"
+  },
+  "tu-xiang-zhong-guo-jian-zhu-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/02732fa0811e819bcg0136c1",
+    "checkedAt": "2026-12-14",
+    "note": "图像中国建筑史 / 梁思成英文原著 [美]费慰梅编 孙增蕃校"
+  },
   "tuan-dui-xie-zuo-de-wu-da-zhang-ai": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/a293219072a43533a294f7a",
     "checkedAt": "2026-07-03",
     "note": "团队协作的五大障碍（20周年纪念版） / 帕特里克·兰西奥尼 / score 130"
+  },
+  "tui-chu-hu-yu-yu-zhong-cheng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9e4322c0811e80d79g0171d0",
+    "checkedAt": "2026-12-14",
+    "note": "退出、呼吁与忠诚 / [美]阿尔伯特·O.赫希曼 阿尔伯特·赫希曼"
   },
   "tuo-yan-xin-li-xue": {
     "status": "found",
@@ -2838,6 +3879,18 @@
     "url": "https://weread.qq.com/web/bookDetail/11832730813aba87eg0185a0",
     "checkedAt": "2026-11-21",
     "note": "复核：《瓦尔登湖（英文原版）》／Henry David Thoreau，与站内《瓦尔登湖》对应同一作品"
+  },
+  "wa-jie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/cef32710811e1a59eg01385e",
+    "checkedAt": "2026-12-14",
+    "note": "瓦解 / 钦努阿·阿契贝/Chinua Achebe"
+  },
+  "wan-gu-jiang-he": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/bad3259071918743bad1ec8",
+    "checkedAt": "2026-12-12",
+    "note": "万古江河：中国历史文化的转折与开展 / 许倬云"
   },
   "wan-li-shi-wu-nian": {
     "status": "found",
@@ -2868,6 +3921,17 @@
     "checkedAt": "2026-07-03",
     "note": "完整的成长：儿童生命的自我创造（十周年全新修订版）（独家首发） / 孙瑞雪 / score 110"
   },
+  "wang-luo-shi-zen-yang-lian-jie-de": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/6f932ec05dd9eb6f96f14b9",
+    "checkedAt": "2026-12-12",
+    "note": "网络是怎样连接的 / 户根勤"
+  },
+  "wanghong-as-social-media-entertainment-in-china": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "wei-cheng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/54c32520715e229954c8b8a",
@@ -2884,6 +3948,12 @@
     "status": "not_found",
     "note": "复核：搜索「威尔明顿的谎言」、「Wilmington's Lie」、「David Zucchino」，未找到可靠的同书条目",
     "checkedAt": "2026-11-21"
+  },
+  "wei-guan-dong-ji-yu-hong-guan-xing-wei": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e3f32610813ab6efag011851",
+    "checkedAt": "2026-12-14",
+    "note": "微观动机与宏观行为（大师细说博弈论） / 托马斯·谢林"
   },
   "wei-he-long-xia-bu-hui-bian-lao-shui-mu-hui-ni-ling-ren-lei-que-wu-fa": {
     "status": "not_found",
@@ -2908,11 +3978,34 @@
     "checkedAt": "2026-07-03",
     "note": "未来简史：从智人到智神 / 尤瓦尔·赫拉利 / score 110"
   },
+  "wei-mi-er-de-mao-zi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/bb232b9071bfd356bb2b156",
+    "checkedAt": "2026-12-14",
+    "note": "维米尔的帽子：17世纪和全球化世界的黎明 / [加]卜正民"
+  },
   "wei-shen-me": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/953321507188dd799532a3b",
     "checkedAt": "2026-07-03",
     "note": "为什么：关于因果关系的新科学 / [美]朱迪亚·珀尔 [美]达纳·麦肯齐 / score 110"
+  },
+  "wei-shen-me-mei-ren-gao-su-wo-zhe-yang-chi-bu-sheng-bing": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "wei-shen-me-xiang-xin-da-er-wen": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/da4320007256888cda47664",
+    "checkedAt": "2026-12-14",
+    "note": "为什么相信达尔文（译文经典） / 杰里·A.科因"
+  },
+  "wei-shen-me-xue-sheng-bu-xi-huan-shang-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/80232970813ab7b89g0141bc",
+    "checkedAt": "2026-12-14",
+    "note": "为什么学生不喜欢上学？：认知心理学家解开大脑学习的运作结构，如何更有效地学习与思考 / 丹尼尔·T.威林厄姆"
   },
   "wei-xi-guan": {
     "status": "found",
@@ -2925,6 +4018,18 @@
     "url": "https://weread.qq.com/web/bookDetail/3f632cd071f5cf0c3f6df73",
     "checkedAt": "2026-07-03",
     "note": "微习惯·瘦身篇 / 斯蒂芬·盖斯 / score 130"
+  },
+  "wen-ding-bu-wen-ding-de-jing-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c3e32090811e1a8dag018d0c",
+    "checkedAt": "2026-12-14",
+    "note": "稳定不稳定的经济——一种金融不稳定视角 / 海曼·P·明斯基"
+  },
+  "wen-hua-de-jie-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9f4321b05e48189f4b3d9a6",
+    "checkedAt": "2026-12-14",
+    "note": "文化的解释（人文与社会译丛） / 克利福德·格尔茨"
   },
   "wen-ming-de-chong-tu": {
     "status": "found",
@@ -2955,6 +4060,16 @@
     "checkedAt": "2026-07-03",
     "note": "文学理论入门 / 乔纳森·卡勒 / score 130"
   },
+  "what-can-a-body-do": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "whose-ideas-matter": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "wo-bao-luo-wan-xiang": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/86832d60719875af8681cf7",
@@ -2978,11 +4093,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《我从达尔文那里学到的投资知识》／[印]普拉克·普拉萨德，与站内《我从达尔文那里学到的投资知识》对应同一作品"
   },
+  "wo-de-gu-tou-zhi-xiao-yi-qie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/70232c00813ab944dg010f7a",
+    "checkedAt": "2026-12-14",
+    "note": "我的骨头没有忘记 / [美]斯蒂芬妮·胡"
+  },
   "wo-de-zao-nian-sheng-huo": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/8ed32690811e80ba4g018fb5",
     "checkedAt": "2026-11-21",
     "note": "复核：《我的早年生活》／[英]W.L.丘吉尔，与站内《我的早年生活》对应同一作品"
+  },
+  "wo-di-jing-ji-xue-4": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/e9332a205dd94ae939f4066",
+    "checkedAt": "2026-12-14",
+    "note": "卧底经济学4：世界经济运行的真相 / 蒂姆·哈福德"
   },
   "wo-fu-qin-de-meng-xiang": {
     "status": "found",
@@ -3025,6 +4152,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《第一推动丛书·生命系列：我们为什么会生病（新版）》／伦道夫·M.尼斯 乔治·C.威廉斯，与站内《我们为什么会生病》对应同一作品"
   },
+  "wo-men-wei-shen-me-shang-yin": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/97f32500726d975297f8e2b",
+    "checkedAt": "2026-12-12",
+    "note": "我们为什么上瘾 / 迈雅·萨拉维茨"
+  },
   "wo-men-wei-shen-me-yao-shui-jiao": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/121323f0729ac578121ce6f",
@@ -3047,6 +4180,11 @@
     "checkedAt": "2026-10-29",
     "note": "人工核验：《我与地坛》/ 史铁生，书名与作者精确匹配；排除解读书、套装及《想念地坛》，未将链接标作特定印次"
   },
+  "women-of-value-men-of-renown": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "wu-fa-zhi-mian-de-ren-sheng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/bd932b707273eabebd9ca90",
@@ -3064,6 +4202,12 @@
     "url": "https://weread.qq.com/web/bookDetail/d1732010813ab983cg012120",
     "checkedAt": "2026-07-03",
     "note": "乌合之众 / [法]古斯塔夫·勒庞 / score 130"
+  },
+  "wu-li-ding-l-de-ben-xing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8bb32a10719fe4ea8bb299b",
+    "checkedAt": "2026-12-12",
+    "note": "物理定律的本性 / 理查德·费曼"
   },
   "wu-qi-xie-jian-shen": {
     "status": "found",
@@ -3083,6 +4227,12 @@
     "checkedAt": "2026-10-28",
     "note": "人工核验：《无人生还（同名英剧原著）》/ 阿加莎·克里斯蒂，新星出版社2013年版，目录含尾声与拖网渔船船主寄给苏格兰场的手稿；匹配小说原著，排除其他作者的同名网文及影视解说。"
   },
+  "wu-sheng-de-ge-ming": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/13032620811e1ae35g015257",
+    "checkedAt": "2026-12-14",
+    "note": "无声的革命:北京大学、苏州大学学生社会来源研究(1949-2002) / 梁晨   张浩   李兰   阮丹青   等"
+  },
   "wu-sui-mi-la-de-de-mo-ban-che": {
     "status": "not_found",
     "checkedAt": "2026-11-21",
@@ -3093,6 +4243,12 @@
     "url": "https://weread.qq.com/web/bookDetail/28f32c10811e6c453g018882",
     "checkedAt": "2026-07-03",
     "note": "无畏的组织:构建心理安全空间以激发团队的创新、学习和成长 / 艾米·埃德蒙森 / score 110"
+  },
+  "wu-zheng-fu-guo-jia-he-wu-tuo-bang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5a9326305e4a915a9e98dda",
+    "checkedAt": "2026-12-14",
+    "note": "无政府、国家和乌托邦 / 罗伯特·诺奇克"
   },
   "wu-zhong-qi-yuan": {
     "status": "found",
@@ -3124,6 +4280,12 @@
     "checkedAt": "2026-07-03",
     "note": "习惯的力量（新版） / 查尔斯·都希格 / score 130"
   },
+  "xi-guan-xin-li-xue": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/38a325907260a55b38af839",
+    "checkedAt": "2026-12-14",
+    "note": "习惯心理学：如何实现持久的积极改变 / 温迪·伍德"
+  },
   "xi-que": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/36b321405d05b236bb0ce7d",
@@ -3136,17 +4298,41 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《昔日的世界》／约翰·麦克菲"
   },
+  "xi-shan-qin-kuang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d3c328305c23b3d3cb7562c",
+    "checkedAt": "2026-12-14",
+    "note": "溪山琴况 / [明]徐上瀛"
+  },
+  "xi-tai-ping-yang-shang-de-hang-hai-zhe": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/77a32220811e3b15dg012633",
+    "checkedAt": "2026-12-14",
+    "note": "西太平洋上的航海者（英汉对照）（套装共4册） / [英]马林诺夫斯基"
+  },
   "xi-te-le-de-mo-ri": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/39332770811e7c9c2g0194b5",
     "checkedAt": "2026-11-26",
     "note": "人工核验：《希特勒的末日》／H.R.特雷弗-罗珀，同一作品的中文译本"
   },
+  "xi-tong-hua-jiao-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/55532f40813abb30cg019485",
+    "checkedAt": "2026-12-14",
+    "note": "系统化交易 / [英]罗伯特·卡佛"
+  },
   "xi-tong-zhi-mei": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/55b32da0813ab864cg017b6c",
     "checkedAt": "2026-07-03",
     "note": "系统之美（全新升级版） / 德内拉·梅多斯 / score 130"
+  },
+  "xi-xi-fu-shen-hua": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c51324f0722dd399c51f4c8",
+    "checkedAt": "2026-12-14",
+    "note": "西西弗神话 / [法]阿尔贝·加缪"
   },
   "xi-xian-wu-zhan-shi": {
     "status": "found",
@@ -3165,11 +4351,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「夏娃：女性身体如何推动两亿年的人类演化」、「夏娃」、「薄翰侬」，未找到可靠的同书条目"
   },
+  "xia-yi-yu-guang-yi-xiang-dui-lun-qian-shuo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/95832a7071fabd89958a58a",
+    "checkedAt": "2026-12-14",
+    "note": "狭义与广义相对论浅说（汉译世界学术名著丛书） / 阿尔伯特·爱因斯坦"
+  },
   "xian-gei-a-er-ji-nong-de-hua-shu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/03b326005d170703ba15f85",
     "checkedAt": "2026-11-21",
     "note": "复核：《献给阿尔吉侬的花束》／丹尼尔·凯斯"
+  },
+  "xian-yi-ren-x-de-xian-shen": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/55a32390813ab6e85g011abb",
+    "checkedAt": "2026-12-14",
+    "note": "嫌疑人X的献身 / 东野圭吾"
   },
   "xiang-jing-ji-xue-jia-yi-yang-si-kao": {
     "status": "found",
@@ -3289,16 +4487,33 @@
     "checkedAt": "2026-07-03",
     "note": "写给大家看的设计书（第4版 精装版）(图灵出品) / [美]威廉姆斯 / score 130"
   },
+  "xie-xie-ni-de-zhi-jiao": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "xie-zuo-de-zhan-zheng": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
+  },
+  "xie-zuo-fa-bao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d2932930813ab7818g011118",
+    "checkedAt": "2026-12-14",
+    "note": "写作法宝：非虚构写作指南（创意写作书系） / 威廉·津瑟"
   },
   "xie-zuo-zhe-hui-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/a8232570813ab67b5g01534b",
     "checkedAt": "2026-07-03",
     "note": "写作这回事：创作生涯回忆录（经典写作课） / [美]斯蒂芬·金 / score 110"
+  },
+  "xie-zuo-zhe-men-shou-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/91b3232071bd71ed91b9669",
+    "checkedAt": "2026-12-14",
+    "note": "写作这门手艺 / 约翰·麦克菲"
   },
   "xin-ji-qi-de-ling-hun": {
     "status": "found",
@@ -3312,6 +4527,18 @@
     "checkedAt": "2026-07-03",
     "note": "新金融怪杰：华尔街精英访谈录（舵手经典译丛） / 杰克·施瓦格 / score 110"
   },
+  "xin-li-xue-jia-de-mian-xiang-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9e532930811e32dfdg01876c",
+    "checkedAt": "2026-12-14",
+    "note": "心理学家的面相术：解读情绪的密码 / [美]保罗·艾克曼著胡兰"
+  },
+  "xin-li-zhi-liao-da-bian-lun": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/42132a60811e341b8g019bf5",
+    "checkedAt": "2026-12-14",
+    "note": "心理治疗大辩论：心理治疗有效因素的实证研究（第2版） / [美]布鲁斯·E.瓦姆波尔德 [美]扎克·E"
+  },
   "xin-liu": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/65e328b05e10e265eb76e03",
@@ -3323,6 +4550,12 @@
     "url": "https://weread.qq.com/web/bookDetail/f7632fa0813ab9ff0g0117dd",
     "checkedAt": "2026-08-29",
     "note": "人工核验：《辛弃疾传》 / 殷茹，书名与作者均精确匹配"
+  },
+  "xin-xi-gui-ze": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2d5325c0811e1a9fag0104c1",
+    "checkedAt": "2026-12-14",
+    "note": "信息规则 / [美] 卡尔夏皮罗/[美] 哈尔瓦里安"
   },
   "xin-zhi-tan-qi": {
     "status": "found",
@@ -3408,6 +4641,17 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《寻路中国》／何伟"
   },
+  "xun-zi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b6b323305b0104b6b7a04c8",
+    "checkedAt": "2026-12-14",
+    "note": "荀子 / [战国]荀况"
+  },
+  "ya-li-zhi-xia-ze-yao-shi-wei-zhi": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "ya-lie-de-di-ceng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/79032810813ab6ff2g013018",
@@ -3419,6 +4663,12 @@
     "url": "https://weread.qq.com/web/bookDetail/1b5329305cc7881b5f2da82",
     "checkedAt": "2026-07-03",
     "note": "演讲的力量（TED 思想的力量系列） / 克里斯·安德森 / score 130"
+  },
+  "yan-jiu-shi-yi-men-yi-shu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/db432e10813ab6c3fg015221",
+    "checkedAt": "2026-12-14",
+    "note": "研究是一门艺术 / 韦恩·布斯 格雷戈里·卡洛姆 约瑟夫·威廉姆斯"
   },
   "yan-nv": {
     "status": "found",
@@ -3461,6 +4711,12 @@
     "url": "https://weread.qq.com/web/bookDetail/a0f32020811e1ad93g017ab9",
     "checkedAt": "2026-11-21",
     "note": "复核：《伊甸园的飞龙》／卡尔·萨根"
+  },
+  "yi-fan-jie-ni-suo-wei-qi-de-yi-tian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/6a532570811e363ecg0180e5",
+    "checkedAt": "2026-12-14",
+    "note": "伊凡·杰尼索维奇的一天（朝内166人文文库） / [俄]索尔仁尼琴"
   },
   "yi-jian-zi-ji-de-fang-jian": {
     "status": "found",
@@ -3540,6 +4796,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《因果推断与机器学习》／郭若城  等，与站内《因果推断与机器学习》对应同一作品"
   },
+  "yin-hang-de-mi-mi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/3a7321c0811e53f74g011c68",
+    "checkedAt": "2026-12-14",
+    "note": "银行的秘密：现代金融生存启示录 / [美]加里·戈顿"
+  },
   "yin-huo-xian": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/a4f32850811e64482g0122cc",
@@ -3563,11 +4825,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：搜索「音乐治疗大脑」、「丹尼尔·列维廷」，未找到可靠的同书条目"
   },
+  "yin-zi-tou-zi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/a0532d80720439a9a055795",
+    "checkedAt": "2026-12-14",
+    "note": "因子投资：方法与实践 / 石川等"
+  },
   "ying-guo-gong-ren-jie-ji-de-xing-cheng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/cd232500811e1a936g012029",
     "checkedAt": "2026-11-21",
     "note": "复核：《英国工人阶级的形成（上下）》／[英] E.P. 汤普森，与站内《英国工人阶级的形成》对应同一作品"
+  },
+  "ying-guo-gong-ren-jie-ji-zhuang-kuang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b3932f80813aba83bg0139f2",
+    "checkedAt": "2026-12-14",
+    "note": "英国工人阶级状况 / [德]恩格斯"
   },
   "ying-wei-da-zhi-dao": {
     "status": "found",
@@ -3611,11 +4885,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《用户体验要素：以用户为中心的产品设计（原书第2版）》／[美]杰西·詹姆斯·加勒特，与站内《用户体验要素》对应同一作品"
   },
+  "yong-shu-ju-jiang-gu-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/6b6326f0811e1b141g0154a2",
+    "checkedAt": "2026-12-14",
+    "note": "Storytelling With Data: A Data Visualization Guide For Business Professionals / Cole Nussbaumer Knaflic"
+  },
   "you-ling-zhan-zheng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/040327a0811e244a0g0118d4",
     "note": "复核：《Ghost Wars》／Steve Coll，与站内《幽灵战争》为同一作品",
     "checkedAt": "2026-11-21"
+  },
+  "you-nei-er-wai-de-jiao-yang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/86f32ff0813ab8634g010970",
+    "checkedAt": "2026-12-14",
+    "note": "由内而外的教养（2023版） / 丹尼尔·西格尔 \n玛丽·哈策"
   },
   "you-xi-li": {
     "status": "found",
@@ -3635,6 +4921,18 @@
     "checkedAt": "2026-07-03",
     "note": "优秀到不能被忽视 / 卡尔·纽波特 / score 130"
   },
+  "you-xu-fu-lun": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8b8328b0811e1adc0g01844e",
+    "checkedAt": "2026-12-14",
+    "note": "游叙弗伦 / [古希腊]柏拉图"
+  },
+  "you-yi-shi-de-xin-ling": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/f7232640811e1c102g017f8c",
+    "checkedAt": "2026-12-14",
+    "note": "有意识的心灵 / 大卫·J·查默斯"
+  },
   "yu-ba-bu-neng": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/121329505e2f9f121e243ec",
@@ -3652,6 +4950,12 @@
     "url": "https://weread.qq.com/web/bookDetail/aef326f05d0f19aef085d2b",
     "checkedAt": "2026-07-03",
     "note": "娱乐至死 / 尼尔·波兹曼 / score 130"
+  },
+  "yu-qi-shou-yi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9d932130813ab89a7g012a3e",
+    "checkedAt": "2026-12-14",
+    "note": "预期收益：在不确定市场创造非凡回报 / 安蒂·伊尔曼恩"
   },
   "yu-qi-tou-zi": {
     "status": "found",
@@ -3736,6 +5040,12 @@
     "checkedAt": "2026-07-03",
     "note": "manual-audit: no reliable WeRead match after title and author searches"
   },
+  "zen-yang-jie-ti": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/9f332ac0811e39e4eg015613",
+    "checkedAt": "2026-12-12",
+    "note": "怎样解题：数学思维的新方法 / [美]G·波利亚"
+  },
   "zen-yang-jue-ding-da-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/a5332380813ab9fd0g01793a",
@@ -3784,6 +5094,11 @@
     "checkedAt": "2026-07-03",
     "note": "战胜华尔街（典藏版） / 彼得·林奇 约翰·罗瑟查尔德 / score 130"
   },
+  "zhang-da-hou-jiao-peng-you-zen-me-na-me-nan": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "zhang-kong-xi-guan": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/bcb32150719afe3bbcbad52",
@@ -3796,17 +5111,52 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《章鱼的心灵》／[澳]彼得·戈弗雷-史密斯，与站内《章鱼的心灵》对应同一作品"
   },
+  "zhao-gong-zuo": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/49932060811e35931g017164",
+    "checkedAt": "2026-12-14",
+    "note": "找工作：关系人与职业生涯的研究（薄荷实验） / [美]马克·格兰诺维特"
+  },
+  "zhao-hu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/68432080721a4efd6847e79",
+    "checkedAt": "2026-12-14",
+    "note": "照护：哈佛医师和阿尔茨海默病妻子的十年 / 凯博文"
+  },
   "zhe-cai-shi-xin-li-xue": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/be232300813ab6c03g015645",
     "checkedAt": "2026-07-03",
     "note": "这才是心理学（第11版，中文版） / 基思·斯坦诺维奇 著 / score 130"
   },
+  "zhe-ci-bu-yi-yang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/c4032490813ab9065g0142b4",
+    "checkedAt": "2026-12-14",
+    "note": "这次不一样：八百年金融危机史（典藏版） / [美]卡门·M.莱因哈特  [美]肯尼斯·S.罗格夫"
+  },
+  "zhe-ge-shi-jie-yun-zuo-de-zhen-xiang": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
+  "zhe-shi-bu-shi-ge-ren": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/76332e70813ab792ag019f6e",
+    "checkedAt": "2026-12-12",
+    "note": "这是不是个人 / [意]普里莫·莱维"
+  },
   "zhe-xie-ren-na-xie-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/663329e05d0fd9663d681b8",
     "checkedAt": "2026-10-30",
     "note": "人工核验：《这些人，那些事》/ 吴念真，书名及作者均精确匹配；排除近似题名异书"
+  },
+  "zhe-xue-de-wei-jie": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/58f32e20813ab6ddcg012cda",
+    "checkedAt": "2026-12-14",
+    "note": "哲学的慰藉 / [古罗马]波爱修斯"
   },
   "zhe-xue-de-zhi-yin": {
     "status": "found",
@@ -3819,6 +5169,12 @@
     "url": "https://weread.qq.com/web/bookDetail/98232d60811e81f80g010c3c",
     "checkedAt": "2026-08-18",
     "note": "manual-audit: exact title and author match（哲学家的最后一课 / 朱锐）"
+  },
+  "zhen-gao-guan": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/5e332750813ab8b4cg01139a",
+    "checkedAt": "2026-12-12",
+    "note": "真高管 / [美]理查德·哈克曼"
   },
   "zhen-han-shi-jie-de-shi-tian": {
     "status": "found",
@@ -3837,6 +5193,11 @@
     "url": "https://weread.qq.com/web/bookDetail/b3d32a40813ab6c6bg018076",
     "checkedAt": "2026-11-21",
     "note": "复核：《真相：裕仁天皇与现代日本的形成》／赫伯特•比克斯，与站内《真相：裕仁天皇与现代日本的形成》对应同一作品"
+  },
+  "zhen-xiang-yu-xiu-fu": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "zhen-xu-qiu": {
     "status": "found",
@@ -3867,6 +5228,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《正午之魔：抑郁是你我共有的秘密》／安德鲁·所罗门，与站内《正午之魔》对应同一作品"
   },
+  "zheng-yi-de-li-nian": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8e9329b0811e58da3g0181cd",
+    "checkedAt": "2026-12-14",
+    "note": "诺贝尔经济学奖获得者丛书：正义的理念 / [印]阿马蒂亚·森"
+  },
   "zheng-yi-lun": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/f9332960726c890bf936104",
@@ -3885,11 +5252,34 @@
     "checkedAt": "2026-07-03",
     "note": "政治经济学及赋税原理 / 大卫·李嘉图 / score 130"
   },
+  "zheng-zhi-zhi-xu-yu-zheng-zhi-shuai-bai": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b84325805cee7eb84479450",
+    "checkedAt": "2026-12-12",
+    "note": "政治秩序与政治衰败：从工业革命到民主全球化 / 弗朗西斯·福山"
+  },
+  "zhi-chang-ma-ma-bu-xia-ban": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/582322e0811e7610eg011f6a",
+    "checkedAt": "2026-12-14",
+    "note": "三联书店 职场妈妈不下班 第二轮班与未完成的家庭革命 / [美]阿莉·拉塞尔·霍克希尔德"
+  },
   "zhi-gao-wu-shang": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/b8232980813aba436g011f16",
     "checkedAt": "2026-11-21",
     "note": "复核：《至高无上：一场颠覆世界的人工智能竞赛》／[美]帕米·奥尔森，与站内《至高无上》对应同一作品"
+  },
+  "zhi-liao-de-zhen-xiang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/fe032210811e1a4dfg010cd6",
+    "checkedAt": "2026-12-14",
+    "note": "治疗的真相 / Iain Chalmers"
+  },
+  "zhi-mei-nuo-yi-ke-si-shu": {
+    "status": "not_found",
+    "checkedAt": "2026-12-14",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
   },
   "zhi-neng-jian-shi": {
     "status": "found",
@@ -3932,6 +5322,12 @@
     "checkedAt": "2026-10-26",
     "note": "人工核验：《制作：人类学、考古学、艺术学和建筑学》/ [英]蒂姆·英戈尔德，书名、完整副题与 Tim Ingold 作者均匹配；排除游戏、服装及视频制作类同名书"
   },
+  "zhong-guo-guo-jia-zhi-li-de-zhi-du-luo-ji": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ba032170811e1ad42g011885",
+    "checkedAt": "2026-12-14",
+    "note": "三联哈佛燕京学术丛书 中国国家治理的制度逻辑：一个组织学研究 / 周雪光"
+  },
   "zhong-guo-hui-hua": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/556324e0813ab6de1g018a8d",
@@ -3944,17 +5340,34 @@
     "checkedAt": "2026-07-03",
     "note": "中国近代史:1600-2000中国的奋斗 / [美]徐中约 计秋枫 朱庆葆 / score 110"
   },
+  "zhong-guo-ju-min-shan-shi-zhi-nan": {
+    "status": "not_found",
+    "checkedAt": "2026-12-12",
+    "note": "按作品及原名查询，未定位可核对的原作条目"
+  },
   "zhong-guo-li-dai-zheng-zhi-de-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/ffa323707166ef00ffa7080",
     "checkedAt": "2026-07-03",
     "note": "中国历代政治得失 / 钱穆 / score 130"
   },
+  "zhong-guo-n-gong": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/71032950811e27ab9g0122b8",
+    "checkedAt": "2026-12-12",
+    "note": "Made in China / PUN Ngai/潘毅"
+  },
   "zhong-guo-tong-shi": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/fc032fe071ef04ebfc0efd1",
     "checkedAt": "2026-07-03",
     "note": "中国通史（上下册） / 吕思勉 / score 130"
+  },
+  "zhong-guo-zhe-xue-jian-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b6532c50813ab8255g019719",
+    "checkedAt": "2026-12-14",
+    "note": "中国哲学简史 / 冯友兰"
   },
   "zhong-jie-kong-qi-wu-ran": {
     "status": "not_found",
@@ -3973,6 +5386,12 @@
     "checkedAt": "2026-07-03",
     "note": "终身成长（全新修订版） / 卡罗尔·德韦克 / score 130"
   },
+  "zhong-shen-li-cai-ji-hua": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/4ca32ee0811e53e6dg0100bd",
+    "checkedAt": "2026-12-12",
+    "note": "终身理财计划：教你不一样的财富生活 / [美]伊丽莎白·沃伦 阿米莉娅·沃伦·秦亚吉"
+  },
   "zhong-shen-you-er-yuan": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/34332e70715c05743436f38",
@@ -3990,6 +5409,12 @@
     "url": "https://weread.qq.com/web/bookDetail/0ea32a9071bf49470ea43a4",
     "checkedAt": "2026-07-03",
     "note": "注定一战：中美能避免修昔底德陷阱吗？ / 格雷厄姆·艾利森 / score 110"
+  },
+  "zhu-dong-tou-zi-zu-he-guan-li": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2f032c50813abb1d1g01330a",
+    "checkedAt": "2026-12-14",
+    "note": "主动投资组合管理：创造高收益并控制风险的量化投资方法（原书第2版）（典藏版） / [美]理查德·C. 格林诺德 [美]雷诺德·N. 卡恩"
   },
   "zhu-rong-ji-jiang-hua-shi-lu": {
     "status": "found",
@@ -4014,6 +5439,24 @@
     "url": "https://weread.qq.com/web/bookDetail/83e32d10813ab76f7g0171b6",
     "checkedAt": "2026-11-21",
     "note": "复核：《注意力危机：你为什么失去专注力？如何重回深度思考？》／约翰·海利，与站内《注意力危机》对应同一作品"
+  },
+  "zhuan-xing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/ef8320a0813ab6d83g01078a",
+    "checkedAt": "2026-12-12",
+    "note": "转行：发现一个未知的自己 / 埃米尼亚·伊瓦拉"
+  },
+  "zhuan-xing-zhong-de-di-fang-zheng-fu": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/4e732b3071cd7c794e71c25",
+    "checkedAt": "2026-12-14",
+    "note": "转型中的地方政府：官员激励与治理(第二版) / 周黎安"
+  },
+  "zhuang-zi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/2ee322b05c08592ee249f16",
+    "checkedAt": "2026-12-14",
+    "note": "庄子 / [战国]庄周"
   },
   "zhui-bu-zhu-rong-xing": {
     "status": "found",
@@ -4051,6 +5494,12 @@
     "checkedAt": "2026-07-03",
     "note": "自卑与超越 / [奥]阿尔弗雷德·阿德勒 / score 130"
   },
+  "zi-dong-bu-ping-deng": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/8eb32070811e759ccg019042",
+    "checkedAt": "2026-12-14",
+    "note": "自动不平等：高科技如何锁定、管制和惩罚穷人（法律与科技译丛） / [美]弗吉尼亚·尤班克斯"
+  },
   "zi-kong-li": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/d2f32b705cc7f2d2ff135f6",
@@ -4081,6 +5530,12 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《自私的基因（40周年增订版）》／理查德·道金斯，与站内《自私的基因》对应同一作品"
   },
+  "zi-wo-guan-huai-de-li-liang": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d6332fb05df4c1d6309204e",
+    "checkedAt": "2026-12-14",
+    "note": "自我关怀的力量 / 克里斯廷·内夫"
+  },
   "zi-you-yu-fan-rong-de-guo-du": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/ad632180813ab7414g0158c6",
@@ -4105,6 +5560,12 @@
     "checkedAt": "2026-08-30",
     "note": "人工核验：宗教经验之种种 / [美]威廉·詹姆斯，书名与作者均精确匹配"
   },
+  "zong-jiao-sheng-huo-de-ji-ben-xing-shi": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/98c32740717c0a0898c1aff",
+    "checkedAt": "2026-12-14",
+    "note": "宗教生活的基本形式 / 爱弥尔·涂尔干"
+  },
   "zou-chu-wei-ji": {
     "status": "not_found",
     "checkedAt": "2026-07-03",
@@ -4121,11 +5582,23 @@
     "checkedAt": "2026-11-21",
     "note": "复核：《最好的告别（全新升级版）》／阿图·葛文德 王一方，与站内《最好的告别》对应同一作品"
   },
+  "zui-hao-de-jue-ze": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/890326905d05b8890f88083",
+    "checkedAt": "2026-12-14",
+    "note": "最好的抉择：关于看病就医你要知道的常识 / 杰尔姆·格罗普曼 帕米拉·哈茨班德著 王一方主编"
+  },
   "zui-hou-yi-ge-ren-lei": {
     "status": "found",
     "url": "https://weread.qq.com/web/bookDetail/1ea32a40717dd5371ea30c9",
     "note": "复核：《最后一个人类》／马克·奥康奈尔，与站内《最后一个人类》为同一作品",
     "checkedAt": "2026-11-21"
+  },
+  "zui-lan-de-yan-jing": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/0a432ab05debaa0a45fb851",
+    "checkedAt": "2026-12-14",
+    "note": "最蓝的眼睛（2019版） / 托妮·莫里森"
   },
   "zui-xiao-zu-li-zhi-lu": {
     "status": "found",
@@ -4144,6 +5617,18 @@
     "url": "https://weread.qq.com/web/bookDetail/80a324f0716b1a6480af682",
     "checkedAt": "2026-11-21",
     "note": "复核：《昨日的世界》／茨威格，与站内《昨日的世界》对应同一作品"
+  },
+  "zuo-wen-qi-qiao": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/b2832f307195ff01b28464d",
+    "checkedAt": "2026-12-14",
+    "note": "作文七巧 / 王鼎钧"
+  },
+  "zuo-xin-wen": {
+    "status": "found",
+    "url": "https://weread.qq.com/web/bookDetail/d2e32230811e7975ag012e84",
+    "checkedAt": "2026-12-12",
+    "note": "做新闻：现实的社会建构（新闻与传播学译丛·大师经典系列；当代世界学术名著） / 盖伊·塔克曼"
   },
   "zuo-zi-ji-zui-hao-mai": {
     "status": "not_found",

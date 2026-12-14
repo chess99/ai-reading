@@ -37,16 +37,20 @@ books:
     role: 模型学到了哪种代理目标
     reason: 从标签、训练反馈与目标偏移解释系统为何忠实追求某个分数，却持续偏离使用者真正关心的结果。
   - title: 自动不平等
-    author: Virginia Eubanks
+    author: 弗吉尼娅·尤班克斯
     originalTitle: 'Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor'
-    status: planned
+    status: in_library
+    slug: zi-dong-bu-ping-deng
+    path: books/社会公共/技术社会/弗吉尼娅·尤班克斯-自动不平等.md
     reading: next
     role: 福利行政与举证负担
     reason: 印第安纳州的福利申请案例让人看到，一份材料未被系统认领，怎样变成申请人“不配合”的记录。
   - title: Fairness and Machine Learning
     author: Solon Barocas,Moritz Hardt,Arvind Narayanan
     originalTitle: 'Fairness and Machine Learning: Limitations and Opportunities'
-    status: planned
+    status: in_library
+    slug: fairness-and-machine-learning
+    path: "books/科技媒介/AI变革/Solon Barocas,Moritz Hardt,Arvind Narayanan-Fairness and Machine Learning.md"
     reading: reference
     role: 误报、漏报与公平标准
     reason: 按需读分类和公平指标部分，比较统一阈值、不同群体的错误率以及这些选择给当事人带来的后果。

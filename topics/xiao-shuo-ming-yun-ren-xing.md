@@ -30,7 +30,9 @@ books:
     reason: 福贵赌输田产时，失去的是家业；数年后，同一笔输赢又影响他与龙二在土改中的处境。前后两次判断针对的是同一件事。
   - title: 倾城之恋
     author: 张爱玲
-    status: planned
+    status: in_library
+    slug: qing-cheng-zhi-lian
+    path: books/人文艺术/文学阅读/张爱玲-倾城之恋.md
     reading: next
     role: 战事里的婚姻谈判
     reason: 白流苏在娘家需要一个立足之处，在香港要判断范柳原肯承担什么；战事改变了两人维持试探的条件。选读同名中篇。
@@ -45,14 +47,18 @@ books:
   - title: 瓦解
     author: 钦努阿·阿契贝
     originalTitle: Things Fall Apart
-    status: planned
+    status: in_library
+    slug: wa-jie
+    path: books/人文艺术/文学阅读/钦努阿·阿契贝-瓦解.md
     reading: compare
     role: 殖民进入村社后的代际分歧
     reason: 奥孔克沃倚重父辈的荣誉，儿子却在传教士的歌声里听见对旧有痛苦的回应。跟着父子分开读，才能理解同一场变动为何会获得村内不同的回应。
   - title: 豹
     author: 朱塞佩·托马西·迪·兰佩杜萨
     originalTitle: Il Gattopardo
-    status: planned
+    status: in_library
+    slug: bao
+    path: books/人文艺术/文学阅读/朱塞佩·托马西·迪·兰佩杜萨-豹.md
     reading: compare
     role: 政权更替中的贵族两代
     reason: 西西里并入新国家的过程中，亲王面对参议员席位，外甥坦克雷迪则在军队、婚姻与新贵之间寻找位置。出身相近的两个人，下注的方向不同。

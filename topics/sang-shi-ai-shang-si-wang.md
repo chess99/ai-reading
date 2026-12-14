@@ -30,7 +30,9 @@ books:
   - title: 没关系，是悲伤啊！
     author: 梅根·德凡
     originalTitle: "It's OK That You're Not OK"
-    status: planned
+    status: in_library
+    slug: mei-guan-xi-shi-bei-shang-a
+    path: books/心理修复/情绪内耗/梅根·德凡-没关系，是悲伤啊！.md
     reading: start
     role: 哀伤者与陪伴者
     reason: 从丧偶经历写到日常陪伴，具体辨认哪些安慰催人振作，哪些帮助能让眼前的一天稍微容易一些。

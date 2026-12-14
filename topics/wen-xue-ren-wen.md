@@ -37,7 +37,9 @@ books:
   - title: 都柏林人
     author: 詹姆斯·乔伊斯
     originalTitle: Dubliners
-    status: planned
+    status: in_library
+    slug: dou-bo-lin-ren
+    path: books/人文艺术/文学阅读/詹姆斯·乔伊斯-都柏林人.md
     reading: compare
     role: 第三人称中的误读
     reason: 选《死者》。先跟加布里埃尔看楼梯上的妻子，再听她说起那支歌，回头读他怎样把自己看到的姿态解释成一个故事。

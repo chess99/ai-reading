@@ -20,28 +20,36 @@ books:
   - title: 电影艺术：形式与风格
     author: 大卫·波德维尔,克里斯汀·汤普森,杰夫·史密斯
     originalTitle: 'Film Art: An Introduction'
-    status: planned
+    status: in_library
+    slug: dian-ying-yi-shu
+    path: "books/人文艺术/艺术美学/大卫·波德维尔,克里斯汀·汤普森,杰夫·史密斯-电影艺术.md"
     reading: start
     role: 描述一场戏
     reason: 先读场面调度、摄影或剪辑中的一节，给能够在画面上指出来的选择命名。
   - title: 导演
     author: 西德尼·吕美特
     originalTitle: Making Movies
-    status: planned
+    status: in_library
+    slug: dao-yan
+    path: books/人文艺术/艺术美学/西德尼·吕美特-导演.md
     reading: next
     role: 一项选择怎样拍出来
     reason: 拿《十二怒汉》对读摄影部分，看同一房间如何随着机位和镜头选择变得逼仄。
   - title: 视听：幻觉的构建
     author: 米歇尔·希翁
     originalTitle: 'L’Audio-vision : son et image au cinéma'
-    status: planned
+    status: in_library
+    slug: shi-ting
+    path: books/人文艺术/艺术美学/米歇尔·希翁-视听.md
     reading: next
     role: 声音怎样改变所见
     reason: 对同一片段分别静音、只听声、恢复声画，辨认脚步、环境声和对白各自带来什么信息。
   - title: 电影是什么？
     author: 安德烈·巴赞
     originalTitle: Qu’est-ce que le cinéma ?
-    status: planned
+    status: in_library
+    slug: dian-ying-shi-shen-me
+    path: books/人文艺术/艺术美学/安德烈·巴赞-电影是什么？.md
     reading: compare
     role: 镜头时长与判断自由
     reason: 选读讨论蒙太奇与景深的文章，比较剪接替观众作出的判断和持续镜头保留的歧义。

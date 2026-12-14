@@ -28,23 +28,29 @@ books:
     role: 动作线索、映射与反馈
     reason: 用推拉门和灶台区分物品允许什么动作、外形提示什么动作，以及操作后人如何确认结果。
   - title: 日用器具进化史
-    author: Henry Petroski
+    author: 亨利·佩卓斯基
     originalTitle: The Evolution of Useful Things
-    status: planned
+    status: in_library
+    slug: ri-yong-qi-ju-jin-hua-shi
+    path: books/人文艺术/设计视觉/亨利·佩卓斯基-日用器具进化史.md
     reading: next
     role: 形状从哪些使用不便中改来
     reason: 借餐叉、回形针等器物的演变，把一种不便、一次改形及其带来的新代价放在一起看。
   - title: 设计中的设计
     author: 原研哉
     originalTitle: デザインのデザイン
-    status: planned
+    status: in_library
+    slug: she-ji-zhong-de-she-ji
+    path: books/人文艺术/设计视觉/原研哉-设计中的设计.md
     reading: compare
     role: 材料怎样传达使用场所的期待
     reason: 梅田医院采用可拆洗的白布标识，适合细读材质怎样传达洁净感，以及这种感受依赖谁的日常维护。
   - title: What Can a Body Do?
     author: Sara Hendren
     originalTitle: 'What Can a Body Do? How We Meet the Built World'
-    status: planned
+    status: in_library
+    slug: what-can-a-body-do
+    path: books/人文艺术/设计视觉/Sara Hendren-What Can a Body Do.md
     reading: compare
     role: 器物默认了怎样的身体
     reason: 从可定制的纸板椅等案例观察，座椅的高度、支撑和姿势换到不同身体上，怎样改变一个人能够完成的动作。

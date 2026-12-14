@@ -22,14 +22,18 @@ books:
   - title: 他为什么打我
     author: 伦迪·班克罗夫特
     originalTitle: Why Does He Do That?
-    status: planned
+    status: in_library
+    slug: ta-wei-shen-me-da-wo
+    path: books/关系家庭/亲密关系/伦迪·班克罗夫特-他为什么打我.md
     reading: start
     role: 控制行为与责任
     reason: 从施暴者干预工作中的案例，辨认贬低、威吓和事后归咎怎样迫使伴侣一次次让步。
   - title: 情绪勒索
     author: 苏珊·福沃德,唐娜·弗雷泽
     originalTitle: Emotional Blackmail
-    status: planned
+    status: in_library
+    slug: qing-xu-le-suo-fu-wo-de
+    path: "books/关系家庭/亲密关系/苏珊·福沃德,唐娜·弗雷泽-情绪勒索.md"
     reading: optional
     role: 拒绝的代价
     reason: 沿着提出要求、遭到拒绝、增加压力、最终让步的过程，辨认恐惧、义务和内疚怎样被用来换取顺从。
@@ -44,7 +48,9 @@ books:
   - title: Coercive Control
     author: 埃文·斯塔克
     originalTitle: 'Coercive Control: How Men Entrap Women in Personal Life'
-    status: planned
+    status: in_library
+    slug: coercive-control
+    path: books/关系家庭/亲密关系/埃文·斯塔克-Coercive Control.md
     reading: reference
     role: 日常自由受限
     reason: 把金钱、交通、往来和时间安排放在一起考察，解释各自看似琐碎的限制怎样累积成困住一个人的处境。

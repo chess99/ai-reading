@@ -37,7 +37,9 @@ books:
     reason: 区分步行通勤等身体活动与专门训练，帮读者从现有一周里找到增加活动的地方。
   - title: 中国居民膳食指南
     author: 中国营养学会
-    status: planned
+    status: in_library
+    slug: zhong-guo-ju-min-shan-shi-zhi-nan
+    path: books/健康身体/营养代谢/中国营养学会-中国居民膳食指南.md
     reading: reference
     role: 家庭餐桌
     reason: 从食物组、三餐搭配和选购标签入手，能直接对照常买的食材与常点的午饭。

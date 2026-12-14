@@ -30,7 +30,9 @@ books:
   - title: 功利主义
     author: 约翰·斯图亚特·穆勒
     originalTitle: Utilitarianism
-    status: planned
+    status: in_library
+    slug: gong-li-zhu-yi
+    path: books/人文艺术/政治哲学/约翰·斯图亚特·穆勒-功利主义.md
     reading: compare
     role: 总体福祉与权利保障
     reason: 第二章处理幸福的内容，第五章正面回应正义与权利的约束力，适合检验“多数得利就足够”的读法。
@@ -45,14 +47,18 @@ books:
   - title: 无政府、国家和乌托邦
     author: 罗伯特·诺奇克
     originalTitle: Anarchy, State, and Utopia
-    status: planned
+    status: in_library
+    slug: wu-zheng-fu-guo-jia-he-wu-tuo-bang
+    path: books/人文艺术/政治哲学/罗伯特·诺奇克-无政府、国家和乌托邦.md
     reading: compare
     role: 取得、转让与历史矫正
     reason: 用张伯伦收取球票收入的例子挑战固定分配模式，迫使读者追问现有持有从何而来，以及过去的不义怎样处理。
   - title: 正义的理念
     author: 阿马蒂亚·森
     originalTitle: The Idea of Justice
-    status: planned
+    status: in_library
+    slug: zheng-yi-de-li-nian
+    path: books/人文艺术/政治哲学/阿马蒂亚·森-正义的理念.md
     reading: compare
     role: 可行能力与现实方案比较
     reason: 借三个孩子争一支长笛展示理由可以并存，再追问相同资源到了不同人手里能换来哪些实际机会。

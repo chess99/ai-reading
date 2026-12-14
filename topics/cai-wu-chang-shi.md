@@ -20,7 +20,9 @@ books:
   - title: 终身理财计划
     author: 伊丽莎白·沃伦,阿米莉娅·沃伦·秦亚吉
     originalTitle: 'All Your Worth: The Ultimate Lifetime Money Plan'
-    status: planned
+    status: in_library
+    slug: zhong-shen-li-cai-ji-hua
+    path: "books/金钱投资/理财入门/伊丽莎白·沃伦,阿米莉娅·沃伦·秦亚吉-终身理财计划.md"
     reading: start
     role: 刚性账单与预算余量
     reason: 把到手收入分给必须支付的账单、可以调整的消费和储蓄，找出哪笔长期承诺挤掉了周转空间。

@@ -45,7 +45,9 @@ books:
   - title: 持续发现
     author: 特蕾莎·托雷斯
     originalTitle: Continuous Discovery Habits
-    status: planned
+    status: in_library
+    slug: chi-xu-fa-xian
+    path: books/商业产品/产品管理/特蕾莎·托雷斯-持续发现.md
     reading: start
     role: 已有产品的机会选择
     reason: 从一个想改变的用户结果出发，用持续访谈建立机会解决方案树，让多个候选方案接受同一目标的检验。
@@ -68,7 +70,9 @@ books:
   - title: 关键迭代：可信赖的线上对照实验
     author: 罗恩·科哈维,黛安·唐,许亚
     originalTitle: 'Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing'
-    status: planned
+    status: in_library
+    slug: guan-jian-die-dai
+    path: "books/商业产品/产品管理/罗恩·科哈维,黛安·唐,许亚-关键迭代.md"
     reading: reference
     role: 上线后的因果验证
     reason: 围绕随机分流、评价指标和实验可信度，判断观察到的行为差异能否归于这次改动。

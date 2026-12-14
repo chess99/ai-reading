@@ -21,55 +21,71 @@ books:
   - title: 打开量化投资的黑箱
     author: 里什·纳兰
     originalTitle: Inside the Black Box
-    status: planned
+    status: in_library
+    slug: da-kai-liang-hua-tou-zi-de-hei-xiang
+    path: books/金钱投资/交易系统/里什·纳兰-打开量化投资的黑箱.md
     reading: start
     role: 研究流程全貌
     reason: 把预测、风险、交易成本、组合和执行分开，解释同一个信号在哪一步会变成不同的持仓。
   - title: 量化交易
     author: 欧内斯特·P.陈
     originalTitle: Quantitative Trading
-    status: planned
+    status: in_library
+    slug: liang-hua-jiao-yi
+    path: books/金钱投资/交易系统/欧内斯特·P.陈-量化交易.md
     reading: next
     role: 小团队回测与复现
     reason: 从一个可写成规则的设想开始，依次检查数据选择、前视偏差、成本和样本外表现。
   - title: 因子投资：方法与实践
     author: 石川,刘洋溢,连祥斌
-    status: planned
+    status: in_library
+    slug: yin-zi-tou-zi
+    path: "books/金钱投资/交易系统/石川,刘洋溢,连祥斌-因子投资.md"
     reading: compare
     role: A 股横截面检验
     reason: 在同一时点给股票排序，用分组收益和截面检验追问因子是否提供了已有风格之外的信息。
   - title: 系统化交易
     author: 罗伯特·卡佛
     originalTitle: Systematic Trading
-    status: planned
+    status: in_library
+    slug: xi-tong-hua-jiao-yi
+    path: books/金钱投资/交易系统/罗伯特·卡佛-系统化交易.md
     reading: compare
     role: 跨品种信号与风险预算
     reason: 将不同品种的预测和波动放到可比尺度，展示信号强弱、目标风险与相关性如何共同决定仓位。
   - title: 预期收益
     author: 安蒂·伊尔马宁
     originalTitle: Expected Returns
-    status: planned
+    status: in_library
+    slug: yu-qi-shou-yi
+    path: books/金钱投资/交易系统/安蒂·伊尔马宁-预期收益.md
     reading: reference
     role: 收益来源与历史条件
     reason: 按价值、动量、套息等问题查阅跨资产记录，辨别风险补偿、投资者行为和样本选择几种解释。
   - title: 金融机器学习
     author: 马科斯·洛佩斯·德普拉多
     originalTitle: Advances in Financial Machine Learning
-    status: planned
+    status: in_library
+    slug: jin-rong-ji-qi-xue-xi
+    path: books/金钱投资/交易系统/马科斯·洛佩斯·德普拉多-金融机器学习.md
     reading: optional
     role: 标签重叠与验证泄漏
     reason: 两个样本的标签共用一段未来行情时，说明训练与测试如何互相泄漏，以及怎样剔除重叠观察并留出间隔。
   - title: 交易与交易所
     author: 拉里·哈里斯
     originalTitle: Trading and Exchanges
-    status: planned
+    status: in_library
+    slug: jiao-yi-yu-jiao-yi-suo
+    path: books/金钱投资/交易系统/拉里·哈里斯-交易与交易所.md
     reading: reference
     role: 从报价到成交
     reason: 通过价差、订单选择和市场冲击解释，账面上很小的优势为何在高换手或低流动性市场难以兑现。
   - title: 主动投资组合管理
     author: 理查德·C.格林诺德,雷诺德·N.卡恩
     originalTitle: Active Portfolio Management
-    status: planned
+    status: in_library
+    slug: zhu-dong-tou-zi-zu-he-guan-li
+    path: "books/金钱投资/交易系统/理查德·C.格林诺德,雷诺德·N.卡恩-主动投资组合管理.md"
     reading: reference
     role: 相对基准的组合构建
     reason: 从预测质量、独立机会和跟踪风险入手，解释一组股票评分如何转化为相对基准的持仓偏离。

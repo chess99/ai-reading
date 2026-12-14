@@ -31,7 +31,9 @@ books:
   - title: 微观动机与宏观行为
     author: 托马斯·C·谢林
     originalTitle: Micromotives and Macrobehavior
-    status: planned
+    status: in_library
+    slug: wei-guan-dong-ji-yu-hong-guan-xing-wei
+    path: books/思维科学/系统复杂/托马斯·C·谢林-微观动机与宏观行为.md
     reading: next
     role: 局部规则与群体格局
     reason: 用棋盘上的迁居规则演示，个人对邻居构成的温和偏好怎样经过一轮轮移动形成明显分隔。

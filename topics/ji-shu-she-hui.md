@@ -22,7 +22,9 @@ books:
   - title: 老科技的全球史
     author: David Edgerton
     originalTitle: 'The Shock of the Old: Technology and Global History Since 1900'
-    status: planned
+    status: in_library
+    slug: lao-ke-ji-de-quan-qiu-shi
+    path: books/社会公共/技术社会/David Edgerton-老科技的全球史.md
     reading: start
     role: 从使用年代重看技术史
     reason: 以实际使用、维修和传播为线索，解释旧技术怎样在新发明出现后继续支撑生产与生活。
@@ -37,14 +39,18 @@ books:
   - title: 技术的社会形成
     author: 唐纳德·麦肯齐,朱迪·瓦吉曼编
     originalTitle: The Social Shaping of Technology
-    status: planned
+    status: in_library
+    slug: ji-shu-de-she-hui-xing-cheng
+    path: "books/社会公共/技术社会/唐纳德·麦肯齐,朱迪·瓦吉曼编-技术的社会形成.md"
     reading: reference
     role: 谁参与选择技术方案
     reason: 按需读生产技术与家用技术选篇，对照采购者、设计者和使用者对同一套方案的不同要求。
   - title: More Work for Mother
     author: Ruth Schwartz Cowan
     originalTitle: 'More Work for Mother: The Ironies of Household Technology from the Open Hearth to the Microwave'
-    status: planned
+    status: in_library
+    slug: more-work-for-mother
+    path: books/社会公共/技术社会/Ruth Schwartz Cowan-More Work for Mother.md
     reading: next
     role: 美国家庭里的劳动转移
     reason: 从炉灶、洗衣等家务的历史追踪设备、服务与家庭分工的变化，解释一道工序省力后，整份家务为何仍可能增加。

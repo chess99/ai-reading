@@ -38,14 +38,18 @@ books:
   - title: 素食者
     author: 韩江
     originalTitle: 채식주의자
-    status: planned
+    status: in_library
+    slug: su-shi-zhe
+    path: books/人文艺术/文学阅读/韩江-素食者.md
     reading: compare
     role: 家人如何转述拒绝
     reason: 英惠拒绝吃肉，三部分先后贴近丈夫、姐夫与姐姐；穿插其间的梦境只给出零星的自述，让读者听出亲属各自想从她身上看见什么。
   - title: 最蓝的眼睛
     author: 托妮·莫里森
     originalTitle: The Bluest Eye
-    status: planned
+    status: in_library
+    slug: zui-lan-de-yan-jing
+    path: books/人文艺术/文学阅读/托妮·莫里森-最蓝的眼睛.md
     reading: compare
     role: 学会用别人的眼光看自己
     reason: 佩科拉渴望蓝眼睛，克劳迪娅却想拆开白皮肤娃娃。把两个女孩对“美”的不同反应并读，种族化的审美如何进入私人愿望就有了具体来处。

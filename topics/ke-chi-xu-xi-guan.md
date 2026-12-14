@@ -45,7 +45,9 @@ books:
   - title: 习惯心理学
     author: 温迪·伍德
     originalTitle: 'Good Habits, Bad Habits'
-    status: planned
+    status: in_library
+    slug: xi-guan-xin-li-xue
+    path: books/自我管理/习惯行动/温迪·伍德-习惯心理学.md
     reading: compare
     role: 情境线索与自动化
     reason: 用习惯研究解释行为怎样与反复出现的场景绑定，也解释搬家、出差或改班后，原先顺手的事为何突然容易忘。

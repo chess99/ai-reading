@@ -30,14 +30,18 @@ books:
   - title: 职场妈妈不下班
     author: 阿莉·拉塞尔·霍克希尔德,安妮·马查格
     originalTitle: The Second Shift
-    status: planned
+    status: in_library
+    slug: zhi-chang-ma-ma-bu-xia-ban
+    path: "books/社会公共/性别结构/阿莉·拉塞尔·霍克希尔德,安妮·马查格-职场妈妈不下班.md"
     reading: next
     role: 双职工家庭的第二轮班
     reason: 对照夫妻口述的公平原则和下班后的实际安排，看家务、照护和维持家庭和气的工作分别落到谁身上。
   - title: 中国女工
     author: 潘毅
     originalTitle: 'Made in China: Women Factory Workers in a Global Workplace'
-    status: planned
+    status: in_library
+    slug: zhong-guo-n-gong
+    path: books/社会公共/性别结构/潘毅-中国女工.md
     reading: compare
     role: 深圳工厂里的性别与迁移
     reason: 以电子厂的流水线和宿舍生活，追踪农村出身、城乡流动与性别如何共同塑造“打工妹”的工作处境。

@@ -29,7 +29,9 @@ books:
   - title: 稳定不稳定的经济
     author: 海曼·明斯基
     originalTitle: Stabilizing an Unstable Economy
-    status: planned
+    status: in_library
+    slug: wen-ding-bu-wen-ding-de-jing-ji
+    path: books/金钱投资/宏观周期/海曼·明斯基-稳定不稳定的经济.md
     reading: next
     role: 偿付结构与再融资依赖
     reason: 按经营现金能否覆盖利息和本金区分融资结构，说明平稳时期积累的借款怎样放大下一次紧缩。
@@ -44,7 +46,9 @@ books:
   - title: 这次不一样：八百年金融危机史
     author: 卡门·莱因哈特,肯尼斯·罗戈夫
     originalTitle: 'This Time Is Different: Eight Centuries of Financial Folly'
-    status: planned
+    status: in_library
+    slug: zhe-ci-bu-yi-yang
+    path: "books/金钱投资/宏观周期/卡门·莱因哈特,肯尼斯·罗戈夫-这次不一样.md"
     reading: compare
     role: 分类型的跨国危机记录
     reason: 把银行危机、主权违约和通货膨胀分开记录，比较哪些压力反复出现，哪些只属于特定制度和时期。
@@ -59,7 +63,9 @@ books:
   - title: 货币金融学
     author: 弗雷德里克·S.米什金
     originalTitle: 'The Economics of Money, Banking, and Financial Markets'
-    status: planned
+    status: in_library
+    slug: huo-bi-jin-rong-xue
+    path: books/金钱投资/宏观周期/弗雷德里克·S.米什金-货币金融学.md
     reading: reference
     role: 银行与央行的账目
     reason: 遇到准备金、流动性支持和货币政策传导时，回到银行与央行各自的资产负债表核对资金流向。

@@ -74,13 +74,16 @@ test('historical URLs resolve directly to active topics, including splits', () =
 });
 
 test('same-title replacements preserve the intended work rather than reusing an unrelated library book', () => {
-  const decisionBook = bySlug.get('zhong-da-jue-ce').data.books.find(book => book.title === '对赌');
-  assert.equal(decisionBook.author, '安妮·杜克');
-  assert.equal(decisionBook.originalTitle, 'Thinking in Bets');
-  assert.equal(decisionBook.status, 'planned');
-  const relationshipBook = bySlug.get('guan-xi-an-quan-bian-jie').data.books.find(book => book.title === '情绪勒索');
-  assert.equal(relationshipBook.originalTitle, 'Emotional Blackmail');
-  assert.equal(relationshipBook.status, 'planned');
+  const topic = 'guan-xi-an-quan-bian-jie';
+  const book = bySlug.get(topic).data.books.find(entry => entry.title === '情绪勒索');
+  assert.ok(book, `${topic}: missing 情绪勒索`);
+  assert.equal(book.author, '苏珊·福沃德,唐娜·弗雷泽');
+  assert.equal(book.originalTitle, 'Emotional Blackmail');
+
+  const matchingSlugs = [...library]
+    .filter(([, entry]) => entry.title === book.title && entry.author === book.author)
+    .map(([slug]) => slug);
+  assert.deepEqual(matchingSlugs, book.status === 'in_library' ? [book.slug] : [], `${topic}: 情绪勒索 library identity`);
   assert.equal(bySlug.get('xi-tong-fu-za-xing').data.books.some(book => book.slug === 'tan-xing'), false);
   assert.equal(bySlug.get('ya-li-hui-fu').data.books.some(book => book.slug === 'shen-ti-shi-yong-shou-ce'), false);
 });

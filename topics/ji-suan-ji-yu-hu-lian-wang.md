@@ -20,28 +20,36 @@ books:
   - title: 网络是怎样连接的
     author: 户根勤
     originalTitle: ネットワークはなぜつながるのか
-    status: planned
+    status: in_library
+    slug: wang-luo-shi-zen-yang-lian-jie-de
+    path: books/科技媒介/信息网络/户根勤-网络是怎样连接的.md
     reading: start
     role: 从客户端跟到服务器
     reason: 跟随书中浏览器请求的行程，看应用怎样找到目的地，数据怎样经过协议栈、网卡和路由器到达另一台机器。
   - title: 编码：隐匿在计算机软硬件背后的语言
-    author: Charles Petzold
+    author: 查尔斯·佩措尔德
     originalTitle: 'Code: The Hidden Language of Computer Hardware and Software'
-    status: planned
+    status: in_library
+    slug: bian-ma
+    path: books/科技媒介/信息网络/查尔斯·佩措尔德-编码.md
     reading: next
     role: 字符怎样成为可存取的位
     reason: 选读编码、逻辑和存储部分，解释屏幕上一个可辨认的字符怎样表示为机器可复制、比较与传输的数据。
   - title: 操作系统导论
     author: Remzi H. Arpaci-Dusseau,Andrea C. Arpaci-Dusseau
     originalTitle: 'Operating Systems: Three Easy Pieces'
-    status: planned
+    status: in_library
+    slug: cao-zuo-xi-tong-dao-lun
+    path: "books/科技媒介/信息网络/Remzi H. Arpaci-Dusseau,Andrea C. Arpaci-Dusseau-操作系统导论.md"
     reading: reference
     role: 进程、内存与持久化
     reason: 遇到“程序退出后草稿还在不在”时查进程、地址空间与文件章节，分清暂存在内存与写入持久存储。
   - title: 数据密集型应用系统设计
-    author: Martin Kleppmann
+    author: 马丁·克莱普曼
     originalTitle: Designing Data-Intensive Applications
-    status: planned
+    status: in_library
+    slug: shu-ju-mi-ji-xing-ying-yong-xi-tong-she-ji
+    path: books/科技媒介/信息网络/马丁·克莱普曼-数据密集型应用系统设计.md
     reading: optional
     role: 服务端确认、重试与重复
     reason: 选读第一版第十二章的端到端论证，从“消息已写入，回执却丢了”理解应用为何需要标识一次操作。

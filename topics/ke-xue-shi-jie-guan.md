@@ -38,7 +38,9 @@ books:
   - title: 猜想与反驳
     author: 卡尔·波普尔
     originalTitle: 'Conjectures and Refutations: The Growth of Scientific Knowledge'
-    status: planned
+    status: in_library
+    slug: cai-xiang-yu-fan-bo
+    path: books/思维科学/证据科学/卡尔·波普尔-猜想与反驳.md
     reading: compare
     role: 理论承担的预测风险
     reason: 通过区分事后解释与可能失败的预测，给出评判一次理论检验究竟有多严格的标准。
@@ -53,7 +55,9 @@ books:
   - title: 表征与干预
     author: 伊恩·哈金
     originalTitle: 'Representing and Intervening: Introductory Topics in the Philosophy of Natural Science'
-    status: planned
+    status: in_library
+    slug: biao-zheng-yu-gan-yu
+    path: books/思维科学/证据科学/伊恩·哈金-表征与干预.md
     reading: compare
     role: 实验操作与实体实在论
     reason: 从仪器和实验干预出发，追问能够用电子产生另一种可重复效应，给相信电子存在增加了什么理由。

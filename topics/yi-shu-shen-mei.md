@@ -29,7 +29,9 @@ books:
   - title: 观看之道
     author: 约翰·伯格
     originalTitle: Ways of Seeing
-    status: planned
+    status: in_library
+    slug: guan-kan-zhi-dao
+    path: books/人文艺术/艺术美学/约翰·伯格-观看之道.md
     reading: compare
     role: 复制与观看位置
     reason: 裁切、配字和并置能使同一图像支持不同解释，读者可以拿两种复制图直接比较。
@@ -44,7 +46,9 @@ books:
   - title: 15世纪意大利的绘画与经验
     author: 迈克尔·巴克森德尔
     originalTitle: Painting and Experience in Fifteenth-Century Italy
-    status: planned
+    status: in_library
+    slug: 15-shi-ji-yi-da-li-de-hui-hua-yu-jing-yan
+    path: books/人文艺术/艺术美学/迈克尔·巴克森德尔-15世纪意大利的绘画与经验.md
     reading: next
     role: 顾主与观众的眼力
     reason: 合同中的颜料要求和商人估量容积的技能，给画风提供了可以查验的社会依据。

@@ -46,7 +46,9 @@ books:
   - title: 中国女工
     author: 潘毅
     originalTitle: 'Made in China: Women Factory Workers in a Global Workplace'
-    status: planned
+    status: in_library
+    slug: zhong-guo-n-gong
+    path: books/社会公共/性别结构/潘毅-中国女工.md
     reading: compare
     role: 工厂宿舍里的劳动与生活
     reason: 深圳电子厂的参与观察把流水线延伸到宿舍，写出集中住宿如何方便工厂调配劳动力，也让女工有机会结成同伴关系。

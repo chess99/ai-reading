@@ -28,14 +28,18 @@ books:
   - title: 大学生如何写毕业论文
     author: 翁贝托·埃科
     originalTitle: Come si fa una tesi di laurea
-    status: planned
+    status: in_library
+    slug: da-xue-sheng-ru-he-xie-bi-ye-lun-wen
+    path: books/自我管理/学习练习/翁贝托·埃科-大学生如何写毕业论文.md
     reading: next
     role: 书目卡与阅读卡
     reason: 从实际卡片看版本、页码、引句和个人评注如何并存，回引时还能辨认当初读到的材料。
   - title: 研究是一门艺术
     author: 韦恩·C·布斯,格雷戈里·G·卡洛姆,约瑟夫·M·威廉姆斯
     originalTitle: The Craft of Research
-    status: planned
+    status: in_library
+    slug: yan-jiu-shi-yi-men-yi-shu
+    path: "books/自我管理/学习练习/韦恩·C·布斯,格雷戈里·G·卡洛姆,约瑟夫·M·威廉姆斯-研究是一门艺术.md"
     reading: reference
     role: 引语、转述与摘要
     reason: 收材料时登记完整出处，准备使用时回查原段，判断自己的概括是否扩大了作者的主张。

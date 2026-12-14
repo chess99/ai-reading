@@ -22,14 +22,18 @@ books:
   - title: 目标
     author: 艾利·高德拉特,杰夫·科克斯
     originalTitle: 'The Goal: A Process of Ongoing Improvement'
-    status: planned
+    status: in_library
+    slug: mu-biao
+    path: "books/职业组织/运营流程/艾利·高德拉特,杰夫·科克斯-目标.md"
     reading: start
     role: 找到限制整厂产出的工序
     reason: 跟着厂长追一批逾期订单，看非瓶颈工位提前多做一批零件，为什么只会增加等待加工的库存。
   - title: 精益管理的奥妙
     author: Niklas Modig,Pär Åhlström
     originalTitle: 'Detta är lean: Lösningen på effektivitetsparadoxen'
-    status: planned
+    status: in_library
+    slug: jing-yi-guan-li-de-ao-miao
+    path: "books/职业组织/运营流程/Niklas Modig,Pär Åhlström-精益管理的奥妙.md"
     reading: start
     role: 从患者一侧计时
     reason: 把两条就诊路径并排，区分科室资源得到充分利用和患者尽快走完诊断流程这两种效率。

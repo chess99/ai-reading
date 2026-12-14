@@ -30,7 +30,9 @@ books:
   - title: 为什么没人告诉我这样吃不生病？
     author: 沃尔特·威利特,帕特里克·J.斯凯里特
     originalTitle: 'Eat, Drink, and Be Healthy'
-    status: planned
+    status: in_library
+    slug: wei-shen-me-mei-ren-gao-su-wo-zhe-yang-chi-bu-sheng-bing
+    path: "books/健康身体/营养代谢/沃尔特·威利特,帕特里克·J.斯凯里特-为什么没人告诉我这样吃不生病？.md"
     reading: compare
     role: 食物替代与长期结局
     reason: 把谷物和脂肪分别按来源拆开，追问少吃一种食物以后，盘子里多出来的是什么。
@@ -44,7 +46,9 @@ books:
     reason: 作者把精制碳水、进食频率与体重调节连成一条因果解释，读者可以从中挑出能用人体试验检验的预测。
   - title: 中国居民膳食指南
     author: 中国营养学会
-    status: planned
+    status: in_library
+    slug: zhong-guo-ju-min-shan-shi-zhi-nan
+    path: books/健康身体/营养代谢/中国营养学会-中国居民膳食指南.md
     reading: reference
     role: 本土膳食模式
     reason: 把谷薯、蔬果、豆类和油盐放回中国家庭的一日膳食，给单项营养素争论提供整体参照。

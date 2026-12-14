@@ -38,14 +38,18 @@ books:
   - title: 找工作：关系人与职业生涯的研究
     author: 马克·格兰诺维特
     originalTitle: 'Getting a Job: A Study of Contacts and Careers'
-    status: planned
+    status: in_library
+    slug: zhao-gong-zuo
+    path: books/自我管理/职业发展/马克·格兰诺维特-找工作.md
     reading: compare
     role: 机会信息从哪里来
     reason: 从求职者实际怎样得知职位，观察跨圈联系怎样带来新消息，以及能力相近的人为何接触到不同机会。
   - title: 人人都在晒，凭什么你出彩？
     author: 奥斯丁·克莱恩
     originalTitle: Show Your Work!
-    status: planned
+    status: in_library
+    slug: ren-ren-dou-zai-shai-ping-shen-me-ni-chu-cai
+    path: books/自我管理/职业发展/奥斯丁·克莱恩-人人都在晒，凭什么你出彩？.md
     reading: optional
     role: 留下可判断的工作样本
     reason: 通过过程记录、草稿和作品说明呈现选择依据，让没有共事过的人也能看懂自己具体做了哪一步。

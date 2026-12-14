@@ -20,7 +20,9 @@ books:
   - title: 真高管
     author: 理查德·哈克曼
     originalTitle: 'Leading Teams: Setting the Stage for Great Performances'
-    status: planned
+    status: in_library
+    slug: zhen-gao-guan
+    path: books/职业组织/组织领导/理查德·哈克曼-真高管.md
     reading: start
     role: 团队成立的条件
     reason: 通过乐团、机组等团队的研究，检查成员边界、共同方向、任务结构和组织支持能否让人真正合作。

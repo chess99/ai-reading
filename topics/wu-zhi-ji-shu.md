@@ -54,14 +54,18 @@ books:
   - title: 基础材料与现代文明的出现
     author: 埃德·康威
     originalTitle: Material World
-    status: planned
+    status: in_library
+    slug: ji-chu-cai-liao-yu-xian-dai-wen-ming-de-chu-xian
+    path: books/科技媒介/未来技术/埃德·康威-基础材料与现代文明的出现.md
     reading: compare
     role: 从矿物到工业原料
     reason: 顺着沙、铁或铜的开采和加工追问，地壳里含量丰富的物质要达到某种纯度、数量和交货地点，需要哪些工序。
   - title: 这个世界运作的真相
     author: 瓦茨拉夫·史密尔
     originalTitle: How the World Really Works
-    status: planned
+    status: in_library
+    slug: zhe-ge-shi-jie-yun-zuo-de-zhen-xiang
+    path: books/科技媒介/未来技术/瓦茨拉夫·史密尔-这个世界运作的真相.md
     reading: compare
     role: 大宗材料的能源账
     reason: 用钢、水泥、塑料和合成氨的生产规模与能源需求，估算更换一条工业路线需要多少热、电和设备。

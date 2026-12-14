@@ -30,21 +30,27 @@ books:
   - title: 冷启动
     author: 安德鲁·陈
     originalTitle: The Cold Start Problem
-    status: planned
+    status: in_library
+    slug: leng-qi-dong
+    path: books/商业产品/市场增长/安德鲁·陈-冷启动.md
     reading: next
     role: 找到最小可用网络
     reason: 用原子网络和难以招募的一侧，解释为什么同样的供给集中在一个社区与分散在全城会有不同效果。
   - title: 连接：多边平台经济学
     author: 戴维·埃文斯,理查德·施马兰
     originalTitle: 'Matchmakers: The New Economics of Multisided Platforms'
-    status: planned
+    status: in_library
+    slug: lian-jie
+    path: "books/商业产品/商业模式/戴维·埃文斯,理查德·施马兰-连接.md"
     reading: next
     role: 判断向哪一侧收费
     reason: 同时追踪两侧参与意愿，解释为什么调低一边的价格，有时能提高另一边的支付意愿。
   - title: 匹配
     author: 埃尔文·E.罗斯
     originalTitle: Who Gets What—and Why
-    status: planned
+    status: in_library
+    slug: pi-pei
+    path: books/金钱投资/经济学/埃尔文·E.罗斯-匹配.md
     reading: compare
     role: 检查匹配规则
     reason: 从择校、岗位和肾脏交换看市场厚度、拥堵与抢跑，解释参与者够多以后仍可能配不成的原因。
@@ -59,7 +65,9 @@ books:
   - title: 信息规则
     author: 卡尔·夏皮罗,哈尔·瓦里安
     originalTitle: Information Rules
-    status: planned
+    status: in_library
+    slug: xin-xi-gui-ze
+    path: "books/商业产品/商业战略/卡尔·夏皮罗,哈尔·瓦里安-信息规则.md"
     reading: reference
     role: 区分网络价值与锁定
     reason: 用兼容性、标准和转换成本拆开两种留存原因，判断用户离开时究竟会失去同伴、数据还是配套工具。

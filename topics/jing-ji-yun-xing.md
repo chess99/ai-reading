@@ -30,7 +30,9 @@ books:
   - title: 卧底经济学4：世界经济运行的真相
     author: 蒂姆·哈福德
     originalTitle: 'The Undercover Economist Strikes Back: How to Run or Ruin an Economy'
-    status: planned
+    status: in_library
+    slug: wo-di-jing-ji-xue-4
+    path: books/金钱投资/经济学/蒂姆·哈福德-卧底经济学4.md
     reading: next
     role: 从个人支出转向总需求与就业
     reason: 借衰退、失业与通胀的具体问题，解释为什么一个家庭削减开支与许多家庭同时削减开支会产生不同后果。

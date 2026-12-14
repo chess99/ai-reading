@@ -23,14 +23,18 @@ books:
   - title: 货币崛起
     author: 尼尔·弗格森
     originalTitle: 'The Ascent of Money: A Financial History of the World'
-    status: planned
+    status: in_library
+    slug: huo-bi-jue-qi
+    path: books/金钱投资/宏观周期/尼尔·弗格森-货币崛起.md
     reading: start
     role: 从债权进入金融史
     reason: 选读信用、银行与债券部分，先认清谁向谁借钱、债权怎样转手，以及借款人不能付款时谁承担损失。
   - title: 伦巴第街
     author: 沃尔特·白芝浩
     originalTitle: 'Lombard Street: A Description of the Money Market'
-    status: planned
+    status: in_library
+    slug: lun-ba-di-jie
+    path: books/金钱投资/宏观周期/沃尔特·白芝浩-伦巴第街.md
     reading: next
     role: 19世纪伦敦与最后贷款人
     reason: 通过贴现商、银行和英格兰银行之间的资金往来，解释平时分散的债务为何在恐慌中同时要求动用准备金。
@@ -44,21 +48,27 @@ books:
   - title: 金融之王
     author: 利雅卡特·艾哈迈德
     originalTitle: 'Lords of Finance: The Bankers Who Broke the World'
-    status: planned
+    status: in_library
+    slug: jin-rong-zhi-wang
+    path: books/金钱投资/宏观周期/利雅卡特·艾哈迈德-金融之王.md
     reading: next
     role: 战间期金本位与央行选择
     reason: 沿英、美、德、法四位央行人物的决策，理解战债、赔款与恢复金平价怎样压缩国内政策空间。
   - title: 银行的秘密
     author: 加里·B. 戈顿
     originalTitle: 'Slapped by the Invisible Hand: The Panic of 2007'
-    status: planned
+    status: in_library
+    slug: yin-hang-de-mi-mi
+    path: books/金钱投资/宏观周期/加里·B. 戈顿-银行的秘密.md
     reading: compare
     role: 抵押品与批发融资挤兑
     reason: 从回购交易说明，出资方提高抵押要求或拒绝续借时，依赖短期融资的机构怎样突然失去资金。
   - title: 疯狂、惊恐和崩溃
     author: 查尔斯·P. 金德尔伯格
     originalTitle: 'Manias, Panics, and Crashes: A History of Financial Crises'
-    status: planned
+    status: in_library
+    slug: feng-kuang-jing-kong-he-beng-kui
+    path: books/金钱投资/宏观周期/查尔斯·P. 金德尔伯格-疯狂、惊恐和崩溃.md
     reading: reference
     role: 跨危机的历史比较
     reason: 按信用扩张、恐慌传染和最后贷款人回查不同时期的事件，可以辨认相似过程在哪一步出现了不同结局。

@@ -23,14 +23,18 @@ books:
   - title: 不平等的童年
     author: 安妮特·拉鲁
     originalTitle: 'Unequal Childhoods: Class, Race, and Family Life'
-    status: planned
+    status: in_library
+    slug: bu-ping-deng-de-tong-nian
+    path: books/社会公共/社会理论/安妮特·拉鲁-不平等的童年.md
     reading: start
     role: 家庭资源如何进入学校与机构
     reason: 从家长怎样安排活动、同教师交涉读起，看孩子如何在日常交往中练习提要求，以及学校更容易回应哪些表达方式。
   - title: The Hidden Cost of Being African American
     author: 托马斯·M. 夏皮罗
     originalTitle: 'The Hidden Cost of Being African American: How Wealth Perpetuates Inequality'
-    status: planned
+    status: in_library
+    slug: the-hidden-cost-of-being-african-american
+    path: books/社会公共/社会理论/托马斯·M. 夏皮罗-The Hidden Cost of Being African American.md
     reading: next
     role: 家庭净资产与生前转移
     reason: 用美国家庭访谈和财富资料追踪父母资助购房的后果，解释收入相近的黑人与白人家庭为何可能面对不同的居住和择校选择。
@@ -44,7 +48,9 @@ books:
     reason: 选读继承与赠与部分，比较年度继承流量、国民收入和财富存量，追问继承在什么时期重新占据重要位置。
   - title: 无声的革命
     author: 梁晨,张浩,李兰,阮丹青,康文林,李中清
-    status: planned
+    status: in_library
+    slug: wu-sheng-de-ge-ming
+    path: "books/社会公共/社会理论/梁晨,张浩,李兰,阮丹青,康文林,李中清-无声的革命.md"
     reading: compare
     role: 中国两所大学的生源变迁
     reason: 依据北京大学、苏州大学的学籍资料，看不同时期哪些家庭的子女进入两校，把招生制度和中学教育的变化纳入代际机会分析。

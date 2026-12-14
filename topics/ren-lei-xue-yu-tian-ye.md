@@ -22,35 +22,45 @@ books:
   - title: 江村经济
     author: 费孝通
     originalTitle: 'Peasant Life in China: A Field Study of Country Life in the Yangtze Valley'
-    status: planned
+    status: in_library
+    slug: jiang-cun-jing-ji
+    path: books/社会公共/社会理论/费孝通-江村经济.md
     reading: start
     role: 从家庭生计进入村庄调查
     reason: 从开弦弓村的养蚕、缫丝、土地与家庭劳动起读，看丝业变化如何经由具体家庭接上村外市场。
   - title: 礼物的流动
     author: 阎云翔
     originalTitle: 'The Flow of Gifts: Reciprocity and Social Networks in a Chinese Village'
-    status: planned
+    status: in_library
+    slug: li-wu-de-liu-dong
+    path: books/社会公共/社会理论/阎云翔-礼物的流动.md
     reading: next
     role: 把礼账与村民的解释对读
     reason: 在下岬村的送礼、回礼和婚礼往来中，对照礼单、人情说法与关系历史，辨认亲近、义务和权势的差别。
   - title: 西太平洋上的航海者
     author: 布罗尼斯拉夫·马林诺夫斯基
     originalTitle: Argonauts of the Western Pacific
-    status: planned
+    status: in_library
+    slug: xi-tai-ping-yang-shang-de-hang-hai-zhe
+    path: books/社会公共/社会理论/布罗尼斯拉夫·马林诺夫斯基-西太平洋上的航海者.md
     reading: next
     role: 参与观察与库拉交换
     reason: 先读导论与库拉基本规则，再跟一次航行，观察贝饰的流向、交换伙伴和远航准备怎样共同维持关系。
   - title: Women of Value, Men of Renown
     author: Annette B. Weiner
     originalTitle: 'Women of Value, Men of Renown: New Perspectives in Trobriand Exchange'
-    status: planned
+    status: in_library
+    slug: women-of-value-men-of-renown
+    path: "books/社会公共/社会理论/Annette B. Weiner-Women of Value, Men of Renown.md"
     reading: compare
     role: 重访特罗布里恩与女性财富
     reason: 从丧葬分配中的叶束、草裙与女性劳动重新描述财富，给以男性远航为中心的交换图景补入另一组参与者。
   - title: 文化的解释
     author: 克利福德·格尔茨
     originalTitle: The Interpretation of Cultures
-    status: planned
+    status: in_library
+    slug: wen-hua-de-jie-shi
+    path: books/社会公共/社会理论/克利福德·格尔茨-文化的解释.md
     reading: reference
     role: 深描与解释的依据
     reason: 把开篇论深描的文章与巴厘岛斗鸡一篇并读，辨认一个动作的意义怎样依赖当地人能够区分的场合、关系和利害。

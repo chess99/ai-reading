@@ -46,7 +46,9 @@ books:
   - title: 日常生活中的自我呈现
     author: 欧文·戈夫曼
     originalTitle: The Presentation of Self in Everyday Life
-    status: planned
+    status: in_library
+    slug: ri-chang-sheng-huo-zhong-de-zi-wo-cheng-xian
+    path: books/社会公共/社会理论/欧文·戈夫曼-日常生活中的自我呈现.md
     reading: next
     role: 面对面的互动秩序
     reason: 借前台、后台和共同维持表演的同伴，解释一场服务或会面为什么需要各方配合才能进行。
@@ -77,7 +79,9 @@ books:
   - title: 社会学
     author: 安东尼·吉登斯,菲利普·萨顿
     originalTitle: Sociology
-    status: planned
+    status: in_library
+    slug: she-hui-xue
+    path: "books/社会公共/社会理论/安东尼·吉登斯,菲利普·萨顿-社会学.md"
     reading: reference
     role: 按议题查概念与研究
     reason: 读到阶级、家庭或组织时，可以回查相应章节，比较同一概念在不同研究里怎样使用。

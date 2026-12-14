@@ -21,7 +21,9 @@ date: '2026-12-01'
 books:
   - title: 万古江河
     author: 许倬云
-    status: planned
+    status: in_library
+    slug: wan-gu-jiang-he
+    path: books/历史世界/中国历史/许倬云-万古江河.md
     reading: start
     role: 文化地理与考古通史
     reason: 融汇考古发现与地理板块视角，追问不同时代哪些人群与地区逐渐联系在一起，“中国”的边界又如何不断扩展。
@@ -59,13 +61,17 @@ books:
     reason: 借本纪、世家、列传之间的互见笔法排布史料，把《项羽本纪》与《高祖本纪》并读就能直观看到换了传主后同一段历史的叙事重心如何移动。
   - title: 波峰与波谷
     author: 阎步克
-    status: planned
+    status: in_library
+    slug: bo-feng-yu-bo-gu
+    path: books/历史世界/中国历史/阎步克-波峰与波谷.md
     reading: next
     role: 秦汉至南北朝的政治文明演变
     reason: 紧扣官僚政治与士族政治的起伏，解释周秦之变后大一统帝国怎样成型，又如何在汉魏南北朝的分裂与重组中重塑国家秩序。
   - title: 漫长的余生
     author: 罗新
-    status: planned
+    status: in_library
+    slug: man-chang-de-yu-sheng
+    path: books/历史世界/中国历史/罗新-漫长的余生.md
     reading: next
     role: 北魏宫女墓志与中古女性生命史
     reason: 从王钟儿一方墓志的有限记载与沉默之处出发，追索她如何在征服、迁徙与北魏宫廷政治里度过一生，展示史家如何借零散痕迹重建时代现场。
@@ -88,7 +94,9 @@ books:
   - title: 忽必烈的挑战
     author: 杉山正明
     originalTitle: クビライの挑戦
-    status: planned
+    status: in_library
+    slug: hu-bi-lie-de-tiao-zhan
+    path: books/历史世界/中国历史/杉山正明-忽必烈的挑战.md
     reading: optional
     role: 蒙古帝国与欧亚海陆格局的实证重估
     reason: 站在蒙古统治者一侧，看忽必烈如何打通草原、大都、江南财赋与海上交通，为理解多元帝国提供扎实的元史个案。

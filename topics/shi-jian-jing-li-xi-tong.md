@@ -55,14 +55,18 @@ books:
   - title: Sleeping with Your Smartphone
     author: Leslie A. Perlow
     originalTitle: 'Sleeping with Your Smartphone: How to Break the 24/7 Habit and Change the Way You Work'
-    status: planned
+    status: in_library
+    slug: sleeping-with-your-smartphone
+    path: books/自我管理/时间精力/Leslie A. Perlow-Sleeping with Your Smartphone.md
     reading: compare
     role: 团队响应约定
     reason: 用咨询团队轮流离线和每周讨论工作安排的案例，观察随时待命的预期怎样被同事共同改变。
   - title: 四千周
     author: 奥利弗·伯克曼
     originalTitle: 'Four Thousand Weeks: Time Management for Mortals'
-    status: planned
+    status: in_library
+    slug: si-qian-zhou
+    path: books/自我管理/时间精力/奥利弗·伯克曼-四千周.md
     reading: optional
     role: 有价值的事也要取舍
     reason: 当两件事都值得做、日历只容得下一件时，讨论选择带来的损失，以及人为何总想把选择推迟。

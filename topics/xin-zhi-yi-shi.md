@@ -30,7 +30,9 @@ books:
   - title: 脑与意识
     author: 斯坦尼斯拉斯·迪昂
     originalTitle: 'Consciousness and the Brain: Deciphering How the Brain Codes Our Thoughts'
-    status: planned
+    status: in_library
+    slug: nao-yu-yi-shi
+    path: books/思维科学/证据科学/斯坦尼斯拉斯·迪昂-脑与意识.md
     reading: next
     role: 从无意识加工到可报告知觉
     reason: 通过掩蔽刺激与主观报告的对照，说明全球神经工作空间理论如何解释信息何时能被记忆、决策和语言共同调用。
@@ -45,7 +47,9 @@ books:
   - title: 有意识的心灵
     author: 大卫·J.查默斯
     originalTitle: 'The Conscious Mind: In Search of a Fundamental Theory'
-    status: planned
+    status: in_library
+    slug: you-yi-shi-de-xin-ling
+    path: books/人文艺术/人生哲学/大卫·J.查默斯-有意识的心灵.md
     reading: compare
     role: 功能与现象体验的解释缺口
     reason: 追问即使辨别、注意和报告的功能都得到说明，为什么执行这些功能还伴随看见红色这样的体验。

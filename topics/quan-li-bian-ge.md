@@ -30,7 +30,9 @@ books:
   - title: 科层现象
     author: 米歇尔·克罗齐埃
     originalTitle: Le phénomène bureaucratique
-    status: planned
+    status: in_library
+    slug: ke-ceng-xian-xiang
+    path: books/职业组织/权力变革/米歇尔·克罗齐埃-科层现象.md
     reading: compare
     role: 谁掌握例外情况
     reason: 从工厂维修工掌握机器故障处理的个案，看正式规章越严密时，剩余的不确定性怎样成为谈判筹码。

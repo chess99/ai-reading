@@ -39,7 +39,9 @@ books:
   - title: 致美诺伊克斯书
     author: 伊壁鸠鲁
     originalTitle: Ἐπιστολὴ πρὸς Μενοικέα
-    status: planned
+    status: in_library
+    slug: zhi-mei-nuo-yi-ke-si-shu
+    path: books/人文艺术/人生哲学/伊壁鸠鲁-致美诺伊克斯书.md
     reading: compare
     role: 快乐与欲望
     reason: 通过区分欲望的种类，解释为什么值得追求快乐的人有时会主动放弃一次享受。
@@ -70,7 +72,9 @@ books:
   - title: 生活中的意义
     author: 苏珊·沃尔夫
     originalTitle: Meaning in Life and Why It Matters
-    status: planned
+    status: in_library
+    slug: sheng-huo-zhong-de-yi-yi
+    path: books/人文艺术/人生哲学/苏珊·沃尔夫-生活中的意义.md
     reading: compare
     role: 投入对象的价值
     reason: 追问一个人真心热爱的事情，还须具备什么条件，才能给生活带来意义。

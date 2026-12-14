@@ -29,7 +29,9 @@ books:
   - title: 由内而外的教养
     author: 丹尼尔·西格尔,玛丽·哈策尔
     originalTitle: Parenting from the Inside Out
-    status: planned
+    status: in_library
+    slug: you-nei-er-wai-de-jiao-yang
+    path: "books/关系家庭/家庭教育/丹尼尔·西格尔,玛丽·哈策尔-由内而外的教养.md"
     reading: next
     role: 父母发火后的修复
     reason: 从亲子关系的中断与重新连接入手，帮助大人承认自己造成的伤害，听孩子说刚才经历了什么。
@@ -44,7 +46,9 @@ books:
   - title: 暴脾气小孩
     author: 罗斯·格林
     originalTitle: The Explosive Child
-    status: planned
+    status: in_library
+    slug: bao-pi-qi-xiao-hai
+    path: books/关系家庭/家庭教育/罗斯·格林-暴脾气小孩.md
     reading: compare
     role: 反复卡住的具体要求
     reason: 先听孩子说哪一步做不到，再说明大人的顾虑，给总在同一时刻爆发的冲突找一个可试的办法。

@@ -38,14 +38,18 @@ books:
   - title: 持续交付
     author: Jez Humble,David Farley
     originalTitle: 'Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation'
-    status: planned
+    status: in_library
+    slug: chi-xu-jiao-fu
+    path: "books/职业组织/运营流程/Jez Humble,David Farley-持续交付.md"
     reading: next
     role: 建立可重复的发布过程
     reason: 让同一份变更经过构建、自动测试和部署验证，把拖到发布夜才发现的问题提前暴露。
   - title: 加速
     author: 妮科尔·福斯格伦,耶斯·亨布尔,吉恩·金
     originalTitle: Accelerate
-    status: planned
+    status: in_library
+    slug: jia-su
+    path: "books/职业组织/运营流程/妮科尔·福斯格伦,耶斯·亨布尔,吉恩·金-加速.md"
     reading: compare
     role: 同时观察速度与稳定性
     reason: 把部署频率、变更前置时间与变更失败率、恢复时间并读，检查团队加快发布时可靠性怎样变化。

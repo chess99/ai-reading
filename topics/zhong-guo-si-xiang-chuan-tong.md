@@ -28,19 +28,25 @@ books:
     reason: 读《子路》父子相隐一章，看一项被称为“直”的品格怎样因关系而有不同解释。
   - title: 墨子
     author: 墨翟及后学
-    status: planned
+    status: in_library
+    slug: mo-zi
+    path: books/人文艺术/中国哲学/墨翟及后学-墨子.md
     reading: compare
     role: 兼爱的依据
     reason: 〈兼爱〉从家国之间的侵害追问偏爱怎样致乱，也正面回应兼爱能否实行。
   - title: 孟子
     author: 孟轲及其弟子
-    status: planned
+    status: in_library
+    slug: meng-zi
+    path: books/人文艺术/中国哲学/孟轲及其弟子-孟子.md
     reading: next
     role: 善端与扩充
     reason: 《公孙丑上》的孺子入井，指出未经盘算的恻隐如何成为修养的起点。
   - title: 荀子
     author: 荀况
-    status: planned
+    status: in_library
+    slug: xun-zi
+    path: books/人文艺术/中国哲学/荀况-荀子.md
     reading: compare
     role: 人为与礼义
     reason: 并读〈性恶〉和〈礼论〉，看欲望、争夺、师法与学习为何在同一个论证里出现。
@@ -54,32 +60,42 @@ books:
     reason: 选第三十七、五十七章，与荀子并读，观察增加规范和减少干预各自想解决什么。
   - title: 庄子
     author: 庄周及后学
-    status: planned
+    status: in_library
+    slug: zhuang-zi
+    path: books/人文艺术/中国哲学/庄周及后学-庄子.md
     reading: optional
     role: 争论者的立场
     reason: 〈齐物论〉从彼此的是非入手，追问裁决一场争论的人又站在哪里。
   - title: 六祖坛经
     author: 惠能说,门人传录
-    status: planned
+    status: in_library
+    slug: liu-zu-tan-jing
+    path: "books/人文艺术/中国哲学/惠能说,门人传录-六祖坛经.md"
     reading: next
     role: 修行与见性
     reason: 从传本中的偈颂故事读顿悟与修行，观察一部宗门文本怎样叙述传法资格。
   - title: 近思录
     author: 朱熹,吕祖谦编
-    status: planned
+    status: in_library
+    slug: jin-si-lu
+    path: "books/人文艺术/中国哲学/朱熹,吕祖谦编-近思录.md"
     reading: compare
     role: 宋代理学的为学次第
     reason: 选读卷三“致知”，看两位编者怎样用北宋诸家的文字组织穷理工夫。
   - title: 传习录
     author: 王守仁述,门人辑
-    status: planned
+    status: in_library
+    slug: chuan-xi-lu
+    path: "books/人文艺术/中国哲学/王守仁述,门人辑-传习录.md"
     reading: compare
     role: 知行与格物
     reason: 卷上徐爱所录问答，把“知道孝却做不到”变成检验“知”究竟指什么的难题。
   - title: 中国哲学简史
     author: 冯友兰
     originalTitle: A Short History of Chinese Philosophy
-    status: planned
+    status: in_library
+    slug: zhong-guo-zhe-xue-jian-shi
+    path: books/人文艺术/中国哲学/冯友兰-中国哲学简史.md
     reading: reference
     role: 跨时代定位
     reason: 读到佛学进入中国、理学兴起时查对应章，辨清哪些是当时的交锋，哪些是读者做的跨时代比较。

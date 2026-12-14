@@ -27,14 +27,18 @@ books:
   - title: 区分：判断力的社会批判
     author: 皮埃尔·布尔迪厄
     originalTitle: 'La Distinction: Critique sociale du jugement'
-    status: planned
+    status: in_library
+    slug: qu-fen
+    path: books/社会公共/社会理论/皮埃尔·布尔迪厄-区分.md
     reading: compare
     role: 品味的习得与评价权
     reason: 用法国调查中的饮食、音乐与艺术偏好辨认文化资本，解释花费相近的人为什么仍会被评价为“懂行”或“俗气”。
   - title: 礼物的流动
     author: 阎云翔
     originalTitle: 'The Flow of Gifts: Reciprocity and Social Networks in a Chinese Village'
-    status: planned
+    status: in_library
+    slug: li-wu-de-liu-dong
+    path: books/社会公共/社会理论/阎云翔-礼物的流动.md
     reading: compare
     role: 礼物怎样确认关系
     reason: 从下岬村的送礼、收礼和回礼看礼数。礼物的分量要放回双方是什么关系、过去如何往来、日后有何期待才能读懂。

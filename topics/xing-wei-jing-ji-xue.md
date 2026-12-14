@@ -47,7 +47,9 @@ books:
   - title: 道德经济学
     author: 塞缪尔·鲍尔斯
     originalTitle: 'The Moral Economy: Why Good Incentives Are No Substitute for Good Citizens'
-    status: planned
+    status: in_library
+    slug: dao-de-jing-ji-xue
+    path: books/思维科学/行为经济/塞缪尔·鲍尔斯-道德经济学.md
     reading: compare
     role: 奖惩与社会规范
     reason: 比较罚款和奖励传达的不同信号，讨论金钱激励在什么情境下会削弱或加强原有的合作动机。

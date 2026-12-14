@@ -20,42 +20,54 @@ books:
   - title: 你的第一本哲学书
     author: 托马斯·内格尔
     originalTitle: 'What Does It All Mean? A Very Short Introduction to Philosophy'
-    status: planned
+    status: in_library
+    slug: ni-de-di-yi-ben-zhe-xue-shu
+    path: books/人文艺术/人生哲学/托马斯·内格尔-你的第一本哲学书.md
     reading: start
     role: 选问题
     reason: 外部世界、他心、自由意志等短章各自成立，读者可以从自己真有疑问的一章起步。
   - title: 游叙弗伦
     author: 柏拉图
     originalTitle: Εὐθύφρων
-    status: planned
+    status: in_library
+    slug: you-xu-fu-lun
+    path: books/人文艺术/人生哲学/柏拉图-游叙弗伦.md
     reading: next
     role: 学会辨认定义
     reason: 苏格拉底反复追问“虔敬是什么”，让读者看清举出一件虔敬之事和给出判断标准之间的距离。
   - title: 第一哲学沉思集
     author: 勒内·笛卡尔
     originalTitle: Meditationes de prima philosophia
-    status: planned
+    status: in_library
+    slug: di-yi-zhe-xue-chen-si-ji
+    path: books/人文艺术/人生哲学/勒内·笛卡尔-第一哲学沉思集.md
     reading: next
     role: 知识的确定性
     reason: 第一、二沉思从梦境走到正在思考的主体，可以逐步复述哪些信念被悬置、哪一步仍成立。
   - title: 人类理解研究
     author: 大卫·休谟
     originalTitle: An Enquiry concerning Human Understanding
-    status: planned
+    status: in_library
+    slug: ren-lei-li-jie-yan-jiu
+    path: books/人文艺术/人生哲学/大卫·休谟-人类理解研究.md
     reading: compare
     role: 经验推论的依据
     reason: 第四、五节追问为什么见过的事能支持对下一次的期待，并给出习惯的解释。
   - title: 功利主义
     author: 约翰·斯图亚特·穆勒
     originalTitle: Utilitarianism
-    status: planned
+    status: in_library
+    slug: gong-li-zhu-yi
+    path: books/人文艺术/政治哲学/约翰·斯图亚特·穆勒-功利主义.md
     reading: compare
     role: 行动后果与幸福
     reason: 第二章回应对快乐的异议，第五章让功利原则面对正义问题。
   - title: 道德形而上学奠基
     author: 伊曼努尔·康德
     originalTitle: Grundlegung zur Metaphysik der Sitten
-    status: planned
+    status: in_library
+    slug: dao-de-xing-er-shang-xue-dian-ji
+    path: books/人文艺术/人生哲学/伊曼努尔·康德-道德形而上学奠基.md
     reading: compare
     role: 义务与准则
     reason: 借虚假许诺检验一条行动准则能否被所有人采用。

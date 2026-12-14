@@ -29,7 +29,9 @@ books:
   - title: 城市小空间的社会生活
     author: 威廉·H. 怀特
     originalTitle: The Social Life of Small Urban Spaces
-    status: planned
+    status: in_library
+    slug: cheng-shi-xiao-kong-jian-de-she-hui-sheng-huo
+    path: books/社会公共/城市环境/威廉·H. 怀特-城市小空间的社会生活.md
     reading: next
     role: 广场使用的现场观察
     reason: 用定点摄影和人数记录比较纽约广场，看可坐的台阶、临街入口和食物摊点怎样影响人在哪里停留。
@@ -44,7 +46,9 @@ books:
   - title: 都市财富
     author: 约翰·R. 洛根,哈威·L. 莫洛奇
     originalTitle: 'Urban Fortunes: The Political Economy of Place'
-    status: planned
+    status: in_library
+    slug: du-shi-cai-fu
+    path: "books/社会公共/城市环境/约翰·R. 洛根,哈威·L. 莫洛奇-都市财富.md"
     reading: compare
     role: 地方的使用价值与交换价值
     reason: 同一块地既承载邻里往来，也能带来租金和开发收益。两位作者追踪美国地方业主、企业和政界如何围绕土地增值结盟。

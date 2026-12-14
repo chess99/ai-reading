@@ -21,7 +21,9 @@ books:
   - title: 福尔摩斯冒险史
     author: 阿瑟·柯南·道尔
     originalTitle: The Adventures of Sherlock Holmes
-    status: planned
+    status: in_library
+    slug: fu-er-mo-si-mao-xian-shi
+    path: books/人文艺术/文学阅读/阿瑟·柯南·道尔-福尔摩斯冒险史.md
     reading: start
     role: 华生与读者共享的观察位置
     reason: 选《蓝宝石案》。先看华生和福尔摩斯面对同一顶旧帽子各自注意到什么，再分辨哪些判断能由随后的访问证实。
@@ -36,28 +38,36 @@ books:
   - title: 点与线
     author: 松本清张
     originalTitle: 点と線
-    status: planned
+    status: in_library
+    slug: dian-yu-xian
+    path: books/人文艺术/文学阅读/松本清张-点与线.md
     reading: compare
     role: 时刻表与目击窗口
     reason: 把列车时刻、站台视线和目击者的说法分开画，再核对三者究竟支持了哪一个判断。
   - title: 罗杰疑案
     author: 阿加莎·克里斯蒂
     originalTitle: The Murder of Roger Ackroyd
-    status: planned
+    status: in_library
+    slug: luo-jie-yi-an
+    path: books/人文艺术/文学阅读/阿加莎·克里斯蒂-罗杰疑案.md
     reading: compare
     role: 案情记录的措辞
     reason: 读过结局后回查一个傍晚的记录，逐句分辨文字明说的事和自己顺着语气补全的事。
   - title: 嫌疑人X的献身
     author: 东野圭吾
     originalTitle: 容疑者Xの献身
-    status: planned
+    status: in_library
+    slug: xian-yi-ren-x-de-xian-shen
+    path: books/人文艺术/文学阅读/东野圭吾-嫌疑人X的献身.md
     reading: compare
     role: 读者先知情的悬念
     reason: 开篇已经让读者目睹一部分事件。留意后续调查提出的问题，读者起初确信自己知道什么，会直接影响他愿意查什么。
   - title: 三口棺材
     author: 约翰·狄克森·卡尔
     originalTitle: The Hollow Man
-    status: planned
+    status: in_library
+    slug: san-kou-guan-cai
+    path: books/人文艺术/文学阅读/约翰·狄克森·卡尔-三口棺材.md
     reading: optional
     role: 不可能现场与密室讲义
     reason: 先按现场描写读故事，读到费尔博士谈密室时，再核对自己曾经默许了哪些空间条件。
