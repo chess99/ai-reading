@@ -64,11 +64,11 @@ books:
     role: 抵押品与批发融资挤兑
     reason: 从回购交易说明，出资方提高抵押要求或拒绝续借时，依赖短期融资的机构怎样突然失去资金。
   - title: 疯狂、惊恐和崩溃
-    author: 查尔斯·P. 金德尔伯格
+    author: 查尔斯·P. 金德尔伯格,罗伯特·阿利伯
     originalTitle: 'Manias, Panics, and Crashes: A History of Financial Crises'
     status: in_library
     slug: feng-kuang-jing-kong-he-beng-kui
-    path: books/金钱投资/宏观周期/查尔斯·P. 金德尔伯格-疯狂、惊恐和崩溃.md
+    path: books/金钱投资/宏观周期/查尔斯·P. 金德尔伯格,罗伯特·阿利伯-疯狂、惊恐和崩溃.md
     reading: reference
     role: 跨危机的历史比较
     reason: 按信用扩张、恐慌传染和最后贷款人回查不同时期的事件，可以辨认相似过程在哪一步出现了不同结局。

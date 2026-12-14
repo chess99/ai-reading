@@ -18,11 +18,11 @@ related:
 date: '2026-12-01'
 books:
   - title: 电影艺术：形式与风格
-    author: 大卫·波德维尔,克里斯汀·汤普森,杰夫·史密斯
+    author: 大卫·波德维尔,克里斯汀·汤普森
     originalTitle: 'Film Art: An Introduction'
     status: in_library
     slug: dian-ying-yi-shu
-    path: "books/人文艺术/艺术美学/大卫·波德维尔,克里斯汀·汤普森,杰夫·史密斯-电影艺术.md"
+    path: "books/人文艺术/艺术美学/大卫·波德维尔,克里斯汀·汤普森-电影艺术.md"
     reading: start
     role: 描述一场戏
     reason: 先读场面调度、摄影或剪辑中的一节，给能够在画面上指出来的选择命名。

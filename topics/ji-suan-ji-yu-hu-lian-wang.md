@@ -36,11 +36,11 @@ books:
     role: 字符怎样成为可存取的位
     reason: 选读编码、逻辑和存储部分，解释屏幕上一个可辨认的字符怎样表示为机器可复制、比较与传输的数据。
   - title: 操作系统导论
-    author: Remzi H. Arpaci-Dusseau,Andrea C. Arpaci-Dusseau
+    author: 雷姆兹·H. 阿帕希-杜塞尔,安德莉亚·C. 阿帕希-杜塞尔
     originalTitle: 'Operating Systems: Three Easy Pieces'
     status: in_library
     slug: cao-zuo-xi-tong-dao-lun
-    path: "books/科技媒介/信息网络/Remzi H. Arpaci-Dusseau,Andrea C. Arpaci-Dusseau-操作系统导论.md"
+    path: "books/科技媒介/信息网络/雷姆兹·H. 阿帕希-杜塞尔,安德莉亚·C. 阿帕希-杜塞尔-操作系统导论.md"
     reading: reference
     role: 进程、内存与持久化
     reason: 遇到“程序退出后草稿还在不在”时查进程、地址空间与文件章节，分清暂存在内存与写入持久存储。

@@ -1,7 +1,7 @@
 ---
 slug: xin-li-zhi-liao-da-bian-lun
 title: 心理治疗大辩论
-author: "Bruce E. Wampold,Zac E. Imel"
+author: "布鲁斯·E. 瓦姆波尔德,扎克·E. 艾梅尔"
 tags: [心理治疗, 临床心理学, 元分析, 循证实践, 情境模型]
 date: "2026-12-12"
 shareDescription: 主流心理疗法疗效难分伯仲，真正拉开患者康复差距的是治疗师本人。
