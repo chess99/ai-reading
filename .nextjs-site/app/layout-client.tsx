@@ -48,7 +48,7 @@ export default function LayoutClient({ children }: LayoutClientProps) {
           title,
           text: document.querySelector<HTMLMetaElement>('meta[property="og:description"]')?.content,
           url,
-          includeTitleInText: true,
+          shareAsLink: true,
           eventAction: 'share_book',
           eventLabel: mainRef.current?.querySelector('h1')?.textContent?.trim(),
         };

@@ -84,7 +84,7 @@ export default function BookPageClient({ children, bookSlug, bookTitle, bookAuth
                       title: bookShareTitle,
                       text: bookShareDescription,
                       url: pageUrl,
-                      includeTitleInText: true,
+                      shareAsLink: true,
                       eventAction: 'share_book',
                       eventLabel: bookTitle,
                     }}

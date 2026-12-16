@@ -3,15 +3,7 @@
 import { useState } from 'react';
 import { trackEvent } from '@/lib/analytics';
 import { ShareIcon } from '@/components/Icons';
-
-export interface ShareConfig {
-  title?: string;
-  text?: string;
-  url?: string;
-  includeTitleInText?: boolean;
-  eventAction: string;
-  eventLabel?: string;
-}
+import { getSharePayload, type ShareConfig } from '@/lib/share';
 
 export type ShareConfigSource = ShareConfig | (() => ShareConfig | undefined);
 
@@ -36,22 +28,14 @@ export default function ShareButton({
     const config = typeof shareConfig === 'function' ? shareConfig() : shareConfig;
     if (!config) return;
 
-    const url = config.url || window.location.href;
-    const text = config.includeTitleInText
-      ? [config.title, config.text].filter(Boolean).join('\n')
-      : config.text;
-    const shareData = {
-      title: config.title,
-      text,
-      url,
-    };
+    const { shareData, clipboardText } = getSharePayload(config, window.location.href);
 
     try {
       if (typeof navigator !== 'undefined' && navigator.share) {
         await navigator.share(shareData);
       } else if (typeof navigator !== 'undefined' && navigator.clipboard) {
-        await navigator.clipboard.writeText(config.includeTitleInText ? [text, url].filter(Boolean).join('\n') : url);
-        setCopied(config.includeTitleInText ? '分享内容已复制' : '链接已复制');
+        await navigator.clipboard.writeText(clipboardText);
+        setCopied(clipboardText === shareData.url ? '链接已复制' : '分享内容已复制');
         window.setTimeout(() => setCopied(null), 1800);
       }
       trackEvent('share', config.eventAction, config.eventLabel || config.title);
