@@ -25,7 +25,7 @@ test('home tracker records one delayed viewport impression and delegated clicks'
 });
 
 test('home wraps every decision module in analytics boundaries', () => {
-  for (const module of ['continue', 'intro', 'search', 'latest']) {
+  for (const module of ['continue', 'intro', 'search', 'topics', 'library', 'latest']) {
     assert.match(homeSource, new RegExp(`module="${module}"`));
   }
   assert.match(homeSource, /<HomeIntro\b/);

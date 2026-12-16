@@ -3,6 +3,6 @@ export function navigationCurrent(pathname: string, href: string): 'page' | 'loc
   const path = pathname.replace(/\/$/, '') || '/';
   if (path === href) return 'page';
   if (path.startsWith('/topics/') && href === '/topics') return 'location';
-  if (path.startsWith('/books/') && href === '/library') return 'location';
+  if ((path.startsWith('/books/') || path.startsWith('/library/')) && href === '/library') return 'location';
   if (['/about', '/listen', '/request-book'].includes(path) && href === '/settings') return 'location';
 }

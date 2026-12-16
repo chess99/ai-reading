@@ -268,7 +268,7 @@ export function buildRss({ title, description, feedUrl, siteUrl = DEFAULT_SITE_U
 function buildOpml({ siteUrl, categories }) {
   const categoryOutlines = categories.map(category => {
     const slug = slugifyFeedName(category);
-    return `      <outline type="rss" text="${escapeXml(category)}" title="${escapeXml(category)}" xmlUrl="${escapeXml(`${siteUrl}/feeds/categories/${slug}.xml`)}" htmlUrl="${escapeXml(`${siteUrl}/library/`)}" />`;
+    return `      <outline type="rss" text="${escapeXml(category)}" title="${escapeXml(category)}" xmlUrl="${escapeXml(`${siteUrl}/feeds/categories/${slug}.xml`)}" htmlUrl="${escapeXml(`${siteUrl}/library/${slug}/`)}" />`;
   }).join('\n');
 
   return [

@@ -11,6 +11,7 @@ import { getAllBookMetas, getBooksByCategory, getBookDetailBySlug, getBookTitleT
 import 'highlight.js/styles/atom-one-dark.css';
 import 'katex/dist/katex.min.css';
 import BookPageClient from './page-client';
+import { bookSeo } from '@/lib/book-seo';
 import { BASE_URL } from '@/lib/config';
 import { BRAND_NAME } from '@/lib/brand';
 import { getWereadUrlForBook } from '@/lib/external-links';
@@ -67,11 +68,12 @@ export async function generateMetadata({ params }: BookPageProps) {
   }
 
   const pageUrl = `${BASE_URL}/books/${slug}/`;
-  const description = getBookShareDescription(book);
+  const { headline, description } = bookSeo(book);
+  const shareDescription = getBookShareDescription(book);
   const shareTitle = getBookShareTitle(book);
 
   return {
-    title: `《${book.title}》书籍解读：核心观点与读书笔记 | ${BRAND_NAME}`,
+    title: `${headline} | ${BRAND_NAME}`,
     description,
     other: { 'ai-reading-content': getContentVersion(`/books/${slug}/`) },
     keywords: [book.title, book.author, '书籍解读', '读书笔记', '核心观点', book.category, ...book.tags],
@@ -80,7 +82,7 @@ export async function generateMetadata({ params }: BookPageProps) {
     },
     openGraph: {
       title: shareTitle,
-      description,
+      description: shareDescription,
       url: pageUrl,
       type: 'article',
       locale: 'zh_CN',
@@ -97,7 +99,7 @@ export async function generateMetadata({ params }: BookPageProps) {
     twitter: {
       card: 'summary',
       title: shareTitle,
-      description,
+      description: shareDescription,
       images: [`${BASE_URL}/share-image.png?v=5`],
     },
   };
@@ -143,8 +145,7 @@ export default async function BookPage({ params }: BookPageProps) {
       },
       {
         '@type': 'Article',
-        headline: `《${book.title}》书籍解读：核心观点与读书笔记`,
-        description: getBookShareDescription(book),
+        ...bookSeo(book),
         url: pageUrl,
         inLanguage: 'zh-CN',
         datePublished: new Date(book.addedAt).toISOString(),

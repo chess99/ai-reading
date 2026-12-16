@@ -5,11 +5,12 @@ import { getNextBeijingMidnight, selectRecentBookCandidates, selectRecentBooks }
 const now = Date.parse('2026-10-29T04:00:00Z');
 const book = (slug, date) => ({ slug, addedAt: Date.parse(date), title: slug });
 
-test('recent updates include every book in the window without a count limit', () => {
+test('recent updates cap large batches in the HTML and client payload', () => {
   const recent = Array.from({ length: 40 }, (_, index) => book(`recent-${index}`, '2026-10-28'));
   const result = selectRecentBooks([...recent, book('older', '2026-09-29')], now);
-  assert.equal(result.length, 40);
-  assert.deepEqual(new Set(result.map(item => item.slug)), new Set(recent.map(item => item.slug)));
+  assert.equal(result.length, 12);
+  assert.deepEqual(selectRecentBookCandidates(recent, now), result);
+  assert.deepEqual(selectRecentBooks(recent.reverse(), now), result);
 });
 
 test('a short recent list is not padded with older books', () => {

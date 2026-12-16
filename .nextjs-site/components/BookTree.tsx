@@ -1,5 +1,6 @@
 'use client';
 
+import { shelfHref } from '@/lib/library-shelves';
 import { trackShelfStep } from '@/lib/analytics';
 import FulltextSearchLink from '@/components/FulltextSearchLink';
 
@@ -14,7 +15,6 @@ interface BookTreeProps {
   allBooks?: BookMeta[];
   onBookClick?: () => void;
   showFilterInput?: boolean;
-  selectedShelf?: string;
   scope?: 'library' | 'sidebar';
 }
 
@@ -45,7 +45,7 @@ function findCategoryPathsInTree(
   return null;
 }
 
-export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick, showFilterInput = false, selectedShelf, scope = 'library' }: BookTreeProps) {
+export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick, showFilterInput = false, scope = 'library' }: BookTreeProps) {
   const pathname = usePathname();
   const [expandedCategories, setExpandedCategories] = useState<Set<string>>(() => new Set(rememberedExpandedCategories));
   const [composing, setComposing] = useState(false);
@@ -176,22 +176,6 @@ export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick,
     return () => window.clearTimeout(scrollTimer);
   }, [pathname, bookTree, allBooks, filterKeyword]);
 
-  useEffect(() => {
-    if (!selectedShelf) return;
-    setFilterKeyword('');
-    const parents = selectedShelf.split('/');
-    setExpandedCategories(previous => {
-      const next = new Set(previous);
-      parents.forEach((_, i) => next.add(parents.slice(0, i + 1).join('/')));
-      return next;
-    });
-    const frame = requestAnimationFrame(() => {
-      listRef.current?.querySelector<HTMLElement>(`[data-shelf="${CSS.escape(selectedShelf)}"]`)
-        ?.scrollIntoView({ block: 'start' });
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [selectedShelf]);
-
   const toggleCategory = (categoryPath: string) => {
     const next = new Set(expandedCategories);
     if (next.has(categoryPath)) next.delete(categoryPath);
@@ -207,17 +191,24 @@ export default function BookTree({ bookTree, allBooks = emptyBooks, onBookClick,
     if (node.type === 'category') {
       return (
         <div key={currentPath}>
-          <button
-            data-shelf={currentPath}
-            onClick={() => toggleCategory(currentPath)}
-            aria-expanded={isExpanded}
-            className="book-tree-category w-full flex items-center gap-2 px-2 py-1.5 text-sm hover:bg-stone-100 rounded-md transition-colors"
-            style={{ paddingLeft: `${8 + indent}px` }}
-          >
-            <ChevronRightIcon className={`w-3.5 h-3.5 text-stone-500 transition-transform ${isExpanded ? 'rotate-90' : ''}`} />
-            <span className="font-semibold text-stone-900">{node.name}</span>
-            <span className="ml-auto text-xs text-stone-400 tabular-nums">{bookCounts.get(currentPath) ?? 0}</span>
-          </button>
+          <div className="flex items-center">
+            <button
+              onClick={() => toggleCategory(currentPath)}
+              aria-expanded={isExpanded}
+              className="book-tree-category w-full flex items-center gap-2 px-2 py-1.5 text-sm hover:bg-stone-100 rounded-md transition-colors"
+              style={{ paddingLeft: `${8 + indent}px` }}
+            >
+              <ChevronRightIcon className={`w-3.5 h-3.5 text-stone-500 transition-transform ${isExpanded ? 'rotate-90' : ''}`} />
+              <span className="font-semibold text-stone-900">{node.name}</span>
+              <span className="ml-auto text-xs text-stone-400 tabular-nums">{bookCounts.get(currentPath) ?? 0}</span>
+            </button>
+            {scope === 'library' && level === 0 && (
+              <Link href={shelfHref(node.path)} prefetch={false} aria-label={`浏览${node.name}书架`}
+                className="inline-flex min-h-11 shrink-0 items-center gap-1 px-2 text-xs text-brand hover:underline">
+                全部<ChevronRightIcon className="size-3" />
+              </Link>
+            )}
+          </div>
           {isExpanded && node.children && (
             <div className="space-y-0.5">
               {node.children.map(child => renderNode(child, currentPath, level + 1))}

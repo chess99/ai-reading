@@ -144,6 +144,7 @@ books:
   assert.match(mainFeed, /<atom:link href="https:\/\/read\.cearl\.cc\/feed\.xml" rel="self" type="application\/rss\+xml"/);
 
   assert.match(opml, /feeds\/categories\/ke-ji-mei-jie\.xml/);
+  assert.ok(opml.includes('htmlUrl="https://read.cearl.cc/library/ke-ji-mei-jie/"'));
   assert.match(opml, /feeds\/topics\.xml/);
 });
 
