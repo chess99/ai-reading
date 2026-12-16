@@ -18,8 +18,17 @@ import { TOPIC_MODE_LABELS } from '@/lib/topic-discovery';
 import { remarkTopicBookLinks } from '@/lib/topic-book-links';
 import { rehypeSearchAnchors } from '@/lib/search-anchors.mjs';
 import SearchHighlights from '@/components/SearchHighlights';
-import { getAllTopicRouteSlugs, getTopicDetailBySlug, getTopicLegacyRoute, getRelatedTopics } from '@/lib/topics';
+import { type TopicDetail, getAllTopicRouteSlugs, getTopicDetailBySlug, getTopicLegacyRoute, getRelatedTopics } from '@/lib/topics';
 import { getContentVersion } from '@/lib/build-info';
+
+function topicSeo(topic: TopicDetail) {
+  const headline = `${topic.title} · ${topic.bookCount} 本推荐书目`;
+  const starters = topic.books.filter(book => book.reading === 'start').slice(0, 2);
+  const suggested = starters.map(book => `《${book.title}》`).join('、');
+  const description = suggested ? `${topic.description}从${suggested}读起。` : topic.description;
+  return { headline, description };
+}
+
 interface TopicPageProps { params: Promise<{ slug: string }>; }
 export async function generateStaticParams() { return getAllTopicRouteSlugs().map(slug => ({ slug })); }
 export async function generateMetadata({ params }: TopicPageProps): Promise<Metadata> {
@@ -33,8 +42,10 @@ export async function generateMetadata({ params }: TopicPageProps): Promise<Meta
   const topic = getTopicDetailBySlug(slug);
   if (!topic) return { title: `主题未找到 - ${BRAND_NAME}` };
   const url = `${BASE_URL}/topics/${topic.slug}/`;
-  return { title: `${topic.title} | ${BRAND_NAME}`, description: topic.description,
+  const { headline, description } = topicSeo(topic);
+  return { title: `${headline} | ${BRAND_NAME}`, description,
     other: { 'ai-reading-content': getContentVersion(`/topics/${topic.slug}/`) },
+    twitter: { card: 'summary', title: topic.title, description: topic.description, images: [`${BASE_URL}/share-image.png?v=5`] },
     keywords: [topic.title, '主题阅读', ...topic.tags], alternates: { canonical: url },
     openGraph: { title: topic.title, description: topic.description, url, type: 'article', locale: 'zh_CN', siteName: BRAND_NAME,
       images: [{ url: `${BASE_URL}/share-image.png?v=5`, width: 512, height: 512, alt: topic.title }] } };
@@ -74,8 +85,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: topic.title,
-    description: topic.description,
+    ...topicSeo(topic),
     url,
     inLanguage: 'zh-CN',
     dateModified: topic.date,

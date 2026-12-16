@@ -11,15 +11,10 @@ export default function HomeIntro({ randomBooks = [] }: HomeIntroProps) {
   return (
     <header className="page-heading">
       <div className="min-w-0">
-        <p className="text-2xl font-black tracking-tight leading-tight text-stone-950 md:hidden">
-          {BRAND_NAME}
-        </p>
-        <h1 className="mt-1.5 text-sm leading-6 text-stone-600 md:mt-0 md:text-3xl md:font-black md:tracking-tight md:leading-tight md:text-stone-950">
-          书籍解读与主题阅读
+        <h1 className="text-2xl leading-tight font-black tracking-tight text-stone-950 md:text-3xl">
+          {BRAND_NAME}{' '}<span className="ml-1 inline-block text-sm font-medium tracking-normal text-stone-600 md:text-lg">书籍解读与主题阅读</span>
         </h1>
-        <p className="hidden page-description md:block">
-          用于选书、复盘与主题学习
-        </p>
+        <p className="page-description">快速了解一本书的核心观点，或围绕一个问题对照几本书的不同看法。</p>
       </div>
 
       <Link

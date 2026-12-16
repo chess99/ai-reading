@@ -3,6 +3,7 @@ interface DatedBook {
   addedAt: number;
 }
 
+export const RECENT_BOOK_LIMIT: number;
 export const RECENT_BOOK_DAYS: number;
 export const RECENT_BOOK_FALLBACK_COUNT: number;
 

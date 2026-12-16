@@ -9,6 +9,7 @@ export interface BookFrontmatter {
   tags?: string[];
   date?: string;
   shareDescription?: string;
+  seoDescription?: string;
 }
 
 export interface BookMeta {
@@ -23,6 +24,7 @@ export interface BookMeta {
 
 export interface BookDetail extends BookMeta {
   shareDescription?: string;
+  seoDescription?: string;
   content: string;
   filePath: string;
 }
@@ -108,6 +110,9 @@ function loadBookDetails(): BookDetail[] {
           categoryPath,
           tags: frontmatter.tags || [],
           addedAt,
+          seoDescription: typeof frontmatter.seoDescription === 'string'
+            ? frontmatter.seoDescription.trim() || undefined
+            : undefined,
           shareDescription: typeof frontmatter.shareDescription === 'string'
             ? frontmatter.shareDescription.trim() || undefined
             : undefined,

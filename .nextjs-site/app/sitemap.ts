@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { getAllBookMetas } from '@/lib/books';
 import { getAllTopicMetas } from '@/lib/topics';
+import { shelfSlugs } from '@/lib/library-shelves';
 import { BASE_URL } from '@/lib/config';
 
 export const dynamic = 'force-static';
@@ -30,12 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 1.0,
     },
-    {
-      url: `${BASE_URL}/search/`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
+    ...Array.from(shelfSlugs.values(), slug => ({ url: `${BASE_URL}/library/${slug}/` })),
     {
       url: `${BASE_URL}/library/`,
       lastModified: new Date(),

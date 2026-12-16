@@ -11,6 +11,7 @@ import { navigationCurrent } from '../lib/navigation-section.ts';
 test('primary navigation distinguishes a tab from pages inside that section', () => {
   assert.equal(navigationCurrent('/', '/'), 'page');
   assert.equal(navigationCurrent('/library/', '/library'), 'page');
+  assert.equal(navigationCurrent('/library/ke-ji-mei-jie/', '/library'), 'location');
   assert.equal(navigationCurrent('/topics/example/', '/topics'), 'location');
   assert.equal(navigationCurrent('/books/example/', '/library'), 'location');
   assert.equal(navigationCurrent('/request-book/', '/settings'), 'location');

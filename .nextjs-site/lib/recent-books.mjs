@@ -2,6 +2,7 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 
 export const RECENT_BOOK_DAYS = 30;
+export const RECENT_BOOK_LIMIT = 12;
 export const RECENT_BOOK_FALLBACK_COUNT = 8;
 
 function beijingDay(timestamp) {
@@ -22,27 +23,13 @@ export function selectRecentBooks(books, now = Date.now()) {
   const recentBooks = availableBooks.filter(book => beijingDay(book.addedAt) >= earliestDay);
 
   return recentBooks.length > 0
-    ? recentBooks
+    ? recentBooks.slice(0, RECENT_BOOK_LIMIT)
     : availableBooks.slice(0, RECENT_BOOK_FALLBACK_COUNT);
 }
 
 export function selectRecentBookCandidates(books, now = Date.now()) {
-  const today = beijingDay(now);
-  const earliestDay = today - RECENT_BOOK_DAYS + 1;
-  const availableBooks = getAvailableSortedBooks(books, now);
-  const recentBooks = availableBooks.filter(book => beijingDay(book.addedAt) >= earliestDay);
-  const fallbackBooks = availableBooks.slice(0, RECENT_BOOK_FALLBACK_COUNT);
-  const seen = new Set(recentBooks.map(book => book.slug));
-  const candidates = [...recentBooks];
-
-  for (const book of fallbackBooks) {
-    if (!seen.has(book.slug)) {
-      seen.add(book.slug);
-      candidates.push(book);
-    }
-  }
-
-  return candidates;
+  // 时间窗口只会向后移动，只需保留展示上限和空窗回退所需的书目。
+  return getAvailableSortedBooks(books, now).slice(0, Math.max(RECENT_BOOK_LIMIT, RECENT_BOOK_FALLBACK_COUNT));
 }
 
 export function getNextBeijingMidnight(now) {

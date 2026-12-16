@@ -13,7 +13,7 @@ const verificationSource = readFileSync(
   'utf8',
 ).trim();
 
-test('home prioritizes return tasks and recent content without duplicating discovery sections', () => {
+test('home places reading history and search before topics, shelves and recent updates', () => {
   const continueIndex = homeSource.indexOf('<ContinueReading />');
   const introIndex = homeSource.indexOf('<HomeIntro');
   const searchIndex = homeSource.indexOf('<SearchBar');
@@ -21,15 +21,16 @@ test('home prioritizes return tasks and recent content without duplicating disco
 
   assert.notEqual(introIndex, -1, 'Home page should include the positioning intro.');
   assert.ok(introIndex < continueIndex && continueIndex < searchIndex, 'Returning readers can resume directly below the masthead.');
-  assert.ok(searchIndex < newBooksIndex, 'Search should appear before discovery modules.');
-  assert.doesNotMatch(homeSource, /<TopicReading/, 'Topic cards should live on the dedicated topics page.');
-  assert.doesNotMatch(homeSource, /按分类浏览全部书籍/, 'The home page should not duplicate the library entry.');
+  const topicsIndex = homeSource.indexOf('module="topics"');
+  const libraryIndex = homeSource.indexOf('module="library"');
+  assert.ok(searchIndex < topicsIndex && topicsIndex < libraryIndex && libraryIndex < newBooksIndex);
 });
 
 test('home masthead identifies the reading formats without duplicating desktop header links', () => {
   assert.match(introSource, /BRAND_NAME/);
   assert.match(introSource, /书籍解读与主题阅读/);
-  assert.match(introSource, /用于选书、复盘与主题学习/);
+  assert.match(introSource, /<h1[^>]*>[\s\S]*?\{BRAND_NAME\}[\s\S]*?书籍解读与主题阅读[\s\S]*?<\/h1>/);
+  assert.match(introSource, /<p className="page-description">/);
   assert.doesNotMatch(introSource, /浏览主题阅读/);
   assert.doesNotMatch(introSource, /进入书库/);
   assert.match(homeSource, /<HomeModuleAnalytics module="search" className="md:hidden">/);

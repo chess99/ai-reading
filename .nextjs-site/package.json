@@ -10,6 +10,7 @@
     "feeds:generate": "node scripts/generate-feeds.mjs",
     "weread:fetch": "node scripts/fetch-weread-links.mjs",
     "test": "node --test tests/*.test.mjs",
+    "test:static": "node scripts/check-static-discovery.mjs",
     "test:search-index": "node scripts/check-search-index.mjs",
     "lint": "next lint"
   },

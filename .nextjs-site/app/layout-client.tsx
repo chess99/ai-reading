@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { BRAND_NAME } from '@/lib/brand';
 import Header from '@/components/Header';
 import Sidebar from '@/components/Sidebar';
 import BottomNav from '@/components/BottomNav';
@@ -235,7 +237,7 @@ export default function LayoutClient({ children }: LayoutClientProps) {
     }
 
     setDetailTitle(mainRef.current?.querySelector('h1')?.textContent?.trim() ?? '');
-    setDetailDescription(document.querySelector<HTMLMetaElement>('meta[name="description"]')?.content ?? '');
+    setDetailDescription(document.querySelector<HTMLMetaElement>('meta[property="og:description"]')?.content ?? '');
   }, [showBackHeader, pathname, children]);
 
   return (
@@ -272,6 +274,19 @@ export default function LayoutClient({ children }: LayoutClientProps) {
           <BookTocProvider value={bookTocValue}>
             {children}
           </BookTocProvider>
+          <footer data-pagefind-ignore className="mx-4 border-t border-(--color-border) py-6 text-sm text-stone-500 md:mx-8">
+            <div className="page-content-6xl flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+              <div className="flex flex-wrap items-center gap-x-3">
+                <Link href="/" className="inline-flex min-h-11 items-center font-bold text-stone-900 hover:text-brand">{BRAND_NAME}</Link>
+                <span>书籍解读与主题阅读</span>
+              </div>
+              <nav aria-label="页脚导航" className="flex gap-6">
+                <Link href="/topics/" className="py-3 hover:text-brand">主题阅读</Link>
+                <Link href="/library/" className="py-3 hover:text-brand">书库</Link>
+                <Link href="/about/" className="py-3 hover:text-brand">关于</Link>
+              </nav>
+            </div>
+          </footer>
         </main>
       </div>
 

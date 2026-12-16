@@ -8,6 +8,7 @@ import { BRAND_NAME } from '@/lib/brand';
 export const metadata: Metadata = {
   title: `全文搜索 | ${BRAND_NAME}`,
   description: `在${BRAND_NAME}的全部书籍解读和读书笔记中搜索关键词、作者、书名、分类与核心观点。`,
+  robots: { index: false, follow: true },
   alternates: {
     canonical: `${BASE_URL}/search/`,
   },

@@ -1,13 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
+import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useState } from 'react';
 import PageHeading from '@/components/PageHeading';
 import BookTree from '@/components/BookTree';
 import FulltextSearchLink from '@/components/FulltextSearchLink';
 import { trackShelfStep } from '@/lib/analytics';
-import { CloseIcon, GridIcon, ListIcon, SearchIcon } from '@/components/Icons';
+import { ChevronRightIcon, CloseIcon, GridIcon, ListIcon, SearchIcon } from '@/components/Icons';
 import { useMediaQuery } from '@/hooks/use-media-query';
 import type { BookTreeNode } from '@/lib/books';
 import { indexShelves, shelfHref } from '@/lib/library-shelves';
@@ -22,12 +22,13 @@ const LIBRARY_VIEW_STORAGE_KEY = 'ai-reading:library-view';
 
 export default function LibraryClient({ bookTree, bookCount }: LibraryClientProps) {
   const wide = useMediaQuery('(min-width: 1024px)');
-  const params = useSearchParams();
+  const router = useRouter();
   const { books, shelves, bookShelfNames } = useMemo(() => indexShelves(bookTree), [bookTree]);
-  const requested = params.get('category') ?? '';
-  const selected = shelves.has(requested) ? requested : '';
-  const [selectedCategory, setSelectedCategory] = useState(selected);
-  useEffect(() => { setSelectedCategory(selected); }, [selected]);
+  const [selectedCategory, setSelectedCategory] = useState('');
+  useEffect(() => {
+    const category = new URLSearchParams(window.location.search).get('category');
+    if (category && shelves.has(category)) router.replace(shelfHref(category));
+  }, [router, shelves]);
   const current = selectedCategory || bookTree[0]?.path || '';
   const [composing, setComposing] = useState(false);
   const [keyword, setKeyword] = useState('');
@@ -57,7 +58,6 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
   function selectShelf(path: string) {
     setKeyword('');
     setSelectedCategory(path);
-    window.history.replaceState(window.history.state, '', shelfHref(path));
     const main = document.querySelector<HTMLElement>('main.overflow-auto');
     if (main && main.scrollTop > 120) {
       main.scrollTo({ top: 0, behavior: 'auto' });
@@ -67,17 +67,17 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
   function shelfLink(node: BookTreeNode) {
     const active = node.path === current && !query;
     return (
-      <Link href={shelfHref(node.path)} prefetch={false} replace scroll={false}
-        onClick={event => {
-          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-          event.preventDefault();
-          selectShelf(node.path);
-        }}
-        aria-current={active ? 'page' : undefined}
-        className={`flex min-h-10 items-center justify-between gap-2 rounded-md px-3 text-sm transition-colors hover:bg-stone-100 ${active ? 'bg-brand/10 font-bold text-brand' : 'text-stone-700'}`}>
-        <span className="min-w-0 truncate">{node.name}</span>
-        <span className="shrink-0 text-xs tabular-nums text-stone-500">{shelves.get(node.path)?.length}</span>
-      </Link>
+      <div className="flex items-center gap-1">
+        <button type="button" onClick={() => selectShelf(node.path)} aria-pressed={active}
+          className={`flex min-h-10 min-w-0 flex-1 items-center justify-between gap-2 rounded-md px-3 text-sm transition-colors hover:bg-stone-100 ${active ? 'bg-brand/10 font-bold text-brand' : 'text-stone-700'}`}>
+          <span className="truncate">{node.name}</span>
+          <span className="text-xs tabular-nums text-stone-500">{shelves.get(node.path)?.length}</span>
+        </button>
+        <Link href={shelfHref(node.path)} aria-label={`浏览${node.name}书架`} prefetch={false}
+          className="inline-flex size-9 shrink-0 items-center justify-center rounded-md text-stone-500 hover:bg-stone-100 hover:text-brand">
+          <ChevronRightIcon className="size-4" />
+        </Link>
+      </div>
     );
   }
 
@@ -221,7 +221,7 @@ export default function LibraryClient({ bookTree, bookCount }: LibraryClientProp
           </div>
         ) : (
           <div className="library-shelves">
-            <BookTree bookTree={bookTree} showFilterInput selectedShelf={selected} />
+            <BookTree bookTree={bookTree} showFilterInput />
           </div>
         )}
       </div>
