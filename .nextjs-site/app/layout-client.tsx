@@ -274,16 +274,17 @@ export default function LayoutClient({ children }: LayoutClientProps) {
           <BookTocProvider value={bookTocValue}>
             {children}
           </BookTocProvider>
-          <footer data-pagefind-ignore className="mx-4 border-t border-(--color-border) py-6 text-sm text-stone-500 md:mx-8">
-            <div className="page-content-6xl flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
-              <div className="flex flex-wrap items-center gap-x-3">
-                <Link href="/" className="inline-flex min-h-11 items-center font-bold text-stone-900 hover:text-brand">{BRAND_NAME}</Link>
-                <span>书籍解读与主题阅读</span>
+          <footer data-pagefind-ignore className="mx-4 border-t border-(--color-border) py-5 text-xs text-stone-500 md:mx-8 md:py-6 md:text-sm">
+            <div className="page-content-6xl flex flex-wrap items-center justify-between gap-x-6 gap-y-1">
+              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5">
+                <Link href="/" className="inline-flex min-h-10 items-center font-bold text-stone-900 hover:text-brand">{BRAND_NAME}</Link>
+                <span aria-hidden="true" className="text-stone-300">·</span>
+                <span>基于完整原书整理与人工校审</span>
               </div>
-              <nav aria-label="页脚导航" className="flex gap-6">
-                <Link href="/topics/" className="py-3 hover:text-brand">主题阅读</Link>
-                <Link href="/library/" className="py-3 hover:text-brand">书库</Link>
-                <Link href="/about/" className="py-3 hover:text-brand">关于</Link>
+              <nav aria-label="页脚导航" className="flex items-center gap-5 md:gap-6">
+                <Link href="/topics/" className="py-2.5 transition-colors hover:text-brand md:py-3">主题阅读</Link>
+                <Link href="/library/" className="py-2.5 transition-colors hover:text-brand md:py-3">书库</Link>
+                <Link href="/about/" className="py-2.5 transition-colors hover:text-brand md:py-3">关于</Link>
               </nav>
             </div>
           </footer>

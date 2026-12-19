@@ -32,7 +32,6 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
   const router = useRouter();
   const pathname = usePathname();
   const searchCurrent = navigationCurrent(pathname, '/search');
-  const aboutCurrent = navigationCurrent(pathname, '/about');
   // 两侧预留相同宽度；分享和目录并排时需容纳两个 44px 点击区及其间距。
   const mobileSideWidth = shareConfig && onTocClick ? '[--header-side:5.625rem]' : '[--header-side:3.5rem]';
 
@@ -114,18 +113,6 @@ export default function Header({ mode = 'home', bookTitle, shareConfig, onTocCli
               >
                 /
               </kbd>
-            </Link>
-            <Link
-              href="/about"
-              prefetch={false}
-              aria-current={aboutCurrent}
-              className={`inline-flex h-10 items-center rounded-lg px-3 text-sm whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 ${
-                aboutCurrent
-                  ? 'bg-brand/10 text-brand font-semibold'
-                  : 'font-medium text-stone-600 hover:bg-stone-100/80 hover:text-stone-950'
-              }`}
-            >
-              关于
             </Link>
             <button
               onClick={onSettingsClick}

@@ -4,6 +4,7 @@ import { test } from 'node:test';
 
 const homeSource = readFileSync(new URL('../app/page.tsx', import.meta.url), 'utf8');
 const layoutSource = readFileSync(new URL('../app/layout.tsx', import.meta.url), 'utf8');
+const layoutClientSource = readFileSync(new URL('../app/layout-client.tsx', import.meta.url), 'utf8');
 const librarySource = readFileSync(new URL('../app/library/page.tsx', import.meta.url), 'utf8');
 const introSource = readFileSync(new URL('../components/HomeIntro.tsx', import.meta.url), 'utf8');
 const headerSource = readFileSync(new URL('../components/Header.tsx', import.meta.url), 'utf8');
@@ -45,7 +46,7 @@ test('desktop header separates content navigation from global utility actions', 
   assert.doesNotMatch(desktopNavMatch[1], /href:\s*'\/search'/);
 
   assert.match(headerSource, /href="\/search"/);
-  assert.match(headerSource, /href="\/about"/);
+  assert.doesNotMatch(headerSource, /href="\/about"/);
   assert.match(headerSource, /SidebarIcon/);
   assert.doesNotMatch(headerSource, /MenuIcon/);
 });
@@ -60,10 +61,21 @@ test('baidu verification file is published from the static root', () => {
   assert.equal(verificationSource, 'd52c4a03c59c518d3b465e73df77f2f6');
 });
 
-test('home intro exposes visible brand identity and links to about without hidden h1 text', () => {
-  assert.match(introSource, /晨笙阅读/);
-  assert.match(introSource, /href="\/about"/);
+test('home intro exposes visible brand identity without duplicating about or hidden h1 text', () => {
+  assert.match(introSource, /BRAND_NAME/);
+  assert.doesNotMatch(introSource, /href="\/about"/);
   assert.doesNotMatch(introSource, /<h1[^>]*>[\s\S]*sr-only[\s\S]*<\/h1>/);
+  const footerMatch = layoutClientSource.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/);
+  assert.ok(footerMatch, 'Global layout should render a footer.');
+  assert.match(footerMatch[1], /href="\/about\/"/);
+  assert.match(footerMatch[1], /基于完整原书整理与人工校审/);
+  assert.doesNotMatch(footerMatch[1], /书籍解读与主题阅读/);
+});
+
+test('home page surfaces shelf counts, topic previews, and mobile topic descriptions', () => {
+  assert.match(homeSource, /shelfCounts/);
+  assert.match(homeSource, /previewBooks/);
+  assert.doesNotMatch(homeSource, /hidden text-sm leading-6 text-stone-600 md:block/);
 });
 
 test('root layout avoids hardcoding homepage canonical while home and library set distinct canonicals', () => {

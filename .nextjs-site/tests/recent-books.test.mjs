@@ -8,7 +8,7 @@ const book = (slug, date) => ({ slug, addedAt: Date.parse(date), title: slug });
 test('recent updates cap large batches in the HTML and client payload', () => {
   const recent = Array.from({ length: 40 }, (_, index) => book(`recent-${index}`, '2026-10-28'));
   const result = selectRecentBooks([...recent, book('older', '2026-09-29')], now);
-  assert.equal(result.length, 12);
+  assert.equal(result.length, 8);
   assert.deepEqual(selectRecentBookCandidates(recent, now), result);
   assert.deepEqual(selectRecentBooks(recent.reverse(), now), result);
 });
@@ -71,7 +71,7 @@ test('selectRecentBookCandidates matches full-library selectRecentBooks for any 
   ];
   const renderedAt = Date.parse('2026-10-29T04:00:00Z');
   const candidates = selectRecentBookCandidates(library, renderedAt);
-  assert.equal(candidates.length, 12);
+  assert.equal(candidates.length, 8);
   assert.equal(candidates.some(item => item.slug === 'future-draft' || item.slug === 'invalid-date'), false);
 
   const nonFutureBooks = library.filter(item => item.slug !== 'future-draft');
