@@ -7,7 +7,6 @@
   "display": "standalone",
   "background_color": "#fffdf8",
   "theme_color": "#fffdf8",
-  "orientation": "any",
   "lang": "zh-CN",
   "icons": [
     {

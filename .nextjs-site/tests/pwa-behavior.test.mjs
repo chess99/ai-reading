@@ -123,5 +123,8 @@ test('update readiness is acknowledged only after a successful page download and
 
 test('installed app permits all orientations allowed by the system', () => {
   const manifest = JSON.parse(readFileSync(new URL('../public/manifest.webmanifest', import.meta.url), 'utf8'));
-  assert.equal(manifest.orientation, 'any');
+  // 留空 orientation 让 Chrome WebAPK 使用 SCREEN_ORIENTATION_USER（遵循系统旋转锁）；
+  // 设为 "any" 会映射为 SCREEN_ORIENTATION_FULL_SENSOR，横握启动时易被系统中止。
+  assert.equal('orientation' in manifest, false);
+  assert.equal(manifest.orientation, undefined);
 });
