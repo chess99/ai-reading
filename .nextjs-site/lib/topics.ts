@@ -29,6 +29,7 @@ export interface TopicMeta {
   date: string;
   bookCount: number;
   availableCount: number;
+  bookSlugs: string[];
   domain: string;
   domains: string[];
   mode: TopicMode;
@@ -70,7 +71,9 @@ function loadTopicDetails(): TopicDetail[] {
     return {
       slug: data.slug, title: data.title, description: data.description, tags: data.tags || [], date: data.date,
       domain: domains[0], domains, mode: data.mode, entry: data.entry, related: data.related || [],
-      bookCount: books.length, availableCount: books.filter(book => book.book).length, books, content, filePath,
+      bookCount: books.length, availableCount: books.filter(book => book.book).length,
+      bookSlugs: books.flatMap(book => (book.book ? [book.book.slug] : [])),
+      books, content, filePath,
       searchText: normalizeTopicSearch([
         ...domains,
         ...(data.tags || []),

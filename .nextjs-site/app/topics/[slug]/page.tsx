@@ -11,6 +11,7 @@ import rehypeKatex from 'rehype-katex';
 import ShareButton from '@/components/ShareButton';
 import TopicBookCard from '@/components/TopicBookCard';
 import TopicCard from '@/components/TopicCard';
+import TopicVisitTracker from '@/components/TopicVisitTracker';
 import { BRAND_NAME } from '@/lib/brand';
 import { BASE_URL } from '@/lib/config';
 import { readingRemarkPlugins } from '@/lib/markdown.mjs';
@@ -95,6 +96,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
   };
   return <article className="reading-page mx-auto w-full">
     <SearchHighlights />
+    <TopicVisitTracker slug={topic.slug} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
     <div className="mx-auto max-w-7xl">
       <Link href="/topics/" prefetch={false} className="mb-5 hidden text-sm font-semibold text-brand md:inline-block">← 全部主题</Link>
