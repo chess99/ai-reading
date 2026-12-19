@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import type { TopicMeta } from '@/lib/topics';
 import { TOPIC_MODE_LABELS } from '@/lib/topic-discovery';
-interface TopicCardProps { topic: TopicMeta; compact?: boolean; variant?: 'row' | 'card'; analyticsPosition?: number; }
-export default function TopicCard({ topic, compact = false, variant = 'row', analyticsPosition }: TopicCardProps) {
+interface TopicCardProps { topic: TopicMeta; compact?: boolean; variant?: 'row' | 'card'; analyticsPosition?: number; readCount?: number; }
+export default function TopicCard({ topic, compact = false, variant = 'row', analyticsPosition, readCount }: TopicCardProps) {
   const cardClass = compact
     ? 'surface-card surface-card-hover p-5 min-w-[280px] md:min-w-[340px]'
     : variant === 'card'
@@ -18,7 +18,15 @@ export default function TopicCard({ topic, compact = false, variant = 'row', ana
       </div>
       <h3 className="text-lg font-bold text-stone-950 group-hover:text-brand md:text-xl">{topic.title}</h3>
       <p className={`mt-1.5 text-sm leading-6 text-stone-600 ${compact ? 'line-clamp-2' : ''}`}>{topic.description}</p>
-      <p className="mt-2 text-xs text-stone-500">书单 {topic.bookCount} 本 · 解读 {topic.availableCount} 本可读</p>
+      <p className="mt-2 text-xs text-stone-500">
+        书单 {topic.bookCount} 本 · 解读 {topic.availableCount} 本可读
+        {readCount && readCount > 0 ? (
+          <>
+            {' · '}
+            <span className="font-semibold text-brand">已读 {readCount} 本</span>
+          </>
+        ) : null}
+      </p>
     </Link>
   );
 }

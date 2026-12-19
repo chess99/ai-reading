@@ -2,9 +2,16 @@
 
 import FulltextSearchLink from '@/components/FulltextSearchLink';
 
+import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
 import TopicCard from '@/components/TopicCard';
 import { CloseIcon, SearchIcon } from '@/components/Icons';
+import {
+  clearRecentTopics,
+  getReadBookSlugs,
+  getRecentTopicSlugs,
+  RECENT_TOPICS_CHANGE_EVENT,
+} from '@/lib/reading-state';
 import type { TopicMeta } from '@/lib/topics';
 import { DOMAIN_ORDER, filterTopics } from '@/lib/topic-discovery';
 
@@ -15,16 +22,41 @@ export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
   const [composing, setComposing] = useState(false);
   const [keyword, setKeyword] = useState(() => rememberedKeyword);
   const [selectedDomain, setSelectedDomain] = useState(() => rememberedDomain);
+  const [recentSlugs, setRecentSlugs] = useState<string[]>([]);
+  const [readBookSlugs, setReadBookSlugs] = useState<string[]>([]);
 
   useEffect(() => {
     rememberedKeyword = keyword;
     rememberedDomain = selectedDomain;
   }, [keyword, selectedDomain]);
 
+  useEffect(() => {
+    const sync = () => {
+      setRecentSlugs(getRecentTopicSlugs());
+      setReadBookSlugs(getReadBookSlugs());
+    };
+    sync();
+    window.addEventListener('ai-reading:read-books-change', sync);
+    window.addEventListener(RECENT_TOPICS_CHANGE_EVENT, sync);
+    window.addEventListener('storage', sync);
+    return () => {
+      window.removeEventListener('ai-reading:read-books-change', sync);
+      window.removeEventListener(RECENT_TOPICS_CHANGE_EVENT, sync);
+      window.removeEventListener('storage', sync);
+    };
+  }, []);
+
   const domains = useMemo(() => {
     const present = new Set(topics.flatMap(topic => topic.domains));
     return ['全部', ...DOMAIN_ORDER.filter(domain => present.has(domain)), ...[...present].filter(domain => !DOMAIN_ORDER.includes(domain))];
   }, [topics]);
+  const topicBySlug = useMemo(() => new Map(topics.map(topic => [topic.slug, topic])), [topics]);
+  const recentTopics = useMemo(
+    () => recentSlugs.map(slug => topicBySlug.get(slug)).filter((topic): topic is TopicMeta => topic !== undefined),
+    [recentSlugs, topicBySlug],
+  );
+  const readBookSet = useMemo(() => new Set(readBookSlugs), [readBookSlugs]);
+  const isFiltering = keyword.trim().length > 0 || selectedDomain !== '全部';
   const filteredTopics = useMemo(() => filterTopics(topics, keyword, selectedDomain), [topics, keyword, selectedDomain]);
 
   return (
@@ -52,12 +84,46 @@ export default function TopicsDiscovery({ topics }: { topics: TopicMeta[] }) {
           {domains.map(domain => <option key={domain} value={domain}>{domain === '全部' ? '全部领域' : domain}</option>)}
         </select>
       </div>
+      {!isFiltering && recentTopics.length > 0 && (
+        <div aria-label="最近看过" className="mb-4">
+          <div className="mb-2 flex items-center justify-between gap-2 text-xs">
+            <span className="font-semibold text-stone-500">最近看过</span>
+            <button
+              type="button"
+              onClick={() => clearRecentTopics()}
+              className="min-h-8 px-1 text-stone-400 transition-colors hover:text-stone-700"
+            >
+              清空
+            </button>
+          </div>
+          <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 scrollbar-none md:mx-0 md:flex-wrap md:overflow-visible md:px-0 md:pb-0">
+            {recentTopics.map(topic => (
+              <Link
+                key={topic.slug}
+                href={`/topics/${topic.slug}/`}
+                prefetch={false}
+                className="surface-card surface-card-hover inline-flex min-h-9 shrink-0 items-center rounded-full px-3.5 py-1.5 text-xs font-semibold text-stone-800 transition-colors hover:text-brand"
+              >
+                {topic.title}
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
       <p className={keyword || selectedDomain !== '全部' ? 'py-2 text-sm text-stone-600' : 'sr-only'} role="status">
         找到 {filteredTopics.length} 个主题
       </p>
       {filteredTopics.length ? (
         <>
-          <div className="grid gap-x-8 md:grid-cols-2">{filteredTopics.map(topic => <TopicCard key={topic.slug} topic={topic} />)}</div>
+          <div className="grid gap-x-8 md:grid-cols-2">
+            {filteredTopics.map(topic => {
+              const readCount = (topic.bookSlugs ?? []).reduce(
+                (count, slug) => count + (readBookSet.has(slug) ? 1 : 0),
+                0,
+              );
+              return <TopicCard key={topic.slug} topic={topic} readCount={readCount} />;
+            })}
+          </div>
           {keyword.trim() && (
             <div className="mt-4">
               <FulltextSearchLink keyword={keyword} scope="topics" composing={composing} count={filteredTopics.length} />
