@@ -2,7 +2,7 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const BEIJING_OFFSET_MS = 8 * 60 * 60 * 1000;
 
 export const RECENT_BOOK_DAYS = 30;
-export const RECENT_BOOK_LIMIT = 12;
+export const RECENT_BOOK_LIMIT = 8;
 export const RECENT_BOOK_FALLBACK_COUNT = 8;
 
 function beijingDay(timestamp) {
