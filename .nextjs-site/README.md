@@ -78,6 +78,6 @@ export const analyticsConfig = {
 
 书籍 Markdown 文件位于 `../books/` 目录。
 
-## License
+## 许可证
 
-MIT
+站点代码采用 [MIT 许可证](../LICENSE-CODE)。书籍解读与主题阅读采用 [CC BY 4.0](../LICENSE.md)，包括静态页面和 RSS 中的对应内容。

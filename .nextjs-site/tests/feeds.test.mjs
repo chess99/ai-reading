@@ -131,6 +131,16 @@ books:
   assert.equal(countItems(booksFeed), 2, 'books feed should be capped to recent items');
   assert.equal(countItems(topicsFeed), 1);
   assert.equal(countItems(categoryFeed), 3, 'category feed should retain the full archive');
+  for (const feed of [mainFeed, booksFeed, topicsFeed, categoryFeed]) {
+    for (const [, item] of feed.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+      const original = item.match(/<link>([^<]+)<\/link>/)[1];
+      assert.ok(item.includes('<dc:creator>晨笙阅读</dc:creator>'));
+      assert.ok(item.includes('<dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>'));
+      assert.ok(item.includes(`<a href="${original}">晨笙阅读原文</a>`));
+      assert.ok(item.includes('<a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'));
+    }
+  }
+  assert.match(booksFeed, /原书作者：<\/strong>作者甲/);
   assert.match(topicsFeed, /从这里开始/);
   assert.match(topicsFeed, /书单与读法/);
   assert.match(topicsFeed, /测试新书/);

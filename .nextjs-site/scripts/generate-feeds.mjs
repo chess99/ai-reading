@@ -11,6 +11,7 @@ import rehypeRaw from 'rehype-raw';
 import rehypeSanitize from 'rehype-sanitize';
 import { pinyin } from 'pinyin-pro';
 import { readingRemarkPlugins } from '../lib/markdown.mjs';
+import { CONTENT_LICENSE_URL } from '../lib/content-license.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -211,9 +212,10 @@ function feedItemTitle(item) {
 
 function itemContent(item) {
   const meta = item.type === 'book'
-    ? `<p><strong>作者：</strong>${escapeXml(item.author)}</p>`
+    ? `<p><strong>原书作者：</strong>${escapeXml(item.author)}</p>`
     : `<p><strong>类型：</strong>主题阅读</p>${item.structuredHtml || ''}`;
-  return `${meta}${item.html}`;
+  const credit = `<p><a href="${escapeXml(item.url)}">晨笙阅读原文</a> · <a rel="license" href="${CONTENT_LICENSE_URL}">CC BY 4.0</a></p>`;
+  return `${meta}${item.html}${credit}`;
 }
 
 export function buildRss({ title, description, feedUrl, siteUrl = DEFAULT_SITE_URL, items }) {
@@ -231,7 +233,8 @@ export function buildRss({ title, description, feedUrl, siteUrl = DEFAULT_SITE_U
       `      <link>${escapeXml(item.url)}</link>`,
       `      <guid isPermaLink="true">${escapeXml(item.url)}</guid>`,
       `      <pubDate>${item.date.toUTCString()}</pubDate>`,
-      `      <dc:creator>${escapeXml(item.author)}</dc:creator>`,
+      '      <dc:creator>晨笙阅读</dc:creator>',
+      `      <dc:rights>${CONTENT_LICENSE_URL}</dc:rights>`,
       `      <description>${escapeXml(item.summary)}</description>`,
       categories,
       `      <content:encoded>${cdata(itemContent(item))}</content:encoded>`,

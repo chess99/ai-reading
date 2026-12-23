@@ -13,6 +13,7 @@ import TopicBookCard from '@/components/TopicBookCard';
 import TopicCard from '@/components/TopicCard';
 import TopicVisitTracker from '@/components/TopicVisitTracker';
 import { BRAND_NAME } from '@/lib/brand';
+import { CONTENT_LICENSE_URL } from '@/lib/content-license.mjs';
 import { BASE_URL } from '@/lib/config';
 import { readingRemarkPlugins } from '@/lib/markdown.mjs';
 import { TOPIC_MODE_LABELS } from '@/lib/topic-discovery';
@@ -87,6 +88,7 @@ export default async function TopicPage({ params }: TopicPageProps) {
     '@context': 'https://schema.org',
     '@type': 'Article',
     ...topicSeo(topic),
+    license: CONTENT_LICENSE_URL,
     url,
     inLanguage: 'zh-CN',
     dateModified: topic.date,

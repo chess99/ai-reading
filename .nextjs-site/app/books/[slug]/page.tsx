@@ -14,6 +14,7 @@ import BookPageClient from './page-client';
 import { bookSeo } from '@/lib/book-seo';
 import { BASE_URL } from '@/lib/config';
 import { BRAND_NAME } from '@/lib/brand';
+import { CONTENT_LICENSE_URL } from '@/lib/content-license.mjs';
 import { getWereadUrlForBook } from '@/lib/external-links';
 import { getTopicsForBook } from '@/lib/topics';
 import BookRelatedTopics from '@/components/BookRelatedTopics';
@@ -146,6 +147,7 @@ export default async function BookPage({ params }: BookPageProps) {
       {
         '@type': 'Article',
         ...bookSeo(book),
+        license: CONTENT_LICENSE_URL,
         url: pageUrl,
         inLanguage: 'zh-CN',
         datePublished: new Date(book.addedAt).toISOString(),

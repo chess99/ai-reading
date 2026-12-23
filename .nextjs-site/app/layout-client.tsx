@@ -281,10 +281,11 @@ export default function LayoutClient({ children }: LayoutClientProps) {
                 <span aria-hidden="true" className="text-stone-300">·</span>
                 <span>基于完整原书整理与人工校审</span>
               </div>
-              <nav aria-label="页脚导航" className="flex items-center gap-5 md:gap-6">
+              <nav aria-label="页脚导航" className="flex flex-wrap items-center gap-x-5 md:gap-x-6">
                 <Link href="/topics/" className="py-2.5 transition-colors hover:text-brand md:py-3">主题阅读</Link>
                 <Link href="/library/" className="py-2.5 transition-colors hover:text-brand md:py-3">书库</Link>
                 <Link href="/about/" className="py-2.5 transition-colors hover:text-brand md:py-3">关于</Link>
+                <Link href="/about/#license" className="py-2.5 transition-colors hover:text-brand md:py-3">CC BY 4.0</Link>
               </nav>
             </div>
           </footer>

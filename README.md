@@ -75,4 +75,7 @@ npm run test:static
 
 ## 许可证
 
-MIT
+- **书籍解读与主题阅读**（`books/`、`topics/`）采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)，欢迎转载、改编和商用。分享时请署名「晨笙阅读」，附上原文和协议链接，如有改动请注明。
+- **站点代码与构建脚本**采用 [MIT 许可证](LICENSE-CODE)。
+
+具体范围、第三方材料说明和署名示例见[许可说明](LICENSE.md)。

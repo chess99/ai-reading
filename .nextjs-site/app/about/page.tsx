@@ -1,6 +1,7 @@
 import PageHeading from '@/components/PageHeading';
 import type { Metadata } from 'next';
 import { BASE_URL } from '@/lib/config';
+import { CONTENT_LICENSE_URL } from '@/lib/content-license.mjs';
 import { BRAND_NAME, BRAND_TAGLINE, CONTENT_PROCESS_SUMMARY } from '@/lib/brand';
 
 export const metadata: Metadata = {
@@ -194,6 +195,24 @@ export default function AboutPage() {
                 <p className="text-sm leading-7 text-stone-600">{item.body}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section id="license" className="mb-10 scroll-mt-6">
+          <h2 className="section-title mb-5">转载与署名</h2>
+          <div className="max-w-3xl space-y-3 text-sm leading-7 text-stone-700 md:text-base">
+            <p>
+              本站原创的书籍解读和主题阅读采用{' '}
+              <a href={CONTENT_LICENSE_URL} rel="license" className="text-brand underline underline-offset-4">CC BY 4.0</a>
+              ，欢迎转载、改编和商用。原书引文、封面等第三方材料除外。
+            </p>
+            <p>分享时请署名「{BRAND_NAME}」，附上原文和协议链接。如有改动，请注明删节、翻译或改编等情况。</p>
+            <p className="border-l-2 border-(--color-border) pl-4 text-stone-600">
+              署名示例　<a href="/books/cong-ling-dao-yi/" className="hover:text-brand underline underline-offset-4">《从零到一》解读</a>
+              {' · '}{BRAND_NAME}{' · '}
+              <a href={CONTENT_LICENSE_URL} className="hover:text-brand underline underline-offset-4">CC BY 4.0</a>
+              {' · 有删节'}
+            </p>
           </div>
         </section>
       </div>
