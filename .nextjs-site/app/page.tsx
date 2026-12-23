@@ -126,7 +126,7 @@ export default function HomePage() {
       />
       <div className="page-content-6xl">
         <HomeModuleAnalytics module="intro">
-          <HomeIntro bookCount={allBooks.length} topicCount={topics.length} randomBooks={randomBooks} />
+          <HomeIntro randomBooks={randomBooks} />
         </HomeModuleAnalytics>
 
         <HomeModuleAnalytics module="continue">

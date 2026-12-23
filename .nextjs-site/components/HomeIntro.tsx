@@ -3,12 +3,10 @@ import { BRAND_NAME } from '@/lib/brand';
 import { RandomBookButton } from '@/components/SearchBar';
 
 interface HomeIntroProps {
-  bookCount: number;
-  topicCount: number;
   randomBooks?: Array<Pick<BookMeta, 'slug'>>;
 }
 
-export default function HomeIntro({ bookCount, topicCount, randomBooks = [] }: HomeIntroProps) {
+export default function HomeIntro({ randomBooks = [] }: HomeIntroProps) {
   return (
     <header className="page-heading">
       <div className="min-w-0">
@@ -19,7 +17,7 @@ export default function HomeIntro({ bookCount, topicCount, randomBooks = [] }: H
           </span>
         </h1>
         <p className="page-description">
-          收录 {bookCount} 本全书解读与 {topicCount} 条主题路径——选书前看脉络，读完后做复盘，按问题跨书对照。
+          快速了解一本书的核心观点，或围绕一个问题对照几本书的不同看法。
         </p>
       </div>
 

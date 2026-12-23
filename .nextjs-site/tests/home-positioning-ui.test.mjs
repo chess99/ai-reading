@@ -31,7 +31,9 @@ test('home masthead identifies the reading formats without duplicating desktop h
   assert.match(introSource, /BRAND_NAME/);
   assert.match(introSource, /书籍解读与主题阅读/);
   assert.match(introSource, /<h1[^>]*>[\s\S]*?\{BRAND_NAME\}[\s\S]*?书籍解读与主题阅读[\s\S]*?<\/h1>/);
-  assert.match(introSource, /<p className="page-description">/);
+  const description = introSource.match(/<p className="page-description">([^<]+)<\/p>/);
+  assert.ok(description, 'Home intro should have a plain text description.');
+  assert.doesNotMatch(description[1], /[\d{}]/, 'Keep changing totals out of the homepage summary.');
   assert.doesNotMatch(introSource, /浏览主题阅读/);
   assert.doesNotMatch(introSource, /进入书库/);
   assert.match(homeSource, /<HomeModuleAnalytics module="search" className="md:hidden">/);
